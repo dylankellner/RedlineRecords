@@ -1,4 +1,4 @@
-# Apps built with assistance from Claude Code
+# Apps built under Redline Records studio
 
 Developing apps that are available 100% free, supported by Claude Code, for benefit of the community.
 
