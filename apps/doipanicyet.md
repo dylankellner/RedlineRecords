@@ -1,13 +1,12 @@
+[Redline Records Studio](../README.md) / Travel and outdoors
+
 # Do I Panic Yet?
 
 **A speedometer for the news. Is it time to panic yet?**
 
-| | |
-|---|---|
-| Status | Available now |
-| Platform | Web browser (phone and desktop) |
-| Price | Free |
-| Get it | [Website](https://doipanicyet.com) |
+Available now · Web browser (phone and desktop) · Free
+
+[Website](https://doipanicyet.com)
 
 A one-page site with a needle that tells you, plainly, whether it's time to panic where you live. It reads the news and official alerts, scores what's going on, and gives a verdict on a six-step scale, from "All clear" through "Get prepared (buy some water)" and "Withdraw some cash" up to "Panic (sensibly)". Your location is picked up automatically, or you can choose another.
 
@@ -44,11 +43,10 @@ A static HTML, CSS and JavaScript page (no frameworks, no tracking) and a PHP sc
 
 ## Screenshots
 
-<img src="../screenshots/doipanicyet/01-needle.jpg" width="320" alt="01-needle">
-<img src="../screenshots/doipanicyet/02-signals.jpg" width="420" alt="02-signals">
-<img src="../screenshots/doipanicyet/03-scale.jpg" width="320" alt="03-scale">
+<p align="center"><a href="../screenshots/doipanicyet/01-needle.jpg"><img src="../screenshots/doipanicyet/01-needle.jpg" width="31%" alt="Do I Panic Yet?: needle"></a> <a href="../screenshots/doipanicyet/02-signals.jpg"><img src="../screenshots/doipanicyet/02-signals.jpg" width="31%" alt="Do I Panic Yet?: signals"></a> <a href="../screenshots/doipanicyet/03-scale.jpg"><img src="../screenshots/doipanicyet/03-scale.jpg" width="31%" alt="Do I Panic Yet?: scale"></a></p>
 
-## Advertising kit
+<details>
+<summary>Media kit and social copy</summary>
 
 **Tagline:** A speedometer for the news. Is it time to panic yet?
 
@@ -64,4 +62,8 @@ A static HTML, CSS and JavaScript page (no frameworks, no tracking) and a PHP sc
 
 **Hashtags:** #news #preparedness #freeapps #webapp #buildinpublic
 
-[Back to all apps](../README.md)
+</details>
+
+---
+
+[All projects](../README.md) · Next project: [Floopler](floopler.md)

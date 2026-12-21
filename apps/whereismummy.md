@@ -1,13 +1,12 @@
+[Redline Records Studio](../README.md) / Travel and outdoors
+
 # WhereIsMummy
 
 **Share your journey. Keep them close.**
 
-| | |
-|---|---|
-| Status | Available now |
-| Platform | Web, iPhone, iPad |
-| Price | Free |
-| Get it | [Website](https://whereismummy.com) · [App Store](https://apps.apple.com/au/app/where-is-mummy/id6824312252) |
+Available now · Web, iPhone, iPad · Free
+
+[Website](https://whereismummy.com) · [App Store](https://apps.apple.com/au/app/where-is-mummy/id6824312252)
 
 Free trip sharing for travellers and the people who worry about them. Plan a trip, get one simple code, and family and friends can follow every flight, stop and "landed safe!" on a live map. Everyone should know you're safe when you've gone away.
 
@@ -24,17 +23,14 @@ Free trip sharing for travellers and the people who worry about them. Plan a tri
 
 ## Screenshots
 
-<img src="../screenshots/whereismummy/website.jpg" width="720" alt="website">
-<img src="../screenshots/whereismummy/01-launch.jpg" width="220" alt="01-launch">
-<img src="../screenshots/whereismummy/02-now.jpg" width="220" alt="02-now">
-<img src="../screenshots/whereismummy/03-plan.jpg" width="220" alt="03-plan">
-<img src="../screenshots/whereismummy/04-map.jpg" width="220" alt="04-map">
-<img src="../screenshots/whereismummy/05-chat.jpg" width="220" alt="05-chat">
-<img src="../screenshots/whereismummy/06-budget.jpg" width="220" alt="06-budget">
-<img src="../screenshots/whereismummy/07-money.jpg" width="220" alt="07-money">
-<img src="../screenshots/whereismummy/08-checklist.jpg" width="220" alt="08-checklist">
+<p align="center"><a href="../screenshots/whereismummy/website.jpg"><img src="../screenshots/whereismummy/website.jpg" width="100%" alt="WhereIsMummy: website"></a></p>
 
-## Advertising kit
+<p align="center"><a href="../screenshots/whereismummy/01-launch.jpg"><img src="../screenshots/whereismummy/01-launch.jpg" width="23%" alt="WhereIsMummy: launch"></a> <a href="../screenshots/whereismummy/02-now.jpg"><img src="../screenshots/whereismummy/02-now.jpg" width="23%" alt="WhereIsMummy: now"></a> <a href="../screenshots/whereismummy/03-plan.jpg"><img src="../screenshots/whereismummy/03-plan.jpg" width="23%" alt="WhereIsMummy: plan"></a> <a href="../screenshots/whereismummy/04-map.jpg"><img src="../screenshots/whereismummy/04-map.jpg" width="23%" alt="WhereIsMummy: map"></a></p>
+
+<p align="center"><a href="../screenshots/whereismummy/05-chat.jpg"><img src="../screenshots/whereismummy/05-chat.jpg" width="23%" alt="WhereIsMummy: chat"></a> <a href="../screenshots/whereismummy/06-budget.jpg"><img src="../screenshots/whereismummy/06-budget.jpg" width="23%" alt="WhereIsMummy: budget"></a> <a href="../screenshots/whereismummy/07-money.jpg"><img src="../screenshots/whereismummy/07-money.jpg" width="23%" alt="WhereIsMummy: money"></a> <a href="../screenshots/whereismummy/08-checklist.jpg"><img src="../screenshots/whereismummy/08-checklist.jpg" width="23%" alt="WhereIsMummy: checklist"></a></p>
+
+<details>
+<summary>Media kit and social copy</summary>
 
 **Tagline:** Share your journey. Keep them close.
 
@@ -50,4 +46,8 @@ Free trip sharing for travellers and the people who worry about them. Plan a tri
 
 **Hashtags:** #travel #familytravel #solotravel #travelsafety #freeapp
 
-[Back to all apps](../README.md)
+</details>
+
+---
+
+[All projects](../README.md) · Next project: [Offline Survival Handbook](offline-survival-handbook.md)

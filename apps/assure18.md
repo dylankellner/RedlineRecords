@@ -1,4 +1,4 @@
-[Back to the studio](../README.md)
+[Redline Records Studio](../README.md) / Cyber security and self-hosting
 
 # Assure18
 
@@ -25,3 +25,7 @@ Request evidence and explain what is missing. Link workspaces or exchange encryp
 Track open findings and compare progress with the previous review. Preparation indicators do not establish compliance.
 
 Independent project. Use fictional data for evaluation. See the [security guidance](../Assure18/docs/security.md) before deployment.
+
+---
+
+[All projects](../README.md) · Next project: [CyberWatchDock](cyberwatchdock.md)

@@ -1,13 +1,12 @@
+[Redline Records Studio](../README.md) / Home and everyday tools
+
 # Scanny McScanface
 
 **Point. Hold steady. Done.**
 
-| | |
-|---|---|
-| Status | Available now |
-| Platform | iPhone, iPad |
-| Price | Free |
-| Get it | [App Store](https://apps.apple.com/au/app/scanny-mcscanface/id6824319143) |
+Available now · iPhone, iPad · Free
+
+[App Store](https://apps.apple.com/au/app/scanny-mcscanface/id6824319143)
 
 A simple but fully featured document scanner. Scan, tidy up, export to PDF or image files, and send. If a file is too big to email, Scanny can compress it or split it into parts that each fit.
 
@@ -22,14 +21,12 @@ A simple but fully featured document scanner. Scan, tidy up, export to PDF or im
 
 ## Screenshots
 
-<img src="../screenshots/scanny-mcscanface/01-scan.jpg" width="220" alt="01-scan">
-<img src="../screenshots/scanny-mcscanface/02-confirm.jpg" width="220" alt="02-confirm">
-<img src="../screenshots/scanny-mcscanface/03-review.jpg" width="220" alt="03-review">
-<img src="../screenshots/scanny-mcscanface/04-export.jpg" width="220" alt="04-export">
-<img src="../screenshots/scanny-mcscanface/05-share.jpg" width="220" alt="05-share">
-<img src="../screenshots/scanny-mcscanface/06-home.jpg" width="220" alt="06-home">
+<p align="center"><a href="../screenshots/scanny-mcscanface/01-scan.jpg"><img src="../screenshots/scanny-mcscanface/01-scan.jpg" width="23%" alt="Scanny McScanface: scan"></a> <a href="../screenshots/scanny-mcscanface/02-confirm.jpg"><img src="../screenshots/scanny-mcscanface/02-confirm.jpg" width="23%" alt="Scanny McScanface: confirm"></a> <a href="../screenshots/scanny-mcscanface/03-review.jpg"><img src="../screenshots/scanny-mcscanface/03-review.jpg" width="23%" alt="Scanny McScanface: review"></a> <a href="../screenshots/scanny-mcscanface/04-export.jpg"><img src="../screenshots/scanny-mcscanface/04-export.jpg" width="23%" alt="Scanny McScanface: export"></a></p>
 
-## Advertising kit
+<p align="center"><a href="../screenshots/scanny-mcscanface/05-share.jpg"><img src="../screenshots/scanny-mcscanface/05-share.jpg" width="46%" alt="Scanny McScanface: share"></a> <a href="../screenshots/scanny-mcscanface/06-home.jpg"><img src="../screenshots/scanny-mcscanface/06-home.jpg" width="46%" alt="Scanny McScanface: home"></a></p>
+
+<details>
+<summary>Media kit and social copy</summary>
 
 **Tagline:** Point. Hold steady. Done.
 
@@ -45,4 +42,8 @@ A simple but fully featured document scanner. Scan, tidy up, export to PDF or im
 
 **Hashtags:** #scanner #pdf #productivity #privacy #freeapp
 
-[Back to all apps](../README.md)
+</details>
+
+---
+
+[All projects](../README.md) · Next project: [FeastyBoi](feastyboi.md)

@@ -1,12 +1,10 @@
+[Redline Records Studio](../README.md) / Studio projects
+
 # Grandmaster Building
 
 **A website for a building business.**
 
-| | |
-|---|---|
-| Status | Personal tools and websites |
-| Platform | Website |
-| Price | Not for sale |
+Personal tools and websites · Website · Not for sale
 
 A website designed and built for a local building business, covering its services, work, process and quote requests.
 
@@ -16,4 +14,6 @@ A website designed and built for a local building business, covering its service
 - Process and FAQ
 - Quote requests
 
-[Back to all apps](../README.md)
+---
+
+[All projects](../README.md) · Next project: [Redline Records](redline-records.md)

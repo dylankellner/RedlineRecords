@@ -1,19 +1,20 @@
+[Redline Records Studio](../README.md) / Cars
+
 # Redline Records
 
-**Your car's whole story, in your pocket.**
+**A garage, logbook and workshop reference for JDM owners.**
 
-| | |
-|---|---|
-| Status | Available now |
-| Platform | iPhone, iPad |
-| Price | A$24.99 once, no subscription (App Store price at time of writing) |
-| Get it | [Website](https://redlinerecords.com.au) · [App Store](https://apps.apple.com/au/app/redline-records/id6810109604) |
+Available now · iPhone, iPad · A$24.99 once, no subscription (App Store price at time of writing)
 
-An all-in-one garage, logbook and reference library for owners of Japanese domestic market (JDM) cars.
+[Website](https://redlinerecords.com.au) · [App Store](https://apps.apple.com/au/app/redline-records/id6810109604)
+
+I spent more than two years gathering and checking vehicle information for Japanese domestic market cars. Now you can look up a torque figure in the garage, log a service and hand the next owner a PDF of the car’s history.
+
+<p align="center"><a href="../screenshots/redline-records/01-reference.jpg"><img src="../screenshots/redline-records/01-reference.jpg" width="23%" alt="Redline Records: reference"></a> <a href="../screenshots/redline-records/02-model.jpg"><img src="../screenshots/redline-records/02-model.jpg" width="23%" alt="Redline Records: model"></a> <a href="../screenshots/redline-records/03-parts.jpg"><img src="../screenshots/redline-records/03-parts.jpg" width="23%" alt="Redline Records: parts"></a> <a href="../screenshots/redline-records/04-search.jpg"><img src="../screenshots/redline-records/04-search.jpg" width="23%" alt="Redline Records: search"></a></p>
 
 > Performance figures come from phone sensors or OBD-II adapters and are indications only.
 
-## Features
+## In the garage and on the track
 
 - Service history, modifications, running costs and fuel log
 - Reference library with factory specs, torque figures, part numbers and known faults
@@ -23,16 +24,10 @@ An all-in-one garage, logbook and reference library for owners of Japanese domes
 - Works offline, with iCloud sync and full export
 - PDF build reports and sale packs
 
-## Screenshots
+<details>
+<summary>Media kit and social copy</summary>
 
-<img src="../screenshots/redline-records/01-reference.jpg" width="220" alt="01-reference">
-<img src="../screenshots/redline-records/02-model.jpg" width="220" alt="02-model">
-<img src="../screenshots/redline-records/03-parts.jpg" width="220" alt="03-parts">
-<img src="../screenshots/redline-records/04-search.jpg" width="220" alt="04-search">
-
-## Advertising kit
-
-**Tagline:** Your car's whole story, in your pocket.
+**Tagline:** A garage, logbook and workshop reference for JDM owners.
 
 **Short description:** Garage, logbook and reference library for JDM cars. One purchase, no subscription.
 
@@ -46,4 +41,8 @@ An all-in-one garage, logbook and reference library for owners of Japanese domes
 
 **Hashtags:** #jdm #carlogbook #trackday #cars
 
-[Back to all apps](../README.md)
+</details>
+
+---
+
+[All projects](../README.md) · Next project: [WhereIsMummy](whereismummy.md)

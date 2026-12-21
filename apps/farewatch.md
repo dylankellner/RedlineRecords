@@ -1,12 +1,10 @@
+[Redline Records Studio](../README.md) / In development
+
 # FareWatch
 
 **The cheapest fare, sitting in your menu bar.**
 
-| | |
-|---|---|
-| Status | In development |
-| Platform | macOS menu bar (runs locally) |
-| Price | Free |
+In development · macOS menu bar (runs locally) · Free
 
 A local Mac app that watches flights from Australia to Asia over a date window you choose. It scans once a day, shows the cheapest fares in the menu bar, and checks other sources for specials that don't appear in normal fare results. It is currently set up for a fixed set of routes.
 
@@ -21,11 +19,8 @@ A local Mac app that watches flights from Australia to Asia over a date window y
 - Business class tracked separately
 - Manual price logging and pre-filled search links
 
-## Screenshots
-
-Screenshots coming soon.
-
-## Advertising kit
+<details>
+<summary>Media kit and social copy</summary>
 
 **Tagline:** The cheapest fare, sitting in your menu bar.
 
@@ -41,4 +36,8 @@ Screenshots coming soon.
 
 **Hashtags:** #flights #traveldeals #macapp #australia
 
-[Back to all apps](../README.md)
+</details>
+
+---
+
+[All projects](../README.md) · Next project: [Emotional Foothold](foothold.md)

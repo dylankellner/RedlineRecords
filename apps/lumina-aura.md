@@ -1,12 +1,10 @@
+[Redline Records Studio](../README.md) / In development
+
 # Lumina Aura
 
 **Explore the inner world.**
 
-| | |
-|---|---|
-| Status | In development |
-| Platform | iPhone |
-| Price | Free |
+In development · iPhone · Free
 
 A free library for exploring consciousness, religion, spiritual journeys and theories about our place in the universe, with honest evidence on every page.
 
@@ -20,9 +18,10 @@ A free library for exploring consciousness, religion, spiritual journeys and the
 
 ## Screenshots
 
-<img src="../screenshots/lumina-aura/01-welcome.jpg" width="220" alt="01-welcome">
+<p align="center"><a href="../screenshots/lumina-aura/01-welcome.jpg"><img src="../screenshots/lumina-aura/01-welcome.jpg" width="31%" alt="Lumina Aura: welcome"></a></p>
 
-## Advertising kit
+<details>
+<summary>Media kit and social copy</summary>
 
 **Tagline:** Explore the inner world.
 
@@ -38,4 +37,8 @@ A free library for exploring consciousness, religion, spiritual journeys and the
 
 **Hashtags:** #consciousness #meditation #spirituality #philosophy
 
-[Back to all apps](../README.md)
+</details>
+
+---
+
+[All projects](../README.md) · Next project: [Limen Unknown](limen-unknown.md)

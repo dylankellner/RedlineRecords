@@ -1,12 +1,10 @@
+[Redline Records Studio](../README.md) / In development
+
 # Emotional Foothold
 
 **A quiet place to pause and think.**
 
-| | |
-|---|---|
-| Status | In development |
-| Platform | iPhone (iOS 26 or later) |
-| Price | Free |
+In development · iPhone (iOS 26 or later) · Free
 
 For people working through difficult experiences. You name what you're feeling, Foothold suggests the thought that might sit underneath it, and offers gentle steps towards a steadier perspective, one at a time. Inspired by David R. Hawkins' Map of Consciousness.
 
@@ -23,11 +21,10 @@ For people working through difficult experiences. You name what you're feeling, 
 
 ## Screenshots
 
-<img src="../screenshots/foothold/01-welcome.jpg" width="220" alt="01-welcome">
-<img src="../screenshots/foothold/02-home.jpg" width="220" alt="02-home">
-<img src="../screenshots/foothold/03-feelings.jpg" width="220" alt="03-feelings">
+<p align="center"><a href="../screenshots/foothold/01-welcome.jpg"><img src="../screenshots/foothold/01-welcome.jpg" width="31%" alt="Emotional Foothold: welcome"></a> <a href="../screenshots/foothold/02-home.jpg"><img src="../screenshots/foothold/02-home.jpg" width="31%" alt="Emotional Foothold: home"></a> <a href="../screenshots/foothold/03-feelings.jpg"><img src="../screenshots/foothold/03-feelings.jpg" width="31%" alt="Emotional Foothold: feelings"></a></p>
 
-## Advertising kit
+<details>
+<summary>Media kit and social copy</summary>
 
 **Tagline:** A quiet place to pause and think.
 
@@ -43,4 +40,8 @@ For people working through difficult experiences. You name what you're feeling, 
 
 **Hashtags:** #reflection #wellbeing #mindfulness #privacy
 
-[Back to all apps](../README.md)
+</details>
+
+---
+
+[All projects](../README.md) · Next project: [Advena Interstellar](advena-interstellar.md)

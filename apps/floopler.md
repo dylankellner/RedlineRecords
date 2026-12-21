@@ -1,13 +1,12 @@
+[Redline Records Studio](../README.md) / Home and everyday tools
+
 # Floopler
 
 **Draw it, furnish it, walk through it.**
 
-| | |
-|---|---|
-| Status | Available now |
-| Platform | Web browser (Mac download also offered on the site) |
-| Price | Free |
-| Get it | [Website](https://floopler.com) |
+Available now · Web browser (Mac download also offered on the site) · Free
+
+[Website](https://floopler.com)
 
 Free floor planning software that runs in your browser, for everything from landscaping to renovation design. Draw rooms, walls, doors and windows, furnish them, and explore the design in 3D.
 
@@ -22,9 +21,10 @@ Free floor planning software that runs in your browser, for everything from land
 
 ## Screenshots
 
-<img src="../screenshots/floopler/sample-house.jpg" width="720" alt="sample-house">
+<p align="center"><a href="../screenshots/floopler/sample-house.jpg"><img src="../screenshots/floopler/sample-house.jpg" width="100%" alt="Floopler: sample house"></a></p>
 
-## Advertising kit
+<details>
+<summary>Media kit and social copy</summary>
 
 **Tagline:** Draw it, furnish it, walk through it.
 
@@ -40,4 +40,8 @@ Free floor planning software that runs in your browser, for everything from land
 
 **Hashtags:** #floorplan #renovation #interiordesign #landscaping #diy
 
-[Back to all apps](../README.md)
+</details>
+
+---
+
+[All projects](../README.md) · Next project: [Scanny McScanface](scanny-mcscanface.md)

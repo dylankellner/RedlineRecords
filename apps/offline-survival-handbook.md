@@ -1,13 +1,12 @@
+[Redline Records Studio](../README.md) / Travel and outdoors
+
 # Offline Survival Handbook
 
 **When the internet goes down, this still works.**
 
-| | |
-|---|---|
-| Status | Available now |
-| Platform | iPhone, iPad |
-| Price | $2.99 one-off, no subscription |
-| Get it | [App Store](https://apps.apple.com/au/app/offline-survival-handbook/id6821921787) |
+Available now · iPhone, iPad · $2.99 one-off, no subscription
+
+[App Store](https://apps.apple.com/au/app/offline-survival-handbook/id6821921787)
 
 A completely offline survival library and toolkit for when the internet, power or phone network fails: first aid, health, water, food and cooking, shelter, repairs, power, disasters and more, plus family emergency plans you can share.
 
@@ -28,18 +27,14 @@ A completely offline survival library and toolkit for when the internet, power o
 
 ## Screenshots
 
-<img src="../screenshots/offline-survival-handbook/01-home.jpg" width="220" alt="01-home">
-<img src="../screenshots/offline-survival-handbook/02-sos.jpg" width="220" alt="02-sos">
-<img src="../screenshots/offline-survival-handbook/03-bleeding.jpg" width="220" alt="03-bleeding">
-<img src="../screenshots/offline-survival-handbook/04-first48.jpg" width="220" alt="04-first48">
-<img src="../screenshots/offline-survival-handbook/05-picture.jpg" width="220" alt="05-picture">
-<img src="../screenshots/offline-survival-handbook/06-tables.jpg" width="220" alt="06-tables">
-<img src="../screenshots/offline-survival-handbook/07-numbers.jpg" width="220" alt="07-numbers">
-<img src="../screenshots/offline-survival-handbook/08-phrases.jpg" width="220" alt="08-phrases">
-<img src="../screenshots/offline-survival-handbook/09-tools.jpg" width="220" alt="09-tools">
-<img src="../screenshots/offline-survival-handbook/10-about.jpg" width="220" alt="10-about">
+<p align="center"><a href="../screenshots/offline-survival-handbook/01-home.jpg"><img src="../screenshots/offline-survival-handbook/01-home.jpg" width="23%" alt="Offline Survival Handbook: home"></a> <a href="../screenshots/offline-survival-handbook/02-sos.jpg"><img src="../screenshots/offline-survival-handbook/02-sos.jpg" width="23%" alt="Offline Survival Handbook: sos"></a> <a href="../screenshots/offline-survival-handbook/03-bleeding.jpg"><img src="../screenshots/offline-survival-handbook/03-bleeding.jpg" width="23%" alt="Offline Survival Handbook: bleeding"></a> <a href="../screenshots/offline-survival-handbook/04-first48.jpg"><img src="../screenshots/offline-survival-handbook/04-first48.jpg" width="23%" alt="Offline Survival Handbook: first48"></a></p>
 
-## Advertising kit
+<p align="center"><a href="../screenshots/offline-survival-handbook/05-picture.jpg"><img src="../screenshots/offline-survival-handbook/05-picture.jpg" width="23%" alt="Offline Survival Handbook: picture"></a> <a href="../screenshots/offline-survival-handbook/06-tables.jpg"><img src="../screenshots/offline-survival-handbook/06-tables.jpg" width="23%" alt="Offline Survival Handbook: tables"></a> <a href="../screenshots/offline-survival-handbook/07-numbers.jpg"><img src="../screenshots/offline-survival-handbook/07-numbers.jpg" width="23%" alt="Offline Survival Handbook: numbers"></a> <a href="../screenshots/offline-survival-handbook/08-phrases.jpg"><img src="../screenshots/offline-survival-handbook/08-phrases.jpg" width="23%" alt="Offline Survival Handbook: phrases"></a></p>
+
+<p align="center"><a href="../screenshots/offline-survival-handbook/09-tools.jpg"><img src="../screenshots/offline-survival-handbook/09-tools.jpg" width="46%" alt="Offline Survival Handbook: tools"></a> <a href="../screenshots/offline-survival-handbook/10-about.jpg"><img src="../screenshots/offline-survival-handbook/10-about.jpg" width="46%" alt="Offline Survival Handbook: about"></a></p>
+
+<details>
+<summary>Media kit and social copy</summary>
 
 **Tagline:** When the internet goes down, this still works.
 
@@ -55,4 +50,8 @@ A completely offline survival library and toolkit for when the internet, power o
 
 **Hashtags:** #emergencypreparedness #appstore #firstaid #offline #camping #survival
 
-[Back to all apps](../README.md)
+</details>
+
+---
+
+[All projects](../README.md) · Next project: [Do I Panic Yet?](doipanicyet.md)

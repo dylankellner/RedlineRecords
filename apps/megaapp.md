@@ -1,12 +1,10 @@
+[Redline Records Studio](../README.md) / Studio projects
+
 # MegaApp
 
 **Every project on one screen.**
 
-| | |
-|---|---|
-| Status | Personal tools and websites |
-| Platform | macOS |
-| Price | Not for sale |
+Personal tools and websites · macOS · Not for sale
 
 The Mac app used to keep track of this whole collection. It detects the projects on the computer and shows each one's versions, status and to-dos in one place.
 
@@ -19,7 +17,8 @@ The Mac app used to keep track of this whole collection. It detects the projects
 - Issue tracking
 - Tools for planning social posts, videos and selling
 
-## Advertising kit
+<details>
+<summary>Media kit and social copy</summary>
 
 **Tagline:** Every project on one screen.
 
@@ -35,4 +34,8 @@ The Mac app used to keep track of this whole collection. It detects the projects
 
 **Hashtags:** #indiedev #macapp #buildinpublic
 
-[Back to all apps](../README.md)
+</details>
+
+---
+
+[All projects](../README.md) · Next project: [Santai Studio](santai-studio.md)

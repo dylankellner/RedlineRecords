@@ -1,12 +1,10 @@
+[Redline Records Studio](../README.md) / In development
+
 # Pocket Procrastinator
 
 **Pick up, play, put down.**
 
-| | |
-|---|---|
-| Status | In development |
-| Platform | iPhone (iOS 17 or later) |
-| Price | Free |
+In development · iPhone (iOS 17 or later) · Free
 
 A collection of fully offline word, number and quiz games: one app, one hub, sixteen games. Every game saves as you go.
 
@@ -20,13 +18,12 @@ A collection of fully offline word, number and quiz games: one app, one hub, six
 
 ## Screenshots
 
-<img src="../screenshots/pocket-procrastinator/01-hub.jpg" width="220" alt="01-hub">
-<img src="../screenshots/pocket-procrastinator/02-five-guess.jpg" width="220" alt="02-five-guess">
-<img src="../screenshots/pocket-procrastinator/03-wordworm.jpg" width="220" alt="03-wordworm">
-<img src="../screenshots/pocket-procrastinator/04-pixel-logic.jpg" width="220" alt="04-pixel-logic">
-<img src="../screenshots/pocket-procrastinator/05-spin-and-solve.jpg" width="220" alt="05-spin-and-solve">
+<p align="center"><a href="../screenshots/pocket-procrastinator/01-hub.jpg"><img src="../screenshots/pocket-procrastinator/01-hub.jpg" width="23%" alt="Pocket Procrastinator: hub"></a> <a href="../screenshots/pocket-procrastinator/02-five-guess.jpg"><img src="../screenshots/pocket-procrastinator/02-five-guess.jpg" width="23%" alt="Pocket Procrastinator: five guess"></a> <a href="../screenshots/pocket-procrastinator/03-wordworm.jpg"><img src="../screenshots/pocket-procrastinator/03-wordworm.jpg" width="23%" alt="Pocket Procrastinator: wordworm"></a> <a href="../screenshots/pocket-procrastinator/04-pixel-logic.jpg"><img src="../screenshots/pocket-procrastinator/04-pixel-logic.jpg" width="23%" alt="Pocket Procrastinator: pixel logic"></a></p>
 
-## Advertising kit
+<p align="center"><a href="../screenshots/pocket-procrastinator/05-spin-and-solve.jpg"><img src="../screenshots/pocket-procrastinator/05-spin-and-solve.jpg" width="31%" alt="Pocket Procrastinator: spin and solve"></a></p>
+
+<details>
+<summary>Media kit and social copy</summary>
 
 **Tagline:** Pick up, play, put down.
 
@@ -42,4 +39,8 @@ A collection of fully offline word, number and quiz games: one app, one hub, six
 
 **Hashtags:** #puzzlegames #wordgames #sudoku #offlinegames
 
-[Back to all apps](../README.md)
+</details>
+
+---
+
+[All projects](../README.md) · Next project: [Viera Remote](vieraremote.md)

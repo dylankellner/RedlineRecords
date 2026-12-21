@@ -1,12 +1,10 @@
+[Redline Records Studio](../README.md) / In development
+
 # Limen Unknown
 
 **Stand at the threshold, and look closely.**
 
-| | |
-|---|---|
-| Status | In development |
-| Platform | iPhone |
-| Price | Free |
+In development · iPhone · Free
 
 The paranormal, the spooky and the real-life creepy: unexplained events that keep you wondering, with the ordinary explanations and sources alongside.
 
@@ -23,9 +21,10 @@ The paranormal, the spooky and the real-life creepy: unexplained events that kee
 
 ## Screenshots
 
-<img src="../screenshots/limen-unknown/01-welcome.jpg" width="220" alt="01-welcome">
+<p align="center"><a href="../screenshots/limen-unknown/01-welcome.jpg"><img src="../screenshots/limen-unknown/01-welcome.jpg" width="31%" alt="Limen Unknown: welcome"></a></p>
 
-## Advertising kit
+<details>
+<summary>Media kit and social copy</summary>
 
 **Tagline:** Stand at the threshold, and look closely.
 
@@ -41,4 +40,8 @@ The paranormal, the spooky and the real-life creepy: unexplained events that kee
 
 **Hashtags:** #paranormal #mystery #folklore #cryptids
 
-[Back to all apps](../README.md)
+</details>
+
+---
+
+[All projects](../README.md) · Next project: [Pocket Procrastinator](pocket-procrastinator.md)

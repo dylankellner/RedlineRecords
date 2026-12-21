@@ -1,14 +1,16 @@
-# Promotion kit
+[Redline Records Studio](README.md)
 
-## The story in one line
-One person, a stack of free apps, and a belief that useful information shouldn't sit behind a paywall.
+# Studio media kit
 
-## Short bio
-I'm just a dude trying to make apps that are available 100% free, built using Claude Code. It's cost me quite a bit out of pocket for hosting and domains, but I just want to make things that benefit other people.
+## Featured app · Redline Records
 
-Each of these started as a gap I found personally: topics or tools I couldn't find, or that were locked behind a paywall. I think information should be free.
+A garage, logbook and workshop reference for Japanese car enthusiasts. More than two years of vehicle research sit alongside each owner's service history, modifications and running costs.
 
-The exceptions to "free" are Redline Records and Offline Survival Handbook, which are one-off purchases.
+[Product details and screenshots](apps/redline-records.md) · [Website](https://redlinerecords.com.au)
+
+## About the studio
+
+I build independent apps with help from Claude Code. Most are free to use. Redline Records and Offline Survival Handbook are one-off purchases that help with the cost of running the studio.
 
 ## Collection posts
 

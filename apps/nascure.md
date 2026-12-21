@@ -1,13 +1,12 @@
+[Redline Records Studio](../README.md) / Cyber security and self-hosting
+
 # NAScure
 
 **Home network security that runs on your NAS.**
 
-| | |
-|---|---|
-| Status | Available now |
-| Platform | Home NAS running ZimaOS or CasaOS (amd64 and arm64) |
-| Price | Free and open source (MIT) |
-| Get it | [Download nascure-1.0.0.zip](https://github.com/dylankellner/Claude/releases/download/nascure-v1.0.0/nascure-1.0.0.zip) · [Release notes and checksum](https://github.com/dylankellner/Claude/releases/tag/nascure-v1.0.0) |
+Available now · Home NAS running ZimaOS or CasaOS (amd64 and arm64) · Free and open source (MIT)
+
+[Download nascure-1.0.0.zip](https://github.com/dylankellner/Claude/releases/download/nascure-v1.0.0/nascure-1.0.0.zip) · [Release notes and checksum](https://github.com/dylankellner/Claude/releases/tag/nascure-v1.0.0)
 
 NAScure keeps watch over your home network from your NAS. It finds every device that joins, checks each one for weak spots, watches for leaked family passwords and for attacks on the companies you use, looks for signs of intrusion, and sends alerts to your phone. **Simple** mode says what to do next in plain words, for people without an IT background. **Expert** mode shows every port, software version and known flaw.
 
@@ -43,21 +42,18 @@ Open the address it prints, enter the setup code it shows, and choose a passcode
 
 ## Screenshots
 
-<img src="../screenshots/nascure/01-overview.jpg" width="240" alt="Overview">
-<img src="../screenshots/nascure/02-devices.jpg" width="240" alt="Devices">
-<img src="../screenshots/nascure/04-device.jpg" width="240" alt="A device and its risks">
-<img src="../screenshots/nascure/05-family.jpg" width="240" alt="Family breaches">
-<img src="../screenshots/nascure/06-threats.jpg" width="240" alt="Threats to companies you use">
-<img src="../screenshots/nascure/07-network.jpg" width="240" alt="Intrusion watch">
-<img src="../screenshots/nascure/08-logs.jpg" width="240" alt="Logs">
-<img src="../screenshots/nascure/09-score.jpg" width="240" alt="Why the score">
-<img src="../screenshots/nascure/10-setup.jpg" width="240" alt="First-run setup">
+<p align="center"><a href="../screenshots/nascure/01-overview.jpg"><img src="../screenshots/nascure/01-overview.jpg" width="23%" alt="NAScure: Overview"></a> <a href="../screenshots/nascure/02-devices.jpg"><img src="../screenshots/nascure/02-devices.jpg" width="23%" alt="NAScure: Devices"></a> <a href="../screenshots/nascure/04-device.jpg"><img src="../screenshots/nascure/04-device.jpg" width="23%" alt="NAScure: A device and its risks"></a> <a href="../screenshots/nascure/05-family.jpg"><img src="../screenshots/nascure/05-family.jpg" width="23%" alt="NAScure: Family breaches"></a></p>
 
-<img src="../screenshots/nascure/11-desktop-expert.jpg" width="820" alt="Expert mode on a computer">
+<p align="center"><a href="../screenshots/nascure/06-threats.jpg"><img src="../screenshots/nascure/06-threats.jpg" width="23%" alt="NAScure: Threats to companies you use"></a> <a href="../screenshots/nascure/07-network.jpg"><img src="../screenshots/nascure/07-network.jpg" width="23%" alt="NAScure: Intrusion watch"></a> <a href="../screenshots/nascure/08-logs.jpg"><img src="../screenshots/nascure/08-logs.jpg" width="23%" alt="NAScure: Logs"></a> <a href="../screenshots/nascure/09-score.jpg"><img src="../screenshots/nascure/09-score.jpg" width="23%" alt="NAScure: Why the score"></a></p>
+
+<p align="center"><a href="../screenshots/nascure/10-setup.jpg"><img src="../screenshots/nascure/10-setup.jpg" width="31%" alt="NAScure: First run setup"></a></p>
+
+<p align="center"><a href="../screenshots/nascure/11-desktop-expert.jpg"><img src="../screenshots/nascure/11-desktop-expert.jpg" width="100%" alt="NAScure: Expert mode on a computer"></a></p>
 
 Screenshots use a made-up household and network.
 
-## Advertising kit
+<details>
+<summary>Media kit and social copy</summary>
 
 **Tagline:** Home network security that runs on your NAS.
 
@@ -73,4 +69,8 @@ Screenshots use a made-up household and network.
 
 **Hashtags:** #cybersecurity #homelab #selfhosted #zimaos #casaos #opensource
 
-[Back to all apps](../README.md)
+</details>
+
+---
+
+[All projects](../README.md) · Next project: [NASbudget](nasbudget.md)

@@ -1,12 +1,10 @@
+[Redline Records Studio](../README.md) / Studio projects
+
 # Viera Remote
 
 **Your Mac is the remote.**
 
-| | |
-|---|---|
-| Status | Personal tools and websites |
-| Platform | macOS |
-| Price | Not for sale |
+Personal tools and websites · macOS · Not for sale
 
 A small Mac app that controls a Panasonic Viera TV over your home network.
 
@@ -20,9 +18,10 @@ A small Mac app that controls a Panasonic Viera TV over your home network.
 
 ## Screenshots
 
-<img src="../screenshots/vieraremote/icon.jpg" width="220" alt="icon">
+<p align="center"><a href="../screenshots/vieraremote/icon.jpg"><img src="../screenshots/vieraremote/icon.jpg" width="31%" alt="Viera Remote: icon"></a></p>
 
-## Advertising kit
+<details>
+<summary>Media kit and social copy</summary>
 
 **Tagline:** Your Mac is the remote.
 
@@ -38,4 +37,8 @@ A small Mac app that controls a Panasonic Viera TV over your home network.
 
 **Hashtags:** #macapp #homeentertainment
 
-[Back to all apps](../README.md)
+</details>
+
+---
+
+[All projects](../README.md) · Next project: [MegaApp](megaapp.md)

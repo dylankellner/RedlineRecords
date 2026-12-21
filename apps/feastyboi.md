@@ -1,13 +1,12 @@
+[Redline Records Studio](../README.md) / Home and everyday tools
+
 # FeastyBoi
 
 **Stop overpaying for dinner.**
 
-| | |
-|---|---|
-| Status | Available now |
-| Platform | Desktop Chromium browsers (Chrome, Edge, Brave) with the browser extension |
-| Price | Free |
-| Get it | [Website](https://feastyboi.com) |
+Available now · Desktop Chromium browsers (Chrome, Edge, Brave) with the browser extension · Free
+
+[Website](https://feastyboi.com)
 
 A way to find the best specials on Uber Eats. FeastyBoi looks at restaurants near you and ranks real meals by what they cost delivered, compared with what similar dishes cost elsewhere.
 
@@ -23,9 +22,10 @@ A way to find the best specials on Uber Eats. FeastyBoi looks at restaurants nea
 
 ## Screenshots
 
-<img src="../screenshots/feastyboi/website.jpg" width="720" alt="website">
+<p align="center"><a href="../screenshots/feastyboi/website.jpg"><img src="../screenshots/feastyboi/website.jpg" width="100%" alt="FeastyBoi: website"></a></p>
 
-## Advertising kit
+<details>
+<summary>Media kit and social copy</summary>
 
 **Tagline:** Stop overpaying for dinner.
 
@@ -41,4 +41,8 @@ A way to find the best specials on Uber Eats. FeastyBoi looks at restaurants nea
 
 **Hashtags:** #foodie #deals #savemoney #browserextension
 
-[Back to all apps](../README.md)
+</details>
+
+---
+
+[All projects](../README.md) · Next project: [The Card Game](the-card-game.md)

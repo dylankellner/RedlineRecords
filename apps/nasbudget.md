@@ -1,13 +1,12 @@
+[Redline Records Studio](../README.md) / Cyber security and self-hosting
+
 # NASbudget
 
 **Your household budget, on your own NAS.**
 
-| | |
-|---|---|
-| Status | Available now |
-| Platform | Home NAS running ZimaOS or CasaOS (amd64 and arm64); use it from any phone or computer at home |
-| Price | Free and open source (MIT) |
-| Get it | [Download nasbudget-1.0.0.zip](https://github.com/dylankellner/Claude/releases/download/nasbudget-v1.0.0/nasbudget-1.0.0.zip) · [Release notes and checksum](https://github.com/dylankellner/Claude/releases/tag/nasbudget-v1.0.0) |
+Available now · Home NAS running ZimaOS or CasaOS (amd64 and arm64); use it from any phone or computer at home · Free and open source (MIT)
+
+[Download nasbudget-1.0.0.zip](https://github.com/dylankellner/Claude/releases/download/nasbudget-v1.0.0/nasbudget-1.0.0.zip) · [Release notes and checksum](https://github.com/dylankellner/Claude/releases/tag/nasbudget-v1.0.0)
 
 A household budget that lives on your NAS instead of someone else's cloud. Put in your pay, bills, savings goals, home loan and super, and NASbudget shows what's left over each week, fortnight, month or year, and where you're heading. Everyone in the house opens the same budget on their phone, and a change on one phone appears on the others within seconds.
 
@@ -43,19 +42,16 @@ Open the address it prints, enter the setup code it shows, and choose a passcode
 
 ## Screenshots
 
-<img src="../screenshots/nasbudget/01-home.jpg" width="240" alt="Home">
-<img src="../screenshots/nasbudget/02-pay.jpg" width="240" alt="Pay">
-<img src="../screenshots/nasbudget/03-spending.jpg" width="240" alt="Spending">
-<img src="../screenshots/nasbudget/04-savings.jpg" width="240" alt="Savings">
-<img src="../screenshots/nasbudget/05-loan.jpg" width="240" alt="Home loan">
-<img src="../screenshots/nasbudget/06-super.jpg" width="240" alt="Super">
-<img src="../screenshots/nasbudget/07-setup.jpg" width="240" alt="First-run setup">
+<p align="center"><a href="../screenshots/nasbudget/01-home.jpg"><img src="../screenshots/nasbudget/01-home.jpg" width="23%" alt="NASbudget: Home"></a> <a href="../screenshots/nasbudget/02-pay.jpg"><img src="../screenshots/nasbudget/02-pay.jpg" width="23%" alt="NASbudget: Pay"></a> <a href="../screenshots/nasbudget/03-spending.jpg"><img src="../screenshots/nasbudget/03-spending.jpg" width="23%" alt="NASbudget: Spending"></a> <a href="../screenshots/nasbudget/04-savings.jpg"><img src="../screenshots/nasbudget/04-savings.jpg" width="23%" alt="NASbudget: Savings"></a></p>
 
-<img src="../screenshots/nasbudget/08-desktop.jpg" width="820" alt="NASbudget on a computer">
+<p align="center"><a href="../screenshots/nasbudget/05-loan.jpg"><img src="../screenshots/nasbudget/05-loan.jpg" width="31%" alt="NASbudget: Home loan"></a> <a href="../screenshots/nasbudget/06-super.jpg"><img src="../screenshots/nasbudget/06-super.jpg" width="31%" alt="NASbudget: Super"></a> <a href="../screenshots/nasbudget/07-setup.jpg"><img src="../screenshots/nasbudget/07-setup.jpg" width="31%" alt="NASbudget: First run setup"></a></p>
+
+<p align="center"><a href="../screenshots/nasbudget/08-desktop.jpg"><img src="../screenshots/nasbudget/08-desktop.jpg" width="100%" alt="NASbudget: NASbudget on a computer"></a></p>
 
 Screenshots use a made-up household.
 
-## Advertising kit
+<details>
+<summary>Media kit and social copy</summary>
 
 **Tagline:** Your household budget, on your own NAS.
 
@@ -71,4 +67,8 @@ Screenshots use a made-up household.
 
 **Hashtags:** #budget #personalfinance #selfhosted #homelab #zimaos #opensource
 
-[Back to all apps](../README.md)
+</details>
+
+---
+
+[All projects](../README.md) · Next project: [FareWatch](farewatch.md)

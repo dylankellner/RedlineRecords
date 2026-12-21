@@ -1,12 +1,10 @@
+[Redline Records Studio](../README.md) / Studio projects
+
 # Santai Studio
 
 **Marketing help for a small art studio.**
 
-| | |
-|---|---|
-| Status | Personal tools and websites |
-| Platform | Web app (phone first) |
-| Price | Not for sale |
+Personal tools and websites · Web app (phone first) · Not for sale
 
 A private web app that helps a small pottery and art studio with its marketing.
 
@@ -19,4 +17,6 @@ A private web app that helps a small pottery and art studio with its marketing.
 - Photo framing
 - Reviews, newsletter and pricing helpers
 
-[Back to all apps](../README.md)
+---
+
+[All projects](../README.md) · Next project: [Grandmaster Building](grandmaster-building.md)

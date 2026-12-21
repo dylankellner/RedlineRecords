@@ -1,13 +1,12 @@
+[Redline Records Studio](../README.md) / Home and everyday tools
+
 # The Card Game
 
 **The card game that gets harder every round.**
 
-| | |
-|---|---|
-| Status | Available now |
-| Platform | iPhone, iPad (Android in beta) |
-| Price | Free |
-| Get it | [Website](https://thebestcardgame.com) · [App Store](https://apps.apple.com/au/app/the-card-game/id6821740327) |
+Available now · iPhone, iPad (Android in beta) · Free
+
+[Website](https://thebestcardgame.com) · [App Store](https://apps.apple.com/au/app/the-card-game/id6821740327)
 
 A rummy-style game of runs, sets and changing wild cards for two to four players, lovingly played by my in-laws and family. Play the computer offline, or play friends nearby or across the world, free.
 
@@ -23,18 +22,16 @@ A rummy-style game of runs, sets and changing wild cards for two to four players
 
 ## Screenshots
 
-<img src="../screenshots/the-card-game/website.jpg" width="720" alt="website">
-<img src="../screenshots/the-card-game/01-home.jpg" width="220" alt="01-home">
-<img src="../screenshots/the-card-game/02-fourteen-cards.jpg" width="220" alt="02-fourteen-cards">
-<img src="../screenshots/the-card-game/03-piles.jpg" width="220" alt="03-piles">
-<img src="../screenshots/the-card-game/04-card-backs.jpg" width="220" alt="04-card-backs">
-<img src="../screenshots/the-card-game/05-online.jpg" width="220" alt="05-online">
-<img src="../screenshots/the-card-game/06-lobby.jpg" width="220" alt="06-lobby">
-<img src="../screenshots/the-card-game/07-tutorial-how-to-go-out.jpg" width="220" alt="07-tutorial-how-to-go-out">
-<img src="../screenshots/the-card-game/08-tutorial-wild-cards.jpg" width="220" alt="08-tutorial-wild-cards">
-<img src="../screenshots/the-card-game/09-round-complete.jpg" width="220" alt="09-round-complete">
+<p align="center"><a href="../screenshots/the-card-game/website.jpg"><img src="../screenshots/the-card-game/website.jpg" width="100%" alt="The Card Game: website"></a></p>
 
-## Advertising kit
+<p align="center"><a href="../screenshots/the-card-game/01-home.jpg"><img src="../screenshots/the-card-game/01-home.jpg" width="23%" alt="The Card Game: home"></a> <a href="../screenshots/the-card-game/02-fourteen-cards.jpg"><img src="../screenshots/the-card-game/02-fourteen-cards.jpg" width="23%" alt="The Card Game: fourteen cards"></a> <a href="../screenshots/the-card-game/03-piles.jpg"><img src="../screenshots/the-card-game/03-piles.jpg" width="23%" alt="The Card Game: piles"></a> <a href="../screenshots/the-card-game/04-card-backs.jpg"><img src="../screenshots/the-card-game/04-card-backs.jpg" width="23%" alt="The Card Game: card backs"></a></p>
+
+<p align="center"><a href="../screenshots/the-card-game/05-online.jpg"><img src="../screenshots/the-card-game/05-online.jpg" width="23%" alt="The Card Game: online"></a> <a href="../screenshots/the-card-game/06-lobby.jpg"><img src="../screenshots/the-card-game/06-lobby.jpg" width="23%" alt="The Card Game: lobby"></a> <a href="../screenshots/the-card-game/07-tutorial-how-to-go-out.jpg"><img src="../screenshots/the-card-game/07-tutorial-how-to-go-out.jpg" width="23%" alt="The Card Game: tutorial how to go out"></a> <a href="../screenshots/the-card-game/08-tutorial-wild-cards.jpg"><img src="../screenshots/the-card-game/08-tutorial-wild-cards.jpg" width="23%" alt="The Card Game: tutorial wild cards"></a></p>
+
+<p align="center"><a href="../screenshots/the-card-game/09-round-complete.jpg"><img src="../screenshots/the-card-game/09-round-complete.jpg" width="31%" alt="The Card Game: round complete"></a></p>
+
+<details>
+<summary>Media kit and social copy</summary>
 
 **Tagline:** The card game that gets harder every round.
 
@@ -50,4 +47,8 @@ A rummy-style game of runs, sets and changing wild cards for two to four players
 
 **Hashtags:** #cardgame #rummy #familygames #iosgames #freegame
 
-[Back to all apps](../README.md)
+</details>
+
+---
+
+[All projects](../README.md) · Next project: [Assure18](assure18.md)

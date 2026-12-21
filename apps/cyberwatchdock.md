@@ -1,13 +1,12 @@
+[Redline Records Studio](../README.md) / Cyber security and self-hosting
+
 # CyberWatchDock
 
 **Know about the big hacks before the headlines do.**
 
-| | |
-|---|---|
-| Status | Available now |
-| Platform | macOS menu bar and Windows system tray |
-| Price | Free |
-| Get it | [Website](https://cyberwatchdock.com) |
+Available now · macOS menu bar and Windows system tray · Free
+
+[Website](https://cyberwatchdock.com)
 
 A free menu bar and system tray app that checks trusted sources every 15 minutes and flags major breaches, hacks, ransomware and zero-day exploits. The icon shows how many events were raised in the last hour, with a traffic light for the worst of them. Click it for a short list of what's going on.
 
@@ -27,11 +26,10 @@ A free menu bar and system tray app that checks trusted sources every 15 minutes
 
 ## Screenshots
 
-<img src="../screenshots/cyberwatchdock/01-feed.jpg" width="280" alt="01-feed">
-<img src="../screenshots/cyberwatchdock/02-why-rated.jpg" width="280" alt="02-why-rated">
-<img src="../screenshots/cyberwatchdock/03-settings.jpg" width="420" alt="03-settings">
+<p align="center"><a href="../screenshots/cyberwatchdock/01-feed.jpg"><img src="../screenshots/cyberwatchdock/01-feed.jpg" width="31%" alt="CyberWatchDock: feed"></a> <a href="../screenshots/cyberwatchdock/02-why-rated.jpg"><img src="../screenshots/cyberwatchdock/02-why-rated.jpg" width="31%" alt="CyberWatchDock: why rated"></a> <a href="../screenshots/cyberwatchdock/03-settings.jpg"><img src="../screenshots/cyberwatchdock/03-settings.jpg" width="31%" alt="CyberWatchDock: settings"></a></p>
 
-## Advertising kit
+<details>
+<summary>Media kit and social copy</summary>
 
 **Tagline:** Know about the big hacks before the headlines do.
 
@@ -47,4 +45,8 @@ A free menu bar and system tray app that checks trusted sources every 15 minutes
 
 **Hashtags:** #cybersecurity #infosec #macapp #windows #freeapps
 
-[Back to all apps](../README.md)
+</details>
+
+---
+
+[All projects](../README.md) · Next project: [NAScure](nascure.md)

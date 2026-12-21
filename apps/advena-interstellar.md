@@ -1,12 +1,10 @@
+[Redline Records Studio](../README.md) / In development
+
 # Advena Interstellar
 
 **Look up. Check the record.**
 
-| | |
-|---|---|
-| Status | In development |
-| Platform | iPhone |
-| Price | Free |
+In development · iPhone · Free
 
 Exploring space, the universe and our part in it: from a universe simulator to UAP case files, the government record, the search for life and stories from the Art Bell era of late-night radio.
 
@@ -22,11 +20,10 @@ Exploring space, the universe and our part in it: from a universe simulator to U
 
 ## Screenshots
 
-<img src="../screenshots/advena-interstellar/01-welcome.jpg" width="220" alt="01-welcome">
-<img src="../screenshots/advena-interstellar/02-home.jpg" width="220" alt="02-home">
-<img src="../screenshots/advena-interstellar/03-case-files.jpg" width="220" alt="03-case-files">
+<p align="center"><a href="../screenshots/advena-interstellar/01-welcome.jpg"><img src="../screenshots/advena-interstellar/01-welcome.jpg" width="31%" alt="Advena Interstellar: welcome"></a> <a href="../screenshots/advena-interstellar/02-home.jpg"><img src="../screenshots/advena-interstellar/02-home.jpg" width="31%" alt="Advena Interstellar: home"></a> <a href="../screenshots/advena-interstellar/03-case-files.jpg"><img src="../screenshots/advena-interstellar/03-case-files.jpg" width="31%" alt="Advena Interstellar: case files"></a></p>
 
-## Advertising kit
+<details>
+<summary>Media kit and social copy</summary>
 
 **Tagline:** Look up. Check the record.
 
@@ -42,4 +39,8 @@ Exploring space, the universe and our part in it: from a universe simulator to U
 
 **Hashtags:** #space #astronomy #uap #ufo #science
 
-[Back to all apps](../README.md)
+</details>
+
+---
+
+[All projects](../README.md) · Next project: [Lumina Aura](lumina-aura.md)
