@@ -1,0 +1,848 @@
+{
+  "libraryVersion": "0.1-draft",
+  "source": "ASD Essentials for enterprise IT, published 15 October 2026, https://www.cyber.gov.au/essentials/publication/essentials-for-enterprise-it (Australian Signals Directorate)",
+  "criteria": [
+    {
+      "id": "ASD-01",
+      "principle": "GOV-01",
+      "domains": [
+        "Governance and culture"
+      ],
+      "action": "Formally define and establish executive and board-level accountabilities for cyber security, including setting, monitoring and adjusting organisational risk appetite, and review these accountabilities at a defined cadence.",
+      "evidence": [
+        "roles",
+        "minutes"
+      ]
+    },
+    {
+      "id": "ASD-02",
+      "principle": "GOV-08",
+      "domains": [
+        "Governance and culture"
+      ],
+      "action": "Establish and maintain executive accountability for the use, governance and risk management of artificial intelligence within the organisation.",
+      "evidence": [
+        "ai",
+        "roles"
+      ]
+    },
+    {
+      "id": "ASD-03",
+      "principle": "GOV-04",
+      "domains": [
+        "Governance and culture"
+      ],
+      "action": "Assign sufficient cyber security personnel and resources with the required skills to operate, monitor, maintain and manage the lifecycle of security controls and define cyber security responsibilities within role descriptions.",
+      "evidence": [
+        "resourcing",
+        "roles"
+      ]
+    },
+    {
+      "id": "ASD-04",
+      "principle": "GOV-04",
+      "domains": [
+        "Governance and culture"
+      ],
+      "action": "Periodically review cyber security resourcing against cyber threat trends, cyber security incident outcomes and organisational changes.",
+      "evidence": [
+        "resourcing",
+        "roles"
+      ]
+    },
+    {
+      "id": "ASD-05",
+      "principle": "GOV-03",
+      "domains": [
+        "Governance and culture"
+      ],
+      "action": "Establish and maintain a risk management methodology and plan that is used to assess and treat cyber security risks.",
+      "evidence": [
+        "riskmethod",
+        "riskreg"
+      ]
+    },
+    {
+      "id": "ASD-06",
+      "principle": "GOV-11",
+      "domains": [
+        "Governance and culture"
+      ],
+      "action": "Select and engage suppliers of software, hardware and services on the basis of a cyber supply chain risk assessment proportionate to the risk the supplier introduces, and retain appropriate assurance evidence to support the decision.",
+      "evidence": [
+        "suppliers",
+        "contracts"
+      ]
+    },
+    {
+      "id": "ASD-07",
+      "principle": "GOV-11",
+      "domains": [
+        "Governance and culture"
+      ],
+      "action": "Maintain current assurance that suppliers continue to meet their cyber security commitments, and act when that assurance lapses or the supplier's risk changes.",
+      "evidence": [
+        "suppliers",
+        "contracts"
+      ]
+    },
+    {
+      "id": "ASD-08",
+      "principle": "GOV-14",
+      "domains": [
+        "Governance and culture"
+      ],
+      "action": "Establish and maintain a process for identifying, assessing and treating cyber security risks associated with legacy systems and unsupported technologies through compensating controls, enhanced monitoring and assurance until the systems can be removed or replaced.",
+      "evidence": [
+        "unsupported",
+        "riskreg"
+      ]
+    },
+    {
+      "id": "ASD-09",
+      "principle": "PRO-14",
+      "domains": [
+        "Governance and culture"
+      ],
+      "action": "Update and provide cyber security awareness training on a regular basis to reflect current threats and operational considerations.",
+      "evidence": [
+        "training"
+      ]
+    },
+    {
+      "id": "ASD-10",
+      "principle": "IDE-01",
+      "domains": [
+        "Visibility and response"
+      ],
+      "action": "Use an approved asset inventory mechanism that supports automated discovery to detect new and changed physical and non-physical assets.",
+      "evidence": [
+        "assets"
+      ]
+    },
+    {
+      "id": "ASD-11",
+      "principle": "IDE-04",
+      "domains": [
+        "Visibility and response"
+      ],
+      "action": "Identify relevant weaknesses, malicious actor techniques and cyber threat behaviours when undertaking risk assessments and review these inputs on a continuous basis.",
+      "evidence": [
+        "threat",
+        "riskreg"
+      ]
+    },
+    {
+      "id": "ASD-12",
+      "principle": "PRO-13",
+      "domains": [
+        "Visibility and response"
+      ],
+      "action": "Identify unsecured keys, secrets and credentials by regularly scanning codebases, configuration files, file shares and user collaboration platforms.",
+      "evidence": [
+        "mfa",
+        "secrets",
+        "accessproc"
+      ]
+    },
+    {
+      "id": "ASD-13",
+      "principle": "DET-01",
+      "domains": [
+        "Visibility and response"
+      ],
+      "action": "Establish a centralised event log storage capability that protects logs from unauthorised access or modification.",
+      "evidence": [
+        "logging"
+      ]
+    },
+    {
+      "id": "ASD-14",
+      "principle": "DET-02",
+      "domains": [
+        "Visibility and response"
+      ],
+      "action": "Ensure detection logic identifies unauthorised changes, anomalous authentication activity and suspicious software execution.",
+      "evidence": [
+        "detection",
+        "logging"
+      ]
+    },
+    {
+      "id": "ASD-15",
+      "principle": "DET-03",
+      "domains": [
+        "Visibility and response"
+      ],
+      "action": "Triage alerts and events in a timely manner to determine whether cyber security incident thresholds have been met.",
+      "evidence": [
+        "detection",
+        "incidents"
+      ]
+    },
+    {
+      "id": "ASD-16",
+      "principle": "DET-03",
+      "domains": [
+        "Visibility and response"
+      ],
+      "action": "Use indicators from across identities, applications, data and infrastructure activity rather than isolated signals when identifying cyber security incidents.",
+      "evidence": [
+        "detection",
+        "incidents"
+      ]
+    },
+    {
+      "id": "ASD-17",
+      "principle": "DET-05",
+      "domains": [
+        "Visibility and response"
+      ],
+      "action": "Review detection coverage periodically to identify gaps arising from new assets, services or architectural changes.",
+      "evidence": [
+        "detection"
+      ]
+    },
+    {
+      "id": "ASD-18",
+      "principle": "RES-05",
+      "domains": [
+        "Visibility and response"
+      ],
+      "action": "Integrate external coordination obligations into cyber security incident response activities where required.",
+      "evidence": [
+        "incidentplan",
+        "incidents"
+      ]
+    },
+    {
+      "id": "ASD-19",
+      "principle": "RES-03",
+      "domains": [
+        "Visibility and response"
+      ],
+      "action": "Use documented, tested and approved cyber security incident response procedures when responding to cyber security incidents.",
+      "evidence": [
+        "incidentplan",
+        "exercise"
+      ]
+    },
+    {
+      "id": "ASD-20",
+      "principle": "RES-04",
+      "domains": [
+        "Visibility and response"
+      ],
+      "action": "Perform post-cyber security incident reviews to identify the security gaps that enabled each stage of the cyber security incident.",
+      "evidence": [
+        "incidents",
+        "corrective"
+      ]
+    },
+    {
+      "id": "ASD-21",
+      "principle": "RES-04",
+      "domains": [
+        "Visibility and response"
+      ],
+      "action": "Evaluate the monitoring coverage and cyber security incident response procedures following cyber security incidents.",
+      "evidence": [
+        "incidents",
+        "corrective"
+      ]
+    },
+    {
+      "id": "ASD-22",
+      "principle": "IDE-01",
+      "domains": [
+        "Boundary services",
+        "Identity services",
+        "Critical processes and services",
+        "Privileged environments",
+        "Business systems",
+        "User devices"
+      ],
+      "action": "Maintain current records of assets including infrastructure, operating systems, applications, identities, credentials and data.",
+      "evidence": [
+        "assets"
+      ]
+    },
+    {
+      "id": "ASD-23",
+      "principle": "PRO-01",
+      "domains": [
+        "Boundary services",
+        "Identity services",
+        "Critical processes and services",
+        "Privileged environments",
+        "Business systems",
+        "User devices"
+      ],
+      "action": "Design systems securely to provide visibility, enforce authorised access, protect data, minimise required and default privileges, limit exposed services and remove unnecessary functionality.",
+      "evidence": [
+        "devsec",
+        "projects",
+        "baseline"
+      ]
+    },
+    {
+      "id": "ASD-24",
+      "principle": "PRO-01",
+      "domains": [
+        "Boundary services",
+        "Identity services",
+        "Critical processes and services",
+        "Privileged environments",
+        "Business systems",
+        "User devices"
+      ],
+      "action": "Secure build and deployment processes to enforce controls consistently across systems.",
+      "evidence": [
+        "devsec",
+        "projects",
+        "baseline"
+      ]
+    },
+    {
+      "id": "ASD-25",
+      "principle": "PRO-16",
+      "domains": [
+        "Boundary services",
+        "Identity services",
+        "Critical processes and services",
+        "Privileged environments",
+        "Business systems",
+        "User devices"
+      ],
+      "action": "Assess the integrity and authenticity of software, components and updates before use, and verify provenance where suitable supplier evidence is available.",
+      "evidence": [
+        "suppliers",
+        "threat"
+      ]
+    },
+    {
+      "id": "ASD-26",
+      "principle": "PRO-16",
+      "domains": [
+        "Boundary services",
+        "Identity services",
+        "Critical processes and services",
+        "Privileged environments"
+      ],
+      "action": "Use vendor advisories and threat intelligence to maintain awareness of supplier, product and component exposure to compromise, and act within timeframes proportionate to the risk.",
+      "evidence": [
+        "suppliers",
+        "threat"
+      ]
+    },
+    {
+      "id": "ASD-27",
+      "principle": "PRO-13",
+      "domains": [
+        "Boundary services",
+        "Identity services",
+        "Critical processes and services",
+        "Privileged environments",
+        "Business systems",
+        "User devices"
+      ],
+      "action": "Identify and disable or remove default and unused accounts regularly, permitting exceptions only where the account is documented, justified, hardened and monitored.",
+      "evidence": [
+        "mfa",
+        "secrets",
+        "accessproc"
+      ]
+    },
+    {
+      "id": "ASD-28",
+      "principle": "PRO-13",
+      "domains": [
+        "Boundary services",
+        "Identity services",
+        "Critical processes and services",
+        "Privileged environments",
+        "Business systems"
+      ],
+      "action": "Store authentication keys, secrets and tokens in approved secure repositories with access controls, including MFA.",
+      "evidence": [
+        "mfa",
+        "secrets",
+        "accessproc"
+      ]
+    },
+    {
+      "id": "ASD-29",
+      "principle": "PRO-13",
+      "domains": [
+        "Boundary services",
+        "Identity services",
+        "Critical processes and services",
+        "Privileged environments",
+        "Business systems",
+        "User devices"
+      ],
+      "action": "Use phishing-resistant MFA for users authenticating to systems, including from untrusted, external or high-risk locations.",
+      "evidence": [
+        "mfa",
+        "secrets",
+        "accessproc"
+      ]
+    },
+    {
+      "id": "ASD-30",
+      "principle": "PRO-13",
+      "domains": [
+        "Boundary services",
+        "Identity services",
+        "Critical processes and services",
+        "Privileged environments",
+        "Business systems",
+        "User devices"
+      ],
+      "action": "Disable legacy authentication protocols or, where this is not feasible, restrict and monitor their use, apply compensating controls and establish a time-bound decommissioning plan.",
+      "evidence": [
+        "mfa",
+        "secrets",
+        "accessproc"
+      ]
+    },
+    {
+      "id": "ASD-31",
+      "principle": "PRO-13",
+      "domains": [
+        "Boundary services",
+        "Identity services",
+        "Critical processes and services",
+        "Privileged environments",
+        "Business systems",
+        "User devices"
+      ],
+      "action": "Ensure that user, machine, system and service account credentials are unique per system or account, particularly in high-privilege contexts.",
+      "evidence": [
+        "mfa",
+        "secrets",
+        "accessproc"
+      ]
+    },
+    {
+      "id": "ASD-32",
+      "principle": "PRO-12",
+      "domains": [
+        "Boundary services",
+        "Identity services",
+        "Critical processes and services",
+        "Privileged environments",
+        "Business systems",
+        "User devices"
+      ],
+      "action": "Periodically review and update access privileges in alignment with current roles, duties and business requirements.",
+      "evidence": [
+        "accessreview",
+        "privileged"
+      ]
+    },
+    {
+      "id": "ASD-33",
+      "principle": "PRO-12",
+      "domains": [
+        "Boundary services",
+        "Identity services",
+        "Critical processes and services",
+        "Privileged environments"
+      ],
+      "action": "Grant only authorised administrative roles permissions to create, modify or delete accounts and roles, and access privileged functions or applications.",
+      "evidence": [
+        "accessreview",
+        "privileged"
+      ]
+    },
+    {
+      "id": "ASD-34",
+      "principle": "PRO-12",
+      "domains": [
+        "Boundary services",
+        "Identity services",
+        "Critical processes and services",
+        "Privileged environments"
+      ],
+      "action": "Provision user, administrative and non-person accounts with only the minimum access and privileges required to perform defined operational functions.",
+      "evidence": [
+        "accessreview",
+        "privileged"
+      ]
+    },
+    {
+      "id": "ASD-35",
+      "principle": "PRO-05",
+      "domains": [
+        "Boundary services",
+        "Identity services",
+        "Critical processes and services",
+        "Privileged environments"
+      ],
+      "action": "Ensure administrative activities can only be performed from dedicated and hardened environments that are isolated from unprivileged user workloads.",
+      "evidence": [
+        "privileged",
+        "logging"
+      ]
+    },
+    {
+      "id": "ASD-36",
+      "principle": "PRO-05",
+      "domains": [
+        "Boundary services",
+        "Identity services",
+        "Critical processes and services",
+        "Privileged environments"
+      ],
+      "action": "Enforce explicit session establishment controls before privileged actions are permitted, including the use of time-bound privilege grants.",
+      "evidence": [
+        "privileged",
+        "logging"
+      ]
+    },
+    {
+      "id": "ASD-37",
+      "principle": "PRO-05",
+      "domains": [
+        "Boundary services",
+        "Identity services",
+        "Critical processes and services",
+        "Privileged environments"
+      ],
+      "action": "Record all administrative or management actions that modify systems, configurations or controls, including the details of the associated user, timestamp and target.",
+      "evidence": [
+        "privileged",
+        "logging"
+      ]
+    },
+    {
+      "id": "ASD-38",
+      "principle": "PRO-04",
+      "domains": [
+        "Boundary services",
+        "Identity services",
+        "Critical processes and services",
+        "Privileged environments",
+        "Business systems",
+        "User devices"
+      ],
+      "action": "Define approved configuration baselines, informed by vendor and industry hardening guidance, that disable or remove unnecessary services, insecure settings, and unsupported or weak communication protocols.",
+      "evidence": [
+        "baseline"
+      ]
+    },
+    {
+      "id": "ASD-39",
+      "principle": "PRO-04",
+      "domains": [
+        "Boundary services",
+        "Identity services",
+        "Critical processes and services",
+        "Privileged environments",
+        "Business systems",
+        "User devices"
+      ],
+      "action": "Deploy approved configuration baselines on systems, including infrastructure, operating systems and applications.",
+      "evidence": [
+        "baseline"
+      ]
+    },
+    {
+      "id": "ASD-40",
+      "principle": "PRO-04",
+      "domains": [
+        "Boundary services",
+        "Identity services",
+        "Critical processes and services",
+        "Privileged environments",
+        "Business systems",
+        "User devices"
+      ],
+      "action": "Detect and respond to configuration drift using scheduled technical assessments and, where supported, automated monitoring, based on system criticality and change rate.",
+      "evidence": [
+        "baseline"
+      ]
+    },
+    {
+      "id": "ASD-41",
+      "principle": "PRO-06",
+      "domains": [
+        "Boundary services",
+        "Identity services",
+        "Critical processes and services",
+        "Privileged environments",
+        "Business systems",
+        "User devices"
+      ],
+      "action": "Identify known software and configuration weaknesses of assets through continuous and repeatable assessment activities, including vulnerability scanning activities.",
+      "evidence": [
+        "vulnscan",
+        "patching"
+      ]
+    },
+    {
+      "id": "ASD-42",
+      "principle": "PRO-06",
+      "domains": [
+        "Boundary services",
+        "Identity services",
+        "Critical processes and services",
+        "Privileged environments",
+        "Business systems",
+        "User devices"
+      ],
+      "action": "Apply security patches or updates within defined risk-based timeframes or automatically where operational impact is low.",
+      "evidence": [
+        "vulnscan",
+        "patching"
+      ]
+    },
+    {
+      "id": "ASD-43",
+      "principle": "PRO-06",
+      "domains": [
+        "Boundary services",
+        "Identity services",
+        "Critical processes and services",
+        "Privileged environments",
+        "Business systems",
+        "User devices"
+      ],
+      "action": "Remediate or mitigate vulnerabilities exceeding defined risk thresholds within defined timeframes based on exploitation, exposure, criticality, impact and compensating controls, and verify treatment effectiveness.",
+      "evidence": [
+        "vulnscan",
+        "patching"
+      ]
+    },
+    {
+      "id": "ASD-44",
+      "principle": "PRO-07",
+      "domains": [
+        "Boundary services",
+        "Identity services",
+        "Critical processes and services",
+        "Privileged environments",
+        "Business systems",
+        "User devices"
+      ],
+      "action": "Permit only supported, verified and organisation-authorised software to execute on systems, with exceptions minimised, formally risk accepted, time-bound, monitored and regularly reviewed.",
+      "evidence": [
+        "appcontrol",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "ASD-45",
+      "principle": "PRO-07",
+      "domains": [
+        "Boundary services",
+        "Identity services",
+        "Critical processes and services",
+        "Privileged environments",
+        "Business systems",
+        "User devices"
+      ],
+      "action": "Restrict administrative and management tooling to approved software sets and executed from only authorised, known locations.",
+      "evidence": [
+        "appcontrol",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "ASD-46",
+      "principle": "PRO-10",
+      "domains": [
+        "Boundary services",
+        "Identity services",
+        "Critical processes and services",
+        "Privileged environments",
+        "Business systems"
+      ],
+      "action": "Back up important data, applications and settings on a defined schedule to secure, resilient storage protected by encryption and immutable, offline, logically isolated or equivalent controls.",
+      "evidence": [
+        "backup",
+        "restore"
+      ]
+    },
+    {
+      "id": "ASD-47",
+      "principle": "PRO-10",
+      "domains": [
+        "Boundary services",
+        "Identity services",
+        "Critical processes and services",
+        "Privileged environments",
+        "Business systems"
+      ],
+      "action": "Isolate backup repositories from general user environments and production workloads, ensuring they are separated from primary systems to prevent unauthorised access, modification or deletion.",
+      "evidence": [
+        "backup",
+        "restore"
+      ]
+    },
+    {
+      "id": "ASD-48",
+      "principle": "PRO-10",
+      "domains": [
+        "Boundary services",
+        "Identity services",
+        "Critical processes and services",
+        "Privileged environments",
+        "Business systems"
+      ],
+      "action": "Conduct regular testing of backup and restoration procedures to ensure that backups are reliable and capable of meeting defined recovery time objectives and recovery point objectives.",
+      "evidence": [
+        "backup",
+        "restore"
+      ]
+    },
+    {
+      "id": "ASD-49",
+      "principle": "PRO-18",
+      "domains": [
+        "Boundary services",
+        "Identity services",
+        "Critical processes and services",
+        "Privileged environments",
+        "Business systems"
+      ],
+      "action": "Isolate systems within network zones based on business criticality and trust level, and restrict and monitor inbound and outbound access to explicitly approved pathways and services.",
+      "evidence": [
+        "network"
+      ]
+    },
+    {
+      "id": "ASD-50",
+      "principle": "PRO-18",
+      "domains": [
+        "Boundary services",
+        "Identity services",
+        "Critical processes and services",
+        "Privileged environments",
+        "Business systems"
+      ],
+      "action": "Limit lateral movement between, and within, network segments to explicitly approved pathways and services, based on business requirements and trust levels.",
+      "evidence": [
+        "network"
+      ]
+    },
+    {
+      "id": "ASD-51",
+      "principle": "PRO-09",
+      "domains": [
+        "Boundary services",
+        "Identity services",
+        "Critical processes and services",
+        "Privileged environments",
+        "Business systems"
+      ],
+      "action": "Inspect outbound content flows to detect unauthorised transfer of sensitive or high-value data.",
+      "evidence": [
+        "filtering"
+      ]
+    },
+    {
+      "id": "ASD-52",
+      "principle": "PRO-09",
+      "domains": [
+        "Boundary services",
+        "Critical processes and services"
+      ],
+      "action": "Block outbound network connections to known malicious or untrusted destinations.",
+      "evidence": [
+        "filtering"
+      ]
+    },
+    {
+      "id": "ASD-53",
+      "principle": "PRO-09",
+      "domains": [
+        "Boundary services",
+        "Critical processes and services"
+      ],
+      "action": "Inspect inbound content from external or untrusted sources to prevent delivery of malicious or unsafe content.",
+      "evidence": [
+        "filtering"
+      ]
+    },
+    {
+      "id": "ASD-54",
+      "principle": "PRO-14",
+      "domains": [
+        "Boundary services",
+        "Identity services",
+        "Critical processes and services",
+        "Privileged environments"
+      ],
+      "action": "Ensure all personnel receive cyber security awareness training, that is tailored to how they will interact with systems, applications and data in their assigned roles, before being granted access to organisational systems and data.",
+      "evidence": [
+        "training"
+      ]
+    },
+    {
+      "id": "ASD-55",
+      "principle": "DET-01",
+      "domains": [
+        "Boundary services",
+        "Identity services",
+        "Critical processes and services",
+        "Privileged environments",
+        "Business systems",
+        "User devices"
+      ],
+      "action": "Protect event logs from unauthorised access, modification or deletion, including by encrypting them during transit and at rest and securing the systems and accounts used to store, manage and analyse them.",
+      "evidence": [
+        "logging"
+      ]
+    },
+    {
+      "id": "ASD-56",
+      "principle": "DET-01",
+      "domains": [
+        "Boundary services",
+        "Identity services",
+        "Critical processes and services",
+        "Privileged environments",
+        "Business systems",
+        "User devices"
+      ],
+      "action": "Forward high-value, security-relevant event logs and configuration changes from infrastructure, operating systems and applications to a central log storage capability.",
+      "evidence": [
+        "logging"
+      ]
+    },
+    {
+      "id": "ASD-57",
+      "principle": "DET-04",
+      "domains": [
+        "Boundary services",
+        "Identity services",
+        "Critical processes and services",
+        "Privileged environments"
+      ],
+      "action": "Continuously monitor and analyse software execution behaviour on systems to detect where legitimate tools and utilities are being used for malicious purposes.",
+      "evidence": [
+        "detection",
+        "appcontrol"
+      ]
+    },
+    {
+      "id": "ASD-58",
+      "principle": "DET-02",
+      "domains": [
+        "Boundary services",
+        "Identity services",
+        "Critical processes and services",
+        "Privileged environments",
+        "Business systems",
+        "User devices"
+      ],
+      "action": "Ensure event logs are normalised, time-synchronised and enriched to support correlation across systems and environments.",
+      "evidence": [
+        "detection",
+        "logging"
+      ]
+    }
+  ]
+}

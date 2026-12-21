@@ -1,0 +1,38 @@
+Assure18
+Copyright 2026 The Assure18 authors
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Assure18 is an independent project. It is not a government product, and it is not
+associated with, run by or endorsed by any government department or agency, including
+the Queensland Government and the Australian Signals Directorate, or by ISO.
+
+Third-party material
+--------------------
+
+library/qgea-frameworks.json, library/essential-eight.json,
+library/iso27001-annex-a.json and library/iso27001-clauses.json take question
+wording, answer options, references and titles from the Information Security
+Annual Return Data submission template 2026 v4.0.1, (c) State of Queensland,
+licensed under Creative Commons Attribution 4.0 International (CC BY 4.0),
+https://creativecommons.org/licenses/by/4.0/. The assessment questions marked as
+original in those files are this project's own work.
+
+library/is18.json follows the structure of the Information and cyber security
+policy (IS18) v10.0.0, published by the Queensland Government. The questions in
+it are this project's own work.
+
+library/asd-essentials.json summarises ASD Essentials for enterprise IT (published
+15 October 2026), (c) Commonwealth of Australia (Australian Signals Directorate),
+https://www.cyber.gov.au/, used under the terms published on that website.
+
+ISO/IEC 27001 clause and control numbers and titles are used as references only.
+No ISO text is reproduced. ISO/IEC 27001 is a standard of the International
+Organization for Standardization and the International Electrotechnical Commission.
+
+The official IS18 templates are not part of this project. Each organisation
+downloads them from the Queensland Government (see reference/README.md).
+
+The Windows installer built by tools/build_msi.py includes the Python embeddable
+package, (c) Python Software Foundation, under the Python Software Foundation
+License Version 2 (https://docs.python.org/3/license.html).

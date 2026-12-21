@@ -1,0 +1,55 @@
+name: Checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      # Pinned to a commit, so a changed tag can't change what runs here (actions/checkout v7.0.1).
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+
+      - name: Python and JavaScript compile
+        run: |
+          python3 --version
+          python3 -m py_compile app/*.py tools/*.py assure18_wsgi.py passenger_wsgi.py
+          for f in app/static/*.js app/site/*.js; do node --check "$f"; done
+
+      - name: Sign-in and security controls
+        run: python3 tools/check_auth.py
+
+      - name: Sign-in and security controls (WSGI hosting)
+        run: python3 tools/check_auth.py
+        env:
+          ASSURE18_TEST_WSGI: "1"
+
+      - name: Security checks
+        run: python3 tools/check_security.py
+
+      - name: Linked workspaces
+        run: python3 tools/check_links.py
+
+      - name: Auditor and department exchange
+        run: python3 tools/check_exchange.py
+
+      - name: Encrypted packs
+        run: node tools/check_packs.mjs
+
+      - name: Self-hosted package builds without the official templates
+        run: |
+          python3 tools/build_release.py
+          python3 - <<'PY'
+          import zipfile
+          names = zipfile.ZipFile("releases/assure18-selfhosted.zip").namelist()
+          assert not [n for n in names if n.endswith((".docx", ".xlsx", "assure18.env"))], "package holds a template or settings file"
+          print(len(names), "files, no templates or settings file")
+          PY

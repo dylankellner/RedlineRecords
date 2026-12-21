@@ -1,0 +1,35 @@
+# GitHub Actions workflow that builds the Assure18 Windows installer on a GitHub-hosted Windows runner.
+#
+# It is kept here, outside .github/workflows, so it never runs by itself. To use it, copy it to
+# .github/workflows/build-msi.yml and start it from the Actions tab ("Run workflow").
+# Before the first run, put the Python package's SHA-256 in installer/windows/pins.json (see that file).
+# The repository must not contain the official IS18 templates; tools/build_msi.py refuses to package them anyway.
+
+name: Build Windows installer
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  msi:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install the WiX Toolset
+        shell: pwsh
+        run: dotnet tool install --global wix --version 5.0.2
+
+      - name: Build the MSI
+        shell: pwsh
+        run: ./installer/windows/build.ps1
+
+      - name: Keep the MSI
+        uses: actions/upload-artifact@v4
+        with:
+          name: assure18-msi
+          path: releases/Assure18-*-x64.msi
+          if-no-files-found: error

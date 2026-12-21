@@ -1,0 +1,43 @@
+name: Report a bug
+description: Something doesn't work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Everything here is public.** Use invented examples, and don't attach screenshots of a real workspace.
+        To report a security vulnerability, use the Security tab instead.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: And what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen
+      placeholder: |
+        1. Open Gather evidence
+        2. ...
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where are you running it?
+      options:
+        - assure18.com
+        - The live demo
+        - Self-hosted on Linux or Docker
+        - Self-hosted on Windows Server
+        - cPanel hosting
+        - On my own computer
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version and browser
+      placeholder: 1.0.0, Microsoft Edge 131

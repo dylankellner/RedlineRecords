@@ -1,0 +1,8 @@
+# Caddy reverse proxy for Assure18: gets and renews the TLS certificate and redirects HTTP to HTTPS.
+# Replace the name with your own. Assure18 sets its own security headers.
+assure18.example.gov.au {
+    reverse_proxy 127.0.0.1:8018
+    request_body {
+        max_size 510MB
+    }
+}

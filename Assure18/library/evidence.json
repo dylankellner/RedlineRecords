@@ -1,0 +1,477 @@
+{
+  "libraryVersion": "0.1-draft",
+  "items": [
+    {
+      "id": "isms-scope",
+      "area": "Governance",
+      "title": "ISMS scope statement (approved)",
+      "owner": "Information security manager or CISO",
+      "where": "The ISMS manual or the ISMS committee's approved papers",
+      "good": "States which business units, locations, systems and outsourced services are in and out of the ISMS, and is approved by an executive"
+    },
+    {
+      "id": "policy",
+      "area": "Governance",
+      "title": "Information security policy and topic policies, signed and current",
+      "owner": "Information security manager",
+      "where": "Policy library on the intranet, or the policy register held by governance",
+      "good": "Signed or formally approved, dated, with a review date that has not passed"
+    },
+    {
+      "id": "publish",
+      "area": "Governance",
+      "title": "Proof policies were published or acknowledged by staff",
+      "owner": "Communications, or the intranet owner",
+      "where": "Intranet page history, all-staff messages, or policy acknowledgement records in the learning system",
+      "good": "Shows when staff were told and, ideally, that they acknowledged it"
+    },
+    {
+      "id": "minutes",
+      "area": "Governance",
+      "title": "Security committee and audit and risk committee papers and minutes",
+      "owner": "Executive services or board secretariat",
+      "where": "Committee papers in the records management system",
+      "good": "Minutes show security was discussed, decisions made and actions followed up"
+    },
+    {
+      "id": "roles",
+      "area": "Governance",
+      "title": "Security roles, delegations and role descriptions",
+      "owner": "Human resources and the information security manager",
+      "where": "Delegations register, position descriptions, ISMS roles and responsibilities document",
+      "good": "Named roles for the ISMS owner, risk owners and system owners, with current delegations"
+    },
+    {
+      "id": "context",
+      "area": "Governance",
+      "title": "Context analysis and stakeholder or obligations register",
+      "owner": "Information security manager or strategy and planning",
+      "where": "ISMS manual, strategic plan, or a legislation and obligations register",
+      "good": "Lists internal and external issues and interested parties, reviewed within the last year"
+    },
+    {
+      "id": "objectives",
+      "area": "Governance",
+      "title": "Security objectives and progress reports",
+      "owner": "Information security manager",
+      "where": "ISMS plan, business plan or security strategy, and progress reports",
+      "good": "Measurable objectives with owners and dates, and reports showing progress"
+    },
+    {
+      "id": "resourcing",
+      "area": "Governance",
+      "title": "Security budget and staffing plan",
+      "owner": "Finance and the CIO's office",
+      "where": "Budget papers, workforce plan, security team structure",
+      "good": "Shows security has funded positions and a budget for the year"
+    },
+    {
+      "id": "uplift",
+      "area": "Governance",
+      "title": "Approved cyber uplift plan and progress",
+      "owner": "CIO or CISO",
+      "where": "Cyber uplift or maturity uplift plan approved by the accountable officer",
+      "good": "Approved, with milestones and current status reported to a committee"
+    },
+    {
+      "id": "attest",
+      "area": "Governance",
+      "title": "Endorsement, attestation, annual report extract and annual return receipt",
+      "owner": "Governance, or executive services",
+      "where": "Last year's annual return pack, audit and risk committee minutes and the published annual report",
+      "good": "Committee endorsement, signed attestation and the submission receipt"
+    },
+    {
+      "id": "mgmtreview",
+      "area": "Governance",
+      "title": "ISMS management review agenda, papers and actions",
+      "owner": "Information security manager",
+      "where": "ISMS committee or executive meeting papers",
+      "good": "Covers the inputs ISO 27001 lists (audit results, risks, feedback, objectives) and records decisions"
+    },
+    {
+      "id": "audit",
+      "area": "Governance",
+      "title": "Internal audit programme, audit reports and auditor appointments",
+      "owner": "Internal audit or the information security manager",
+      "where": "Internal audit plan and reports, and engagement letters for any external auditor",
+      "good": "A programme covering the whole ISMS over a cycle, with auditors independent of what they audit"
+    },
+    {
+      "id": "corrective",
+      "area": "Governance",
+      "title": "Corrective action and improvement register, including last year's findings",
+      "owner": "Information security manager",
+      "where": "Corrective action register or audit findings tracker",
+      "good": "Each finding has a root cause, an action, an owner, a due date and evidence it was closed"
+    },
+    {
+      "id": "docreg",
+      "area": "Governance",
+      "title": "ISMS document register with version and approval history",
+      "owner": "Information security manager or records team",
+      "where": "Document register, or the version history in the records management system",
+      "good": "Each ISMS document shows its owner, version, approval date and next review"
+    },
+    {
+      "id": "metrics",
+      "area": "Cyber security",
+      "title": "Security metrics reports and follow-up actions",
+      "owner": "Security operations or the information security manager",
+      "where": "Monthly security dashboards or committee reports",
+      "good": "Regular figures (for example patching, incidents, training) with actions when targets are missed"
+    },
+    {
+      "id": "riskmethod",
+      "area": "Risk",
+      "title": "Risk assessment and treatment method, appetite and acceptance criteria",
+      "owner": "Risk management team",
+      "where": "Enterprise risk management framework and the security risk procedure",
+      "good": "Defines how likelihood and consequence are rated and who can accept which level of risk"
+    },
+    {
+      "id": "riskreg",
+      "area": "Risk",
+      "title": "Security and enterprise risk registers with owners and review dates",
+      "owner": "Risk management team and the information security manager",
+      "where": "Risk register or GRC tool",
+      "good": "Security risks with owners, ratings, treatments and a recent review date"
+    },
+    {
+      "id": "soa",
+      "area": "Risk",
+      "title": "Statement of Applicability and risk treatment plan with owner approvals",
+      "owner": "Information security manager",
+      "where": "Statement of Applicability, often an appendix to the ISMS manual",
+      "good": "Lists all 93 Annex A controls, whether each applies and why, and implementation status, signed off by risk owners"
+    },
+    {
+      "id": "exceptions",
+      "area": "Risk",
+      "title": "Exceptions and departures register with approvals and expiry dates",
+      "owner": "Information security manager or architecture team",
+      "where": "Exceptions or dispensations register",
+      "good": "Each exception has a risk assessment, an approver at the right level and an expiry date"
+    },
+    {
+      "id": "assurance",
+      "area": "Cyber security",
+      "title": "System assurance plan, assessment and penetration test reports",
+      "owner": "Information security or architecture team",
+      "where": "Security assessment reports, penetration test reports and system assurance schedule",
+      "good": "Assessments matched to each system's business impact level, with findings tracked to closure"
+    },
+    {
+      "id": "systems",
+      "area": "ICT operations",
+      "title": "System register with business impact levels and owners",
+      "owner": "ICT service management or enterprise architecture",
+      "where": "CMDB, application portfolio or system register",
+      "good": "Each system has an owner and confidentiality, integrity and availability impact levels"
+    },
+    {
+      "id": "assets",
+      "area": "ICT operations",
+      "title": "Asset inventory (hardware, software, data) and discovery tool output",
+      "owner": "ICT service management",
+      "where": "CMDB, endpoint management console, discovery or asset management tool",
+      "good": "An inventory produced by an automated tool, recently updated, covering hardware, software and data"
+    },
+    {
+      "id": "incidentplan",
+      "area": "Cyber security",
+      "title": "Incident response plan and procedures",
+      "owner": "Security operations",
+      "where": "Incident response plan and playbooks",
+      "good": "Approved, tested in the last year, with contacts and reporting steps to the Cyber Security Unit"
+    },
+    {
+      "id": "incidents",
+      "area": "Cyber security",
+      "title": "Incident register, post-incident reviews and reports sent to authorities",
+      "owner": "Security operations",
+      "where": "Incident register in the service desk tool or security case system",
+      "good": "Every incident logged with severity, actions, lessons learned and any notifications made"
+    },
+    {
+      "id": "exercise",
+      "area": "Cyber security",
+      "title": "Cyber incident simulation: plan, attendance, report and actions",
+      "owner": "Security operations or business continuity team",
+      "where": "Exercise plan, attendance list and post-exercise report",
+      "good": "Held in the last 12 months, involving executives, with actions tracked"
+    },
+    {
+      "id": "threat",
+      "area": "Cyber security",
+      "title": "Threat intelligence sources, advisories received and actions taken",
+      "owner": "Security operations",
+      "where": "Threat intelligence subscriptions, advisory register, emails from ASD or the Cyber Security Unit",
+      "good": "Shows advisories were received, assessed and acted on"
+    },
+    {
+      "id": "logging",
+      "area": "Cyber security",
+      "title": "Logging standard, SIEM source list, retention and log protection settings",
+      "owner": "Security operations or ICT infrastructure",
+      "where": "SIEM console, logging standard, retention settings",
+      "good": "Lists which systems send logs, how long logs are kept and who can alter them"
+    },
+    {
+      "id": "detection",
+      "area": "Cyber security",
+      "title": "Detection rules, alert triage records and coverage reviews",
+      "owner": "Security operations",
+      "where": "SIEM rule list, alert queue, triage records",
+      "good": "Rules mapped to threats, with evidence alerts are triaged within agreed times"
+    },
+    {
+      "id": "vulnscan",
+      "area": "ICT operations",
+      "title": "Vulnerability scan schedule and recent reports",
+      "owner": "ICT infrastructure or security operations",
+      "where": "Vulnerability scanner reports and scan schedule",
+      "good": "Scans at the frequency the Essential Eight requires, covering all assets, with recent reports"
+    },
+    {
+      "id": "patching",
+      "area": "ICT operations",
+      "title": "Patch compliance reports showing release and applied dates",
+      "owner": "Desktop and server teams",
+      "where": "Patch compliance dashboards in the endpoint management tool",
+      "good": "Shows when each patch was released and when it was applied, measured against the required timeframes"
+    },
+    {
+      "id": "unsupported",
+      "area": "ICT operations",
+      "title": "List of unsupported or legacy technology and how each is treated",
+      "owner": "ICT infrastructure or architecture",
+      "where": "Technology lifecycle register or asset reports filtered by end-of-support date",
+      "good": "Every unsupported product listed with a removal date or an approved exception"
+    },
+    {
+      "id": "baseline",
+      "area": "ICT operations",
+      "title": "Hardening baselines, configuration exports and drift reports",
+      "owner": "ICT infrastructure",
+      "where": "Hardening standards and configuration exports from group policy, Intune or build tools",
+      "good": "Documented baselines plus exports or drift reports showing systems match them"
+    },
+    {
+      "id": "appcontrol",
+      "area": "ICT operations",
+      "title": "Application control policy export and event samples",
+      "owner": "Desktop engineering",
+      "where": "Application control policy export and event logs",
+      "good": "Policy covers the paths the Essential Eight lists, with logs showing blocked executions"
+    },
+    {
+      "id": "office",
+      "area": "ICT operations",
+      "title": "Office macro, browser and application hardening settings export",
+      "owner": "Desktop engineering",
+      "where": "Group policy or Intune configuration exports for Office and browsers",
+      "good": "Exports showing macro, browser and application hardening settings, not only a design document"
+    },
+    {
+      "id": "change",
+      "area": "ICT operations",
+      "title": "Change management procedure and sample change records",
+      "owner": "ICT service management",
+      "where": "Change management procedure and change records in the service desk tool",
+      "good": "Sample changes showing risk assessment, approval and post-implementation review"
+    },
+    {
+      "id": "backup",
+      "area": "ICT operations",
+      "title": "Backup schedule, access settings and immutability configuration",
+      "owner": "ICT infrastructure",
+      "where": "Backup console settings and schedule",
+      "good": "Shows frequency, retention, who can access or delete backups and immutable storage"
+    },
+    {
+      "id": "restore",
+      "area": "ICT operations",
+      "title": "Restore test and disaster recovery exercise results",
+      "owner": "ICT infrastructure or business continuity team",
+      "where": "Restore test records and disaster recovery test reports",
+      "good": "A recent successful restore of systems and data, with results recorded"
+    },
+    {
+      "id": "continuity",
+      "area": "ICT operations",
+      "title": "Business continuity and disaster recovery plans, capacity and redundancy",
+      "owner": "Business continuity team",
+      "where": "Business continuity and disaster recovery plans",
+      "good": "Plans cover critical systems, are approved and were tested in the last year"
+    },
+    {
+      "id": "network",
+      "area": "ICT operations",
+      "title": "Network diagrams, segmentation and firewall rule review",
+      "owner": "Network team",
+      "where": "Network diagrams, firewall management console, firewall rule review records",
+      "good": "Current diagrams and a recorded periodic review of firewall rules"
+    },
+    {
+      "id": "filtering",
+      "area": "ICT operations",
+      "title": "Email and web filtering, malware protection and data loss prevention settings",
+      "owner": "Messaging and security teams",
+      "where": "Email security gateway, web proxy and endpoint protection consoles",
+      "good": "Configuration exports showing filtering and malware protection are on and monitored"
+    },
+    {
+      "id": "endpoint",
+      "area": "ICT operations",
+      "title": "Endpoint, mobile and remote working standards and configuration",
+      "owner": "Desktop engineering or mobility team",
+      "where": "Endpoint and mobile device management standards and compliance reports",
+      "good": "Compliance reports showing devices meet the standard, including remote and mobile devices"
+    },
+    {
+      "id": "crypto",
+      "area": "ICT operations",
+      "title": "Encryption and key management policy and configuration",
+      "owner": "ICT security or architecture team",
+      "where": "Encryption standard and key management procedure, configuration exports",
+      "good": "Shows encryption in transit and at rest meets the Queensland data encryption standard"
+    },
+    {
+      "id": "accessproc",
+      "area": "Identity and access",
+      "title": "Access control standard, joiner, mover and leaver records",
+      "owner": "Identity and access team or service desk",
+      "where": "Access control standard and joiner, mover and leaver tickets",
+      "good": "Sample tickets show approval before access and timely removal when people leave"
+    },
+    {
+      "id": "accessreview",
+      "area": "Identity and access",
+      "title": "Access review records for the period, including privileged accounts",
+      "owner": "Identity and access team and system owners",
+      "where": "Access review records from the identity tool or emailed sign-offs",
+      "good": "Reviews completed for the period, including privileged accounts, with removals actioned"
+    },
+    {
+      "id": "privileged",
+      "area": "Identity and access",
+      "title": "Privileged account list, admin workstation and just-in-time settings",
+      "owner": "Identity and access team",
+      "where": "Privileged account list from the directory or privileged access tool",
+      "good": "Every admin account justified, separate from normal accounts, and reviewed"
+    },
+    {
+      "id": "mfa",
+      "area": "Identity and access",
+      "title": "MFA and authentication policy export, including legacy protocol settings",
+      "owner": "Identity and access team",
+      "where": "Conditional access or MFA policy exports from the identity platform",
+      "good": "Exports showing MFA enforced for the users and services the Essential Eight requires, and legacy sign-in blocked"
+    },
+    {
+      "id": "secrets",
+      "area": "Identity and access",
+      "title": "Service account, secret vault and credential scanning records",
+      "owner": "Identity and access team or developers",
+      "where": "Secrets vault, service account register, code scanning reports",
+      "good": "Service accounts owned and reviewed, secrets stored in a vault, not in code"
+    },
+    {
+      "id": "training",
+      "area": "People and culture",
+      "title": "Awareness and role training completion records and course content",
+      "owner": "Human resources or learning and development",
+      "where": "Learning management system completion reports",
+      "good": "Completion rates by business area, plus the course content"
+    },
+    {
+      "id": "hr",
+      "area": "People and culture",
+      "title": "Screening, employment terms, confidentiality, discipline and exit records",
+      "owner": "Human resources",
+      "where": "Recruitment, employment contracts, code of conduct and exit checklists",
+      "good": "Shows screening before starting, confidentiality terms and return of assets on leaving"
+    },
+    {
+      "id": "suppliers",
+      "area": "Procurement",
+      "title": "Supplier register, security risk assessments and assurance held",
+      "owner": "Procurement and contract managers",
+      "where": "Supplier or contract register, supplier security assessments",
+      "good": "Suppliers handling information or systems are risk-assessed, with assurance such as reports or certificates"
+    },
+    {
+      "id": "contracts",
+      "area": "Procurement",
+      "title": "Contract security clauses and supplier performance reviews, including cloud",
+      "owner": "Procurement and contract managers",
+      "where": "Contracts and contract performance reviews",
+      "good": "Contracts include security clauses, and reviews check suppliers meet them"
+    },
+    {
+      "id": "physical",
+      "area": "Facilities",
+      "title": "Physical security plan, access logs, visitor records and equipment disposal records",
+      "owner": "Facilities or property services",
+      "where": "Physical security plan, access card logs, visitor registers, disposal certificates",
+      "good": "Access to secure areas is restricted and logged, and equipment disposal is certified"
+    },
+    {
+      "id": "classification",
+      "area": "Information management",
+      "title": "Information asset register, classification and labelling procedure",
+      "owner": "Information management or records team",
+      "where": "Information asset register and classification procedure",
+      "good": "Assets have owners and a classification under the QGISCF, with labelling guidance for staff"
+    },
+    {
+      "id": "records",
+      "area": "Information management",
+      "title": "Privacy, records, legal obligations, retention, deletion and information transfer rules",
+      "owner": "Information management, privacy and legal teams",
+      "where": "Records governance policy, retention schedules, privacy policy, information transfer rules",
+      "good": "Shows legal obligations are identified and retention and deletion follow approved schedules"
+    },
+    {
+      "id": "offshore",
+      "area": "Information management",
+      "title": "Offshore data register and Cyber Security Unit correspondence",
+      "owner": "Information management or information security",
+      "where": "Offshore data register and correspondence with the Cyber Security Unit",
+      "good": "Every offshore service holding medium or high impact information is listed with the Unit's engagement recorded"
+    },
+    {
+      "id": "devsec",
+      "area": "Projects and development",
+      "title": "Secure development standard, code review, security testing and environment separation",
+      "owner": "Application development or project delivery teams",
+      "where": "Secure development standard, code review and security test records",
+      "good": "Shows security testing before release and separate development, test and production environments"
+    },
+    {
+      "id": "projects",
+      "area": "Projects and development",
+      "title": "Security assessments for projects and major changes",
+      "owner": "Project management office or architecture team",
+      "where": "Project security assessments, architecture review board records",
+      "good": "Major projects have a security assessment before go-live"
+    },
+    {
+      "id": "ot",
+      "area": "ICT operations",
+      "title": "Operational technology inventory, risk assessment and governance record",
+      "owner": "Facilities or engineering teams",
+      "where": "Operational technology inventory and risk assessments",
+      "good": "OT systems listed with owners, risks assessed and governance agreed"
+    },
+    {
+      "id": "ai",
+      "area": "Governance",
+      "title": "AI use register, accountable executive and risk assessments",
+      "owner": "Governance, data or digital strategy team",
+      "where": "AI use register and risk assessments",
+      "good": "Each AI use has an accountable executive and a risk assessment"
+    }
+  ]
+}

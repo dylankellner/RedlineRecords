@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Assure18 Windows installer for msitools' wixl (WiX v3 syntax), for building on Linux or macOS. Build it with
+  tools/build_msi.py and its toolset option set to wixl (see the top of that file).
+
+  This is the same installer as Assure18.wxs (WiX v4/v5), with the same UpgradeCode, component GUIDs, service and
+  configure step, so either MSI upgrades the other. tools/build_msi.py checks that the two files agree.
+  wixl supports less of the MSI schema, so this version leaves out what wixl can't build:
+    - PermissionEx on C:\ProgramData\Assure18. The configure step restricts it with icacls instead (as it does
+      in the WiX build too), and the service checks it again every time it starts.
+    - Setting ARPINSTALLLOCATION, and removing the Software\Assure18 registry key on uninstall.
+-->
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+  <Product Id="*"
+           Name="Assure18"
+           Manufacturer="Assure18"
+           Version="$(var.Version)"
+           UpgradeCode="{122E63C2-FF03-40B7-99F7-ECFBDCB1F5B5}"
+           Language="1033">
+    <Package InstallerVersion="500" Compressed="yes" InstallScope="perMachine" Platform="x64"
+             Description="Assure18 $(var.Version): IS18 audit preparation" Manufacturer="Assure18" />
+
+    <MajorUpgrade DowngradeErrorMessage="A newer version of Assure18 is already installed." />
+    <Media Id="1" Cabinet="assure18.cab" EmbedCab="yes" />
+
+    <Condition Message="Assure18 needs 64-bit Windows Server 2016 or later (or 64-bit Windows 10 or later).">Installed OR VersionNT64 &gt;= 603</Condition>
+
+    <Property Id="PORT" Value="8018" />
+
+    <Icon Id="Assure18.ico" SourceFile="$(var.IconFile)" />
+    <Property Id="ARPPRODUCTICON" Value="Assure18.ico" />
+    <Property Id="ARPNOMODIFY" Value="1" />
+    <Property Id="ARPCOMMENTS" Value="IS18 audit preparation for Queensland Government departments and auditors. Settings and data are kept in C:\ProgramData\Assure18." />
+
+    <Directory Id="TARGETDIR" Name="SourceDir">
+      <Directory Id="ProgramFiles64Folder">
+        <Directory Id="INSTALLFOLDER" Name="Assure18">
+          <Directory Id="PYTHONFOLDER" Name="python" />
+        </Directory>
+      </Directory>
+      <Directory Id="CommonAppDataFolder">
+        <Directory Id="DATAROOT" Name="Assure18">
+          <Directory Id="DATAFOLDER" Name="data" />
+          <Directory Id="LOGFOLDER" Name="logs" />
+          <Directory Id="REFERENCEFOLDER" Name="reference" />
+        </Directory>
+      </Directory>
+      <Directory Id="ProgramMenuFolder">
+        <Directory Id="MENUFOLDER" Name="Assure18" />
+      </Directory>
+    </Directory>
+
+    <DirectoryRef Id="PYTHONFOLDER">
+      <Component Id="PythonExe" Guid="{FF01A7E6-9DA0-4258-932B-7EF678C9FF5C}" Win64="yes">
+        <File Id="PythonExe" Name="python.exe" Source="$(var.PythonDir)/python.exe" KeyPath="yes" />
+        <ServiceInstall Id="Assure18ServiceInstall"
+                        Name="Assure18"
+                        DisplayName="Assure18"
+                        Description="Assure18 web app for IS18 audit preparation. Settings: C:\ProgramData\Assure18\assure18.env"
+                        Type="ownProcess"
+                        Start="auto"
+                        ErrorControl="normal"
+                        Vital="yes"
+                        Arguments="-I -B -X utf8 &quot;[#ServiceScript]&quot; service" />
+        <ServiceControl Id="Assure18ServiceControl" Name="Assure18" Start="install" Stop="both" Remove="uninstall" Wait="yes" />
+      </Component>
+    </DirectoryRef>
+
+    <DirectoryRef Id="DATAROOT">
+      <Component Id="DataRoot" Guid="{2FABB9C0-CA09-40E4-A30D-6433A69E303F}" Permanent="yes" Win64="yes">
+        <CreateFolder />
+      </Component>
+    </DirectoryRef>
+    <DirectoryRef Id="DATAFOLDER">
+      <Component Id="DataFolder" Guid="{FCA7B884-F53C-4E7E-9176-DAE1C366FAD8}" Permanent="yes" Win64="yes">
+        <CreateFolder />
+      </Component>
+    </DirectoryRef>
+    <DirectoryRef Id="LOGFOLDER">
+      <Component Id="LogFolder" Guid="{9B5A19B7-D59F-40D9-AE58-A009BF422245}" Permanent="yes" Win64="yes">
+        <CreateFolder />
+      </Component>
+    </DirectoryRef>
+    <DirectoryRef Id="REFERENCEFOLDER">
+      <Component Id="ReferenceFolder" Guid="{30B88CF2-ED9F-4C2F-9AC7-9C071E7CB47D}" Permanent="yes" Win64="yes">
+        <CreateFolder />
+      </Component>
+    </DirectoryRef>
+
+    <DirectoryRef Id="MENUFOLDER">
+      <Component Id="StartMenu" Guid="{352C8DA9-7CAD-45BE-BBE1-E6FD06154AAB}" Win64="yes">
+        <Shortcut Id="OpenShortcut" Name="Open Assure18" Description="Opens Assure18 in your browser"
+                  Target="[#PythonwExe]" Arguments="-I -B -X utf8 &quot;[#ServiceScript]&quot; open"
+                  WorkingDirectory="INSTALLFOLDER" Icon="Assure18.ico" />
+        <Shortcut Id="SettingsShortcut" Name="Assure18 settings" Description="Edit the Assure18 settings file (asks for administrator rights)"
+                  Target="[#PythonwExe]" Arguments="-I -B -X utf8 &quot;[#ServiceScript]&quot; settings"
+                  WorkingDirectory="INSTALLFOLDER" Icon="Assure18.ico" />
+        <Shortcut Id="RestartShortcut" Name="Restart Assure18" Description="Restart the Assure18 service after changing settings (asks for administrator rights)"
+                  Target="[#PythonwExe]" Arguments="-I -B -X utf8 &quot;[#ServiceScript]&quot; restart"
+                  WorkingDirectory="INSTALLFOLDER" Icon="Assure18.ico" />
+        <Shortcut Id="GuideShortcut" Name="Assure18 Windows guide" Description="How to set up, update, back up and remove Assure18"
+                  Target="[System64Folder]notepad.exe" Arguments="&quot;[#WindowsGuide]&quot;" WorkingDirectory="INSTALLFOLDER" />
+        <RemoveFolder Id="RemoveMenuFolder" On="uninstall" />
+        <RegistryValue Root="HKMU" Key="Software\Assure18" Name="InstallFolder" Type="string" Value="[INSTALLFOLDER]" KeyPath="yes" />
+      </Component>
+    </DirectoryRef>
+
+    <Feature Id="Main" Title="Assure18" Level="1">
+      <ComponentGroupRef Id="ProgramFiles" />
+      <ComponentGroupRef Id="PythonRuntime" />
+      <ComponentRef Id="PythonExe" />
+      <ComponentRef Id="DataRoot" />
+      <ComponentRef Id="DataFolder" />
+      <ComponentRef Id="LogFolder" />
+      <ComponentRef Id="ReferenceFolder" />
+      <ComponentRef Id="StartMenu" />
+    </Feature>
+
+    <!-- wixl can't build a Directory + ExeCommand action, so this runs the installed python.exe by its file key
+         (custom action type 18). The command line after it is the same as in Assure18.wxs. -->
+    <CustomAction Id="Assure18Configure"
+                  FileKey="PythonExe"
+                  ExeCommand="-I -B -X utf8 &quot;[#ServiceScript]&quot; configure --port &quot;[PORT]&quot; --public-url &quot;[PUBLICURL]&quot;"
+                  Execute="deferred"
+                  Impersonate="no"
+                  Return="check" />
+    <InstallExecuteSequence>
+      <Custom Action="Assure18Configure" After="InstallServices">NOT (REMOVE~="ALL")</Custom>
+    </InstallExecuteSequence>
+  </Product>
+</Wix>

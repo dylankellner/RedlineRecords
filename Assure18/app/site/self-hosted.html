@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Self-hosted IS18 Audit Software | Assure18 on Your Infrastructure</title>
+<meta name="description" content="Download Assure18 and run it on your own servers or private cloud. One Python process, no third-party packages, Docker and systemd ready, with checksums for every file.">
+<link rel="canonical" href="%ORIGIN%/self-hosted">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0e2340">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Assure18">
+<meta property="og:locale" content="en_AU">
+<meta property="og:url" content="%ORIGIN%/self-hosted">
+<meta property="og:title" content="Self-hosted IS18 Audit Software | Assure18 on Your Infrastructure">
+<meta property="og:description" content="Download Assure18 and run it on your own servers or private cloud. One Python process, no third-party packages, Docker and systemd ready, with checksums for every file.">
+<meta property="og:image" content="%ORIGIN%/site/img/og-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/site/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/site/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/site/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"%ORIGIN%/"},{"@type":"ListItem","position":2,"name":"Self-hosted","item":"%ORIGIN%/self-hosted"}]}</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><path d="M6 11h12v10H6zM8 11V7a4 4 0 0 1 8 0v4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></symbol>
+    <symbol id="i-key" viewBox="0 0 24 24"><path d="M14 10a4 4 0 1 0-1.2 2.8L21 21M17 17l2-2M19 19l1.5-1.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M7 2h10v20H7zM11 18h2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-stop" viewBox="0 0 24 24"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM5.6 5.6l12.8 12.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></symbol>
+    <symbol id="i-boxes" viewBox="0 0 24 24"><path d="M3 4h8v7H3zM13 4h8v7h-8zM3 13h8v7H3zM13 13h8v7h-8z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></symbol>
+    <symbol id="i-hash" viewBox="0 0 24 24"><path d="M5 9h15M4 15h15M10 3L8 21M16 3l-2 18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></symbol>
+    <symbol id="i-browser" viewBox="0 0 24 24"><path d="M3 4h18v16H3zM3 9h18M7 6.5h.01M10 6.5h.01" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-package" viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9zM12 12l8-4.5M12 12L4 7.5M12 12v9" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 6h6l2 2h10v11H3z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></symbol>
+    <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h11l-2 4 2 4H5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6zM14 3v5h5M9 13h7M9 17h7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M4 12l16-8-6 16-2-7z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></symbol>
+    <symbol id="i-inbox" viewBox="0 0 24 24"><path d="M3 13l3-8h12l3 8v6H3zM3 13h5l1 3h6l1-3h5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="announce" role="note"><div class="wrap"><span class="announce-tag">Testing phase</span><span class="announce-long">Assure18 is now open source under Apache 2.0.</span><span class="announce-short">Open source</span><a href="https://github.com/RedlineRecords/assure18-community">View on GitHub</a></div></div>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Assure18 home"><span class="brand-mark" aria-hidden="true">A18</span>Assure18</a>
+    <nav class="site-nav" aria-label="Sections">
+      <a href="/features">Features</a>
+      <a href="/auditors">For auditors</a>
+      <a href="/self-hosted">Self-hosted</a>
+      <a href="/security">Trust centre</a>
+      <a href="/faq">FAQ</a>
+    </nav>
+    <div class="head-actions">
+      <a class="btn ghost" href="/signin">Sign in</a>
+      <a class="btn primary" href="/demo">Try the demo</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Self-hosted</span></nav>
+      <h1>Run Assure18 on your own infrastructure</h1>
+      <p class="lede">Keep audit evidence inside your own network, on systems your organisation has already assessed. The self-hosted edition is the same software, packaged for your servers or private cloud<!--msi-->, with an installer for Windows Server<!--/msi-->.</p>
+      <div class="ctas hero-ctas"><a class="btn primary" href="/download">Download for Linux or Docker</a><!--msi--><a class="btn primary" href="/download/windows">Download for Windows Server</a><!--/msi--><a class="btn ghost" href="#install">Installation steps</a></div>
+    </div>
+  </section>
+  <section class="prose-section">
+    <div class="wrap prose">
+      <div class="downloads" id="download" role="region" aria-label="Download">
+        <div class="download-card">
+          <div class="download-head"><h2>Linux or Docker</h2><span class="muted">Version %VERSION%</span></div>
+          <p>The complete package for Linux with Python 3.11 or later, Docker or Compose, and cPanel-style Python hosting. Includes the systemd service, Caddy configuration and the install guides.</p>
+          <dl>
+            <div><dt>File</dt><dd>ZIP, %DOWNLOAD_SIZE%</dd></div>
+            <div><dt>SHA-256</dt><dd><span class="hash">%DOWNLOAD_SHA256%</span></dd></div>
+          </dl>
+          <a class="btn primary" href="/download">Download for Linux or Docker</a>
+        </div>
+        <!--msi--><div class="download-card">
+          <div class="download-head"><h2>Windows Server</h2><span class="muted">Version %VERSION%</span></div>
+          <p>A Windows installer for Windows Server 2016 or later, with Python included. Installs Assure18 as a service that starts with the server. Put IIS in front for HTTPS.</p>
+          <dl>
+            <div><dt>File</dt><dd><code>%MSI_NAME%</code>, %MSI_SIZE%</dd></div>
+            <div><dt>SHA-256</dt><dd><span class="hash">%MSI_SHA256%</span></dd></div>
+          </dl>
+          <a class="btn primary" href="/download/windows">Download for Windows Server</a>
+        </div><!--/msi-->
+        <!--nomsi--><div class="download-card soon">
+          <div class="download-head"><h2>Windows Server</h2></div>
+          <p>A Windows installer is on the way. Until then, the ZIP runs on Windows wherever Python 3.11 or later is installed; see <code>docs/windows.md</code> in the package.</p>
+        </div><!--/nomsi-->
+      </div>
+
+      <p class="note open-note"><strong>Now open source.</strong> <a href="https://github.com/RedlineRecords/assure18-community">Get the source on GitHub</a> to build Assure18 yourself or contribute improvements. The project is still in testing.</p>
+
+      <h2>Why host it yourself</h2>
+      <ul>
+        <li><strong>Your network, your controls.</strong> Evidence never leaves infrastructure you manage, monitor and back up.</li>
+        <li><strong>Higher classifications.</strong> On systems assessed for PROTECTED, in Australia, you can keep PROTECTED evidence where it belongs.</li>
+        <li><strong>Fits your approvals.</strong> A small, readable codebase with no third-party packages is quicker to assess and approve.</li>
+        <li><strong>Internal by default.</strong> The package's settings close public sign-up and send visitors straight to sign-in.</li>
+      </ul>
+
+      <h2>What you need</h2>
+      <ul>
+        <li>A Linux server or virtual machine with Python 3.11 or later, or any host that runs Docker.<!--msi--> Or Windows Server 2016 or later with IIS, which needs nothing else installed: Python comes with the installer.<!--/msi--></li>
+        <li>A DNS name and a TLS certificate. The included Caddy configuration gets one automatically.</li>
+        <li>An encrypted disk and a backup routine for the data folder.</li>
+        <li>Optionally, your mail server, so people can reset forgotten passwords themselves.</li>
+      </ul>
+
+      <h2 id="install">Install in minutes</h2>
+      <p>With Docker, after editing the settings file:</p>
+      <pre><code>cp assure18.env.example assure18.env
+docker compose up -d --build</code></pre>
+      <p>On Linux with systemd, copy the files to <code>/srv/assure18</code>, put your settings in <code>/etc/assure18/assure18.env</code>, then:</p>
+      <pre><code>sudo cp deploy/assure18.service /etc/systemd/system/
+sudo systemctl enable --now assure18</code></pre>
+      <p>Then put HTTPS in front with the included Caddy file, open your address and create the first account. <code>INSTALL.md</code> in the package walks through every step.</p>
+      <!--msi--><h3 id="windows">On Windows Server</h3>
+      <p><a href="/download/windows">Download the Windows installer</a>, then run <code>%MSI_NAME%</code> as an administrator, or install it silently with your address:</p>
+      <pre><code>msiexec /i %MSI_NAME% PUBLICURL=https://assure18.example.gov.au /qn</code></pre>
+      <p>It installs Assure18 as a Windows service that starts with the server and restarts itself if it stops. Settings and data go in <code>C:\ProgramData\Assure18</code>, readable only by administrators, and are kept when you update or uninstall. Put IIS in front for HTTPS; <code>docs/windows.md</code> in the package covers IIS, the firewall, backups and updates.</p><!--/msi-->
+      <!--nomsi--><p>A Windows Server installer is on the way. Until then, Assure18 runs on Windows wherever Python 3.11 or later is installed; see <code>docs/windows.md</code> in the package.</p><!--/nomsi-->
+
+      <h2>What's in the package</h2>
+      <div class="split">
+        <div class="panel"><h3>Included</h3><ul><li>The complete application and IS18 library</li><li>Dockerfile and Compose file, locked down</li><li>systemd service with sandboxing</li><li>Caddy reverse proxy configuration</li><!--msi--><li>Windows Server installer (MSI) with Python included</li><!--/msi--><li>Install, deployment and security guides, including Windows</li><li>Automated security checks to run after install</li></ul></div>
+        <div class="panel"><h3>Not included</h3><ul><li>The official IS18 templates. Download them from forgov.qld.gov.au, or ask your Cyber Security Unit contact</li><li>Any demonstration data</li><li>Telemetry or licence checks of any kind</li></ul></div>
+      </div>
+
+      <h2>Check what you downloaded</h2>
+      <p>Compare the package with the SHA-256 above, then check every file against the list inside it:</p>
+      <pre><code>shasum -a 256 assure18-selfhosted-%VERSION%.zip
+cd assure18-%VERSION% &amp;&amp; shasum -a 256 -c SHA256SUMS</code></pre>
+
+      <h2>Updating</h2>
+      <p>Replace the application folders, or rebuild the container, and restart.<!--msi--> On Windows, run the new MSI.<!--/msi--> Your data folder is left alone. Back it up first.</p>
+      <p class="aside">Want the full detail on how accounts, sessions and files are protected? Read the <a href="/security">security overview</a>.</p>
+    </div>
+  </section>
+  <section class="closing" aria-labelledby="closing-title">
+    <div class="wrap">
+      <h2 id="closing-title">Your infrastructure, ready for this year's audit</h2>
+      <p>Download the self-hosted edition, or try the hosted service first.</p>
+      <div class="ctas">
+        <a class="btn light" href="/download">Download for Linux or Docker</a>
+        <!--msi--><a class="btn light" href="/download/windows">Download for Windows Server</a><!--/msi-->
+        <a class="btn outline-light" href="/signup">Try the hosted service</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-brand">
+      <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">A18</span>Assure18</a>
+      <p>IS18 audit readiness for Queensland Government departments and their auditors.</p>
+      <p class="foot-badges"><span>Two-factor sign-in</span><span>No trackers</span><span>Standard library only</span></p>
+    </div>
+    <nav aria-label="Product">
+      <h2>Product</h2>
+      <ul><li><a href="/features">Features</a></li><li><a href="/auditors">For auditors</a></li><li><a href="/self-hosted">Self-hosted</a></li><li><a href="/demo">Live demo</a></li><li><a href="/faq">FAQ</a></li></ul>
+    </nav>
+    <nav aria-label="Trust">
+      <h2>Trust</h2>
+      <ul><li><a href="/security">Trust centre</a></li><li><a href="/privacy">Privacy</a></li></ul>
+    </nav>
+    <nav aria-label="Account">
+      <h2>Account</h2>
+      <ul><li><a href="/signin">Sign in</a></li><li><a href="/signup">Create a workspace</a></li><li><a href="/forgot">Reset your password</a></li></ul>
+    </nav>
+    <div class="legal">
+      <p>&copy; 2026 Assure18. Free to use, developed in Australia. Screenshots show invented demonstration data.</p>
+      <p class="disclaimer"><strong>Assure18 is an independent project, not a government product.</strong> It is not associated with, run by or endorsed by any government department or agency, including the Queensland Government and the Australian Signals Directorate, or by ISO. IS18, ISO/IEC 27001 and the Essential Eight are referenced for compatibility only.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

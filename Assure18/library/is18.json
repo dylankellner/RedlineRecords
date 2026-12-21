@@ -1,0 +1,205 @@
+{
+  "libraryVersion": "0.1-draft",
+  "source": "IS18 v10.0.0 (issued 17 June 2026); questions are original",
+  "criteria": [
+    {
+      "id": "IS18-1.1",
+      "requirement": "1",
+      "question": "Is an ISMS based on the current ISO 27001 implemented and operating across all services, information, applications and technology?",
+      "expectedEvidence": [
+        "ISMS scope and policy",
+        "operating records",
+        "certification if held"
+      ],
+      "minimumLevel": "Operating effectively",
+      "evidence": [
+        "isms-scope",
+        "policy",
+        "soa"
+      ]
+    },
+    {
+      "id": "IS18-2.1",
+      "requirement": "2",
+      "question": "Is security risk managed by a systematic method that is repeated?",
+      "expectedEvidence": [
+        "Risk method",
+        "dated assessments",
+        "risk register"
+      ],
+      "minimumLevel": "Operating effectively",
+      "evidence": [
+        "riskmethod",
+        "riskreg"
+      ]
+    },
+    {
+      "id": "IS18-2.2",
+      "requirement": "2",
+      "question": "Are security risks part of corporate governance and enterprise risk management?",
+      "expectedEvidence": [
+        "Enterprise risk register",
+        "audit and risk committee papers"
+      ],
+      "minimumLevel": "Operating effectively",
+      "evidence": [
+        "riskreg",
+        "minutes"
+      ]
+    },
+    {
+      "id": "IS18-2.3",
+      "requirement": "2 (should)",
+      "question": "Is operational technology risk considered and governed?",
+      "expectedEvidence": [
+        "OT inventory",
+        "OT risk assessment",
+        "governance record"
+      ],
+      "minimumLevel": "Implemented",
+      "evidence": [
+        "ot"
+      ]
+    },
+    {
+      "id": "IS18-3.1",
+      "requirement": "3",
+      "question": "Have Essential Eight target maturity levels been chosen against risk appetite and approved?",
+      "expectedEvidence": [
+        "Approved target and rationale"
+      ],
+      "minimumLevel": "Implemented",
+      "evidence": [
+        "uplift",
+        "riskmethod"
+      ]
+    },
+    {
+      "id": "IS18-4.1",
+      "requirement": "4",
+      "question": "Is assurance for each system proportionate to its business impact level, and obtained by the accountable officer?",
+      "expectedEvidence": [
+        "System register with impact levels",
+        "assurance plan and reports"
+      ],
+      "minimumLevel": "Operating effectively",
+      "evidence": [
+        "systems",
+        "assurance"
+      ]
+    },
+    {
+      "id": "IS18-4.2",
+      "requirement": "4",
+      "question": "Was at least one cyber incident simulation held in the period to test response plans?",
+      "expectedEvidence": [
+        "Exercise plan, attendance, report and actions"
+      ],
+      "minimumLevel": "Operating effectively",
+      "evidence": [
+        "exercise"
+      ]
+    },
+    {
+      "id": "IS18-5.1",
+      "requirement": "5",
+      "question": "Did the accountable officer endorse the annual return through the audit and risk committee?",
+      "expectedEvidence": [
+        "Committee minutes",
+        "signed endorsement"
+      ],
+      "minimumLevel": "Implemented",
+      "evidence": [
+        "attest",
+        "minutes"
+      ]
+    },
+    {
+      "id": "IS18-5.2",
+      "requirement": "5",
+      "question": "Does the attestation cover security posture and ISMS compliance, including the current ISMS?",
+      "expectedEvidence": [
+        "Signed attestation statement"
+      ],
+      "minimumLevel": "Implemented",
+      "evidence": [
+        "attest"
+      ]
+    },
+    {
+      "id": "IS18-5.3",
+      "requirement": "5",
+      "question": "Was the attestation published in the annual report?",
+      "expectedEvidence": [
+        "Annual report extract"
+      ],
+      "minimumLevel": "Implemented",
+      "evidence": [
+        "attest"
+      ]
+    },
+    {
+      "id": "IS18-5.4",
+      "requirement": "5",
+      "question": "Is there an approved operational maturity uplift plan, acknowledged in the attestation?",
+      "expectedEvidence": [
+        "Approved plan",
+        "attestation text"
+      ],
+      "minimumLevel": "Implemented",
+      "evidence": [
+        "uplift",
+        "attest"
+      ]
+    },
+    {
+      "id": "IS18-R.1",
+      "requirement": "Reporting 1",
+      "question": "Was the endorsed annual return for the year to 30 June submitted by 30 September?",
+      "expectedEvidence": [
+        "Submission acknowledgement"
+      ],
+      "minimumLevel": "Implemented",
+      "evidence": [
+        "attest"
+      ]
+    },
+    {
+      "id": "IS18-R.2",
+      "requirement": "Reporting 2",
+      "question": "Were applicable incidents reported to the Cyber Security Unit in the required format and time?",
+      "expectedEvidence": [
+        "Incident register matched to reports sent"
+      ],
+      "minimumLevel": "Operating effectively",
+      "evidence": [
+        "incidents"
+      ]
+    },
+    {
+      "id": "IS18-R.3",
+      "requirement": "Reporting 3",
+      "question": "Was the Unit engaged before HIGH or MEDIUM impact information was proposed for storage or processing offshore?",
+      "expectedEvidence": [
+        "Offshore data register",
+        "correspondence"
+      ],
+      "minimumLevel": "Operating effectively",
+      "evidence": [
+        "offshore"
+      ]
+    },
+    {
+      "id": "IS18-R.4",
+      "requirement": "Reporting 4",
+      "question": "Were security reports under the ICT profiling standard provided?",
+      "expectedEvidence": [
+        "Profile submission record"
+      ],
+      "minimumLevel": "Implemented",
+      "evidence": [
+        "systems"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+# Runs Assure18 in a locked-down container. Put a TLS reverse proxy (see deploy/Caddyfile) in front of it.
+#   cp assure18.env.example assure18.env   then edit it
+#   docker compose up -d --build
+services:
+  assure18:
+    build: .
+    restart: unless-stopped
+    env_file: assure18.env
+    ports:
+      - "127.0.0.1:8018:8018"   # only reachable from this machine, through the proxy
+    volumes:
+      - assure18-data:/data
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+
+volumes:
+  assure18-data:

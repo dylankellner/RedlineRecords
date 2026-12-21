@@ -1,0 +1,1862 @@
+{
+  "libraryVersion": "0.1-draft",
+  "source": "Data submission template 2026 v4.0.1 (State of Queensland, CC BY 4.0)",
+  "criteria": [
+    {
+      "id": "E8-29",
+      "strategy": "Patch applications",
+      "maturityLevel": "Level 1",
+      "statement": "An automated method of asset discovery is used at least fortnightly to support the detection of assets for subsequent vulnerability scanning activities.",
+      "templateCell": "Essential Eight!29",
+      "evidence": [
+        "assets",
+        "vulnscan",
+        "patching",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "E8-30",
+      "strategy": "Patch applications",
+      "maturityLevel": "Level 1",
+      "statement": "A vulnerability scanner with an up-to-date vulnerability database is used for vulnerability scanning activities.",
+      "templateCell": "Essential Eight!30",
+      "evidence": [
+        "assets",
+        "vulnscan",
+        "patching",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "E8-31",
+      "strategy": "Patch applications",
+      "maturityLevel": "Level 1",
+      "statement": "A vulnerability scanner is used at least daily to identify missing patches or updates for vulnerabilities in online services.",
+      "templateCell": "Essential Eight!31",
+      "evidence": [
+        "assets",
+        "vulnscan",
+        "patching",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "E8-32",
+      "strategy": "Patch applications",
+      "maturityLevel": "Level 1",
+      "statement": "A vulnerability scanner is used at least weekly to identify missing patches or updates for vulnerabilities in office productivity suites, web browsers and their extensions, email clients, PDF software, and security products.",
+      "templateCell": "Essential Eight!32",
+      "evidence": [
+        "assets",
+        "vulnscan",
+        "patching",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "E8-33",
+      "strategy": "Patch applications",
+      "maturityLevel": "Level 1",
+      "statement": "Patches, updates or other vendor mitigations for vulnerabilities in online services are applied within 48 hours of release when vulnerabilities are assessed as critical by vendors or when working exploits exist.",
+      "templateCell": "Essential Eight!33",
+      "evidence": [
+        "assets",
+        "vulnscan",
+        "patching",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "E8-34",
+      "strategy": "Patch applications",
+      "maturityLevel": "Level 1",
+      "statement": "Patches, updates or other vendor mitigations for vulnerabilities in online services are applied within two weeks of release when vulnerabilities are assessed as non-critical by vendors and no working exploits exist.",
+      "templateCell": "Essential Eight!34",
+      "evidence": [
+        "assets",
+        "vulnscan",
+        "patching",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "E8-35",
+      "strategy": "Patch applications",
+      "maturityLevel": "Level 1",
+      "statement": "Patches, updates or other vendor mitigations for vulnerabilities in office productivity suites, web browsers and their extensions, email clients, PDF software, and security products are applied within two weeks of release.",
+      "templateCell": "Essential Eight!35",
+      "evidence": [
+        "assets",
+        "vulnscan",
+        "patching",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "E8-36",
+      "strategy": "Patch applications",
+      "maturityLevel": "Level 1",
+      "statement": "Online services that are no longer supported by vendors are removed.",
+      "templateCell": "Essential Eight!36",
+      "evidence": [
+        "assets",
+        "vulnscan",
+        "patching",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "E8-37",
+      "strategy": "Patch applications",
+      "maturityLevel": "Level 1",
+      "statement": "Office productivity suites, web browsers and their extensions, email clients, PDF software, Adobe Flash Player, and security products that are no longer supported by vendors are removed.",
+      "templateCell": "Essential Eight!37",
+      "evidence": [
+        "assets",
+        "vulnscan",
+        "patching",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "E8-38",
+      "strategy": "Patch applications",
+      "maturityLevel": "Level 2",
+      "statement": "A vulnerability scanner is used at least fortnightly to identify missing patches or updates for vulnerabilities in applications other than office productivity suites, web browsers and their extensions, email clients, PDF software, and security products.",
+      "templateCell": "Essential Eight!38",
+      "evidence": [
+        "assets",
+        "vulnscan",
+        "patching",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "E8-39",
+      "strategy": "Patch applications",
+      "maturityLevel": "Level 2",
+      "statement": "Patches, updates or other vendor mitigations for vulnerabilities in applications other than office productivity suites, web browsers and their extensions, email clients, PDF software, and security products are applied within one month of release.",
+      "templateCell": "Essential Eight!39",
+      "evidence": [
+        "assets",
+        "vulnscan",
+        "patching",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "E8-40",
+      "strategy": "Patch applications",
+      "maturityLevel": "Level 3",
+      "statement": "Patches, updates or other vendor mitigations for vulnerabilities in office productivity suites, web browsers and their extensions, email clients, PDF software, and security products are applied within 48 hours of release when vulnerabilities are assessed as critical by vendors or when working exploits exist.",
+      "templateCell": "Essential Eight!40",
+      "evidence": [
+        "assets",
+        "vulnscan",
+        "patching",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "E8-41",
+      "strategy": "Patch applications",
+      "maturityLevel": "Level 3",
+      "statement": "Patches, updates or other vendor mitigations for vulnerabilities in office productivity suites, web browsers and their extensions, email clients, PDF software, and security products are applied within two weeks of release when vulnerabilities are assessed as non-critical by vendors and no working exploits exist.",
+      "templateCell": "Essential Eight!41",
+      "evidence": [
+        "assets",
+        "vulnscan",
+        "patching",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "E8-42",
+      "strategy": "Patch applications",
+      "maturityLevel": "Level 3",
+      "statement": "Applications other than office productivity suites, web browsers and their extensions, email clients, PDF software, Adobe Flash Player, and security products that are no longer supported by vendors are removed.",
+      "templateCell": "Essential Eight!42",
+      "evidence": [
+        "assets",
+        "vulnscan",
+        "patching",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "E8-43",
+      "strategy": "Patch operating systems",
+      "maturityLevel": "Level 1",
+      "statement": "An automated method of asset discovery is used at least fortnightly to support the detection of assets for subsequent vulnerability scanning activities.",
+      "templateCell": "Essential Eight!43",
+      "evidence": [
+        "assets",
+        "vulnscan",
+        "patching",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "E8-44",
+      "strategy": "Patch operating systems",
+      "maturityLevel": "Level 1",
+      "statement": "A vulnerability scanner with an up-to-date vulnerability database is used for vulnerability scanning activities.",
+      "templateCell": "Essential Eight!44",
+      "evidence": [
+        "assets",
+        "vulnscan",
+        "patching",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "E8-45",
+      "strategy": "Patch operating systems",
+      "maturityLevel": "Level 1",
+      "statement": "A vulnerability scanner is used at least daily to identify missing patches or updates for vulnerabilities in operating systems of internet-facing servers and internet-facing network devices.",
+      "templateCell": "Essential Eight!45",
+      "evidence": [
+        "assets",
+        "vulnscan",
+        "patching",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "E8-46",
+      "strategy": "Patch operating systems",
+      "maturityLevel": "Level 1",
+      "statement": "A vulnerability scanner is used at least fortnightly to identify missing patches or updates for vulnerabilities in operating systems of workstations, non-internet-facing servers and non-internet-facing network devices.",
+      "templateCell": "Essential Eight!46",
+      "evidence": [
+        "assets",
+        "vulnscan",
+        "patching",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "E8-47",
+      "strategy": "Patch operating systems",
+      "maturityLevel": "Level 1",
+      "statement": "Patches, updates or other vendor mitigations for vulnerabilities in operating systems of internet-facing servers and internet-facing network devices are applied within 48 hours of release when vulnerabilities are assessed as critical by vendors or when working exploits exist.",
+      "templateCell": "Essential Eight!47",
+      "evidence": [
+        "assets",
+        "vulnscan",
+        "patching",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "E8-48",
+      "strategy": "Patch operating systems",
+      "maturityLevel": "Level 1",
+      "statement": "Patches, updates or other vendor mitigations for vulnerabilities in operating systems of internet-facing servers and internet-facing network devices are applied within two weeks of release when vulnerabilities are assessed as non-critical by vendors and no working exploits exist.",
+      "templateCell": "Essential Eight!48",
+      "evidence": [
+        "assets",
+        "vulnscan",
+        "patching",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "E8-49",
+      "strategy": "Patch operating systems",
+      "maturityLevel": "Level 1",
+      "statement": "Patches, updates or other vendor mitigations for vulnerabilities in operating systems of workstations, non-internet-facing servers and non-internet-facing network devices are applied within one month of release.",
+      "templateCell": "Essential Eight!49",
+      "evidence": [
+        "assets",
+        "vulnscan",
+        "patching",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "E8-50",
+      "strategy": "Patch operating systems",
+      "maturityLevel": "Level 1",
+      "statement": "Operating systems that are no longer supported by vendors are replaced.",
+      "templateCell": "Essential Eight!50",
+      "evidence": [
+        "assets",
+        "vulnscan",
+        "patching",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "E8-51",
+      "strategy": "Patch operating systems",
+      "maturityLevel": "Level 3",
+      "statement": "A vulnerability scanner is used at least fortnightly to identify missing patches or updates for vulnerabilities in drivers.",
+      "templateCell": "Essential Eight!51",
+      "evidence": [
+        "assets",
+        "vulnscan",
+        "patching",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "E8-52",
+      "strategy": "Patch operating systems",
+      "maturityLevel": "Level 3",
+      "statement": "A vulnerability scanner is used at least fortnightly to identify missing patches or updates for vulnerabilities in firmware.",
+      "templateCell": "Essential Eight!52",
+      "evidence": [
+        "assets",
+        "vulnscan",
+        "patching",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "E8-53",
+      "strategy": "Patch operating systems",
+      "maturityLevel": "Level 3",
+      "statement": "Patches, updates or other vendor mitigations for vulnerabilities in operating systems of workstations, non-internet-facing servers and non-internet-facing network devices are applied within 48 hours of release when vulnerabilities are assessed as critical by vendors or when working exploits exist.",
+      "templateCell": "Essential Eight!53",
+      "evidence": [
+        "assets",
+        "vulnscan",
+        "patching",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "E8-54",
+      "strategy": "Patch operating systems",
+      "maturityLevel": "Level 3",
+      "statement": "Patches, updates or other vendor mitigations for vulnerabilities in operating systems of workstations, non-internet-facing servers and non-internet-facing network devices are applied within one month of release when vulnerabilities are assessed as non-critical by vendors and no working exploits exist.",
+      "templateCell": "Essential Eight!54",
+      "evidence": [
+        "assets",
+        "vulnscan",
+        "patching",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "E8-55",
+      "strategy": "Patch operating systems",
+      "maturityLevel": "Level 3",
+      "statement": "Patches, updates or other vendor mitigations for vulnerabilities in drivers are applied within 48 hours of release when vulnerabilities are assessed as critical by vendors or when working exploits exist.",
+      "templateCell": "Essential Eight!55",
+      "evidence": [
+        "assets",
+        "vulnscan",
+        "patching",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "E8-56",
+      "strategy": "Patch operating systems",
+      "maturityLevel": "Level 3",
+      "statement": "Patches, updates or other vendor mitigations for vulnerabilities in drivers are applied within one month of release when vulnerabilities are assessed as non-critical by vendors and no working exploits exist.",
+      "templateCell": "Essential Eight!56",
+      "evidence": [
+        "assets",
+        "vulnscan",
+        "patching",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "E8-57",
+      "strategy": "Patch operating systems",
+      "maturityLevel": "Level 3",
+      "statement": "Patches, updates or other vendor mitigations for vulnerabilities in firmware are applied within 48 hours of release when vulnerabilities are assessed as critical by vendors or when working exploits exist.",
+      "templateCell": "Essential Eight!57",
+      "evidence": [
+        "assets",
+        "vulnscan",
+        "patching",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "E8-58",
+      "strategy": "Patch operating systems",
+      "maturityLevel": "Level 3",
+      "statement": "Patches, updates or other vendor mitigations for vulnerabilities in firmware are applied within one month of release when vulnerabilities are assessed as non-critical by vendors and no working exploits exist.",
+      "templateCell": "Essential Eight!58",
+      "evidence": [
+        "assets",
+        "vulnscan",
+        "patching",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "E8-59",
+      "strategy": "Patch operating systems",
+      "maturityLevel": "Level 3",
+      "statement": "The latest release, or the previous release, of operating systems are used.",
+      "templateCell": "Essential Eight!59",
+      "evidence": [
+        "assets",
+        "vulnscan",
+        "patching",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "E8-60",
+      "strategy": "Multi-factor authentication",
+      "maturityLevel": "Level 1",
+      "statement": "Multi-factor authentication is used to authenticate users to their organisation’s online services that process, store or communicate their organisation’s sensitive data.",
+      "templateCell": "Essential Eight!60",
+      "evidence": [
+        "mfa",
+        "logging",
+        "incidentplan",
+        "incidents"
+      ]
+    },
+    {
+      "id": "E8-61",
+      "strategy": "Multi-factor authentication",
+      "maturityLevel": "Level 1",
+      "statement": "Multi-factor authentication is used to authenticate users to third-party online services that process, store or communicate their organisation’s sensitive data.",
+      "templateCell": "Essential Eight!61",
+      "evidence": [
+        "mfa",
+        "logging",
+        "incidentplan",
+        "incidents"
+      ]
+    },
+    {
+      "id": "E8-62",
+      "strategy": "Multi-factor authentication",
+      "maturityLevel": "Level 1",
+      "statement": "Multi-factor authentication (where available) is used to authenticate users to third-party online services that process, store or communicate their organisation’s non-sensitive data.",
+      "templateCell": "Essential Eight!62",
+      "evidence": [
+        "mfa",
+        "logging",
+        "incidentplan",
+        "incidents"
+      ]
+    },
+    {
+      "id": "E8-63",
+      "strategy": "Multi-factor authentication",
+      "maturityLevel": "Level 1",
+      "statement": "Multi-factor authentication is used to authenticate users to their organisation’s online customer services that process, store or communicate their organisation’s sensitive customer data.",
+      "templateCell": "Essential Eight!63",
+      "evidence": [
+        "mfa",
+        "logging",
+        "incidentplan",
+        "incidents"
+      ]
+    },
+    {
+      "id": "E8-64",
+      "strategy": "Multi-factor authentication",
+      "maturityLevel": "Level 1",
+      "statement": "Multi-factor authentication is used to authenticate users to third-party online customer services that process, store or communicate their organisation’s sensitive customer data.",
+      "templateCell": "Essential Eight!64",
+      "evidence": [
+        "mfa",
+        "logging",
+        "incidentplan",
+        "incidents"
+      ]
+    },
+    {
+      "id": "E8-65",
+      "strategy": "Multi-factor authentication",
+      "maturityLevel": "Level 1",
+      "statement": "Multi-factor authentication is used to authenticate customers to online customer services that process, store or communicate sensitive customer data.",
+      "templateCell": "Essential Eight!65",
+      "evidence": [
+        "mfa",
+        "logging",
+        "incidentplan",
+        "incidents"
+      ]
+    },
+    {
+      "id": "E8-66",
+      "strategy": "Multi-factor authentication",
+      "maturityLevel": "Level 1",
+      "statement": "Multi-factor authentication uses either: something users have and something users know, or something users have that is unlocked by something users know or are.",
+      "templateCell": "Essential Eight!66",
+      "evidence": [
+        "mfa",
+        "logging",
+        "incidentplan",
+        "incidents"
+      ]
+    },
+    {
+      "id": "E8-67",
+      "strategy": "Multi-factor authentication",
+      "maturityLevel": "Level 2",
+      "statement": "Multi-factor authentication is used to authenticate privileged users of systems.",
+      "templateCell": "Essential Eight!67",
+      "evidence": [
+        "mfa",
+        "logging",
+        "incidentplan",
+        "incidents"
+      ]
+    },
+    {
+      "id": "E8-68",
+      "strategy": "Multi-factor authentication",
+      "maturityLevel": "Level 2",
+      "statement": "Multi-factor authentication is used to authenticate unprivileged users of systems.",
+      "templateCell": "Essential Eight!68",
+      "evidence": [
+        "mfa",
+        "logging",
+        "incidentplan",
+        "incidents"
+      ]
+    },
+    {
+      "id": "E8-69",
+      "strategy": "Multi-factor authentication",
+      "maturityLevel": "Level 2",
+      "statement": "Multi-factor authentication used for authenticating users of online services is phishing-resistant.",
+      "templateCell": "Essential Eight!69",
+      "evidence": [
+        "mfa",
+        "logging",
+        "incidentplan",
+        "incidents"
+      ]
+    },
+    {
+      "id": "E8-70",
+      "strategy": "Multi-factor authentication",
+      "maturityLevel": "Level 2",
+      "statement": "Multi-factor authentication used for authenticating customers of online customer services provides a phishing-resistant option.",
+      "templateCell": "Essential Eight!70",
+      "evidence": [
+        "mfa",
+        "logging",
+        "incidentplan",
+        "incidents"
+      ]
+    },
+    {
+      "id": "E8-71",
+      "strategy": "Multi-factor authentication",
+      "maturityLevel": "Level 2",
+      "statement": "Multi-factor authentication used for authenticating users of systems is phishing-resistant.",
+      "templateCell": "Essential Eight!71",
+      "evidence": [
+        "mfa",
+        "logging",
+        "incidentplan",
+        "incidents"
+      ]
+    },
+    {
+      "id": "E8-72",
+      "strategy": "Multi-factor authentication",
+      "maturityLevel": "Level 2",
+      "statement": "Successful and unsuccessful multi-factor authentication events are centrally logged.",
+      "templateCell": "Essential Eight!72",
+      "evidence": [
+        "mfa",
+        "logging",
+        "incidentplan",
+        "incidents"
+      ]
+    },
+    {
+      "id": "E8-73",
+      "strategy": "Multi-factor authentication",
+      "maturityLevel": "Level 2",
+      "statement": "Event logs are protected from unauthorised modification and deletion.",
+      "templateCell": "Essential Eight!73",
+      "evidence": [
+        "mfa",
+        "logging",
+        "incidentplan",
+        "incidents"
+      ]
+    },
+    {
+      "id": "E8-74",
+      "strategy": "Multi-factor authentication",
+      "maturityLevel": "Level 2",
+      "statement": "Event logs from internet-facing servers are analysed in a timely manner to detect cyber security events.",
+      "templateCell": "Essential Eight!74",
+      "evidence": [
+        "mfa",
+        "logging",
+        "incidentplan",
+        "incidents"
+      ]
+    },
+    {
+      "id": "E8-75",
+      "strategy": "Multi-factor authentication",
+      "maturityLevel": "Level 2",
+      "statement": "Cyber security events are analysed in a timely manner to identify cyber security incidents.",
+      "templateCell": "Essential Eight!75",
+      "evidence": [
+        "mfa",
+        "logging",
+        "incidentplan",
+        "incidents"
+      ]
+    },
+    {
+      "id": "E8-76",
+      "strategy": "Multi-factor authentication",
+      "maturityLevel": "Level 2",
+      "statement": "Cyber security incidents are reported to the Chief Information Security Officer, or one of their delegates, as soon as possible after they occur or are discovered.",
+      "templateCell": "Essential Eight!76",
+      "evidence": [
+        "mfa",
+        "logging",
+        "incidentplan",
+        "incidents"
+      ]
+    },
+    {
+      "id": "E8-77",
+      "strategy": "Multi-factor authentication",
+      "maturityLevel": "Level 2",
+      "statement": "Cyber security incidents are reported to ASD as soon as possible after they occur or are discovered.",
+      "templateCell": "Essential Eight!77",
+      "evidence": [
+        "mfa",
+        "logging",
+        "incidentplan",
+        "incidents"
+      ]
+    },
+    {
+      "id": "E8-78",
+      "strategy": "Multi-factor authentication",
+      "maturityLevel": "Level 2",
+      "statement": "Following the identification of a cyber security incident, the cyber security incident response plan is enacted.",
+      "templateCell": "Essential Eight!78",
+      "evidence": [
+        "mfa",
+        "logging",
+        "incidentplan",
+        "incidents"
+      ]
+    },
+    {
+      "id": "E8-79",
+      "strategy": "Multi-factor authentication",
+      "maturityLevel": "Level 3",
+      "statement": "Multi-factor authentication is used to authenticate users of data repositories.",
+      "templateCell": "Essential Eight!79",
+      "evidence": [
+        "mfa",
+        "logging",
+        "incidentplan",
+        "incidents"
+      ]
+    },
+    {
+      "id": "E8-80",
+      "strategy": "Multi-factor authentication",
+      "maturityLevel": "Level 3",
+      "statement": "Multi-factor authentication used for authenticating customers of online customer services is phishing-resistant.",
+      "templateCell": "Essential Eight!80",
+      "evidence": [
+        "mfa",
+        "logging",
+        "incidentplan",
+        "incidents"
+      ]
+    },
+    {
+      "id": "E8-81",
+      "strategy": "Multi-factor authentication",
+      "maturityLevel": "Level 3",
+      "statement": "Multi-factor authentication used for authenticating users of data repositories is phishing-resistant.",
+      "templateCell": "Essential Eight!81",
+      "evidence": [
+        "mfa",
+        "logging",
+        "incidentplan",
+        "incidents"
+      ]
+    },
+    {
+      "id": "E8-82",
+      "strategy": "Multi-factor authentication",
+      "maturityLevel": "Level 3",
+      "statement": "Event logs from non-internet-facing servers are analysed in a timely manner to detect cyber security events.",
+      "templateCell": "Essential Eight!82",
+      "evidence": [
+        "mfa",
+        "logging",
+        "incidentplan",
+        "incidents"
+      ]
+    },
+    {
+      "id": "E8-83",
+      "strategy": "Multi-factor authentication",
+      "maturityLevel": "Level 3",
+      "statement": "Event logs from workstations are analysed in a timely manner to detect cyber security events.",
+      "templateCell": "Essential Eight!83",
+      "evidence": [
+        "mfa",
+        "logging",
+        "incidentplan",
+        "incidents"
+      ]
+    },
+    {
+      "id": "E8-84",
+      "strategy": "Restrict administrative privileges",
+      "maturityLevel": "Level 1",
+      "statement": "Requests for privileged access to systems, applications and data repositories are validated when first requested.",
+      "templateCell": "Essential Eight!84",
+      "evidence": [
+        "privileged",
+        "accessreview",
+        "secrets",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-85",
+      "strategy": "Restrict administrative privileges",
+      "maturityLevel": "Level 1",
+      "statement": "Privileged users are assigned a dedicated privileged user account to be used solely for duties requiring privileged access.",
+      "templateCell": "Essential Eight!85",
+      "evidence": [
+        "privileged",
+        "accessreview",
+        "secrets",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-86",
+      "strategy": "Restrict administrative privileges",
+      "maturityLevel": "Level 1",
+      "statement": "Privileged user accounts (excluding those explicitly authorised to access online services) are prevented from accessing the internet, email and web services.",
+      "templateCell": "Essential Eight!86",
+      "evidence": [
+        "privileged",
+        "accessreview",
+        "secrets",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-87",
+      "strategy": "Restrict administrative privileges",
+      "maturityLevel": "Level 1",
+      "statement": "Privileged user accounts explicitly authorised to access online services are strictly limited to only what is required for users and services to undertake their duties.",
+      "templateCell": "Essential Eight!87",
+      "evidence": [
+        "privileged",
+        "accessreview",
+        "secrets",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-88",
+      "strategy": "Restrict administrative privileges",
+      "maturityLevel": "Level 1",
+      "statement": "Privileged users use separate privileged and unprivileged operating environments.",
+      "templateCell": "Essential Eight!88",
+      "evidence": [
+        "privileged",
+        "accessreview",
+        "secrets",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-89",
+      "strategy": "Restrict administrative privileges",
+      "maturityLevel": "Level 1",
+      "statement": "Unprivileged user accounts cannot logon to privileged operating environments.",
+      "templateCell": "Essential Eight!89",
+      "evidence": [
+        "privileged",
+        "accessreview",
+        "secrets",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-90",
+      "strategy": "Restrict administrative privileges",
+      "maturityLevel": "Level 1",
+      "statement": "Privileged user accounts (excluding local administrator accounts) cannot logon to unprivileged operating environments.",
+      "templateCell": "Essential Eight!90",
+      "evidence": [
+        "privileged",
+        "accessreview",
+        "secrets",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-91",
+      "strategy": "Restrict administrative privileges",
+      "maturityLevel": "Level 2",
+      "statement": "Privileged access to systems, applications and data repositories is disabled after 12 months unless revalidated.",
+      "templateCell": "Essential Eight!91",
+      "evidence": [
+        "privileged",
+        "accessreview",
+        "secrets",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-92",
+      "strategy": "Restrict administrative privileges",
+      "maturityLevel": "Level 2",
+      "statement": "Privileged access to systems and applications is disabled after 45 days of inactivity.",
+      "templateCell": "Essential Eight!92",
+      "evidence": [
+        "privileged",
+        "accessreview",
+        "secrets",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-93",
+      "strategy": "Restrict administrative privileges",
+      "maturityLevel": "Level 2",
+      "statement": "Privileged operating environments are not virtualised within unprivileged operating environments.",
+      "templateCell": "Essential Eight!93",
+      "evidence": [
+        "privileged",
+        "accessreview",
+        "secrets",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-94",
+      "strategy": "Restrict administrative privileges",
+      "maturityLevel": "Level 2",
+      "statement": "Administrative activities are conducted through jump servers.",
+      "templateCell": "Essential Eight!94",
+      "evidence": [
+        "privileged",
+        "accessreview",
+        "secrets",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-95",
+      "strategy": "Restrict administrative privileges",
+      "maturityLevel": "Level 2",
+      "statement": "Credentials for break glass accounts, local administrator accounts and service accounts are long, unique, unpredictable and managed.",
+      "templateCell": "Essential Eight!95",
+      "evidence": [
+        "privileged",
+        "accessreview",
+        "secrets",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-96",
+      "strategy": "Restrict administrative privileges",
+      "maturityLevel": "Level 2",
+      "statement": "Privileged access events are centrally logged.",
+      "templateCell": "Essential Eight!96",
+      "evidence": [
+        "privileged",
+        "accessreview",
+        "secrets",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-97",
+      "strategy": "Restrict administrative privileges",
+      "maturityLevel": "Level 2",
+      "statement": "Privileged user account and security group management events are centrally logged.",
+      "templateCell": "Essential Eight!97",
+      "evidence": [
+        "privileged",
+        "accessreview",
+        "secrets",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-98",
+      "strategy": "Restrict administrative privileges",
+      "maturityLevel": "Level 2",
+      "statement": "Event logs are protected from unauthorised modification and deletion.",
+      "templateCell": "Essential Eight!98",
+      "evidence": [
+        "privileged",
+        "accessreview",
+        "secrets",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-99",
+      "strategy": "Restrict administrative privileges",
+      "maturityLevel": "Level 2",
+      "statement": "Event logs from internet-facing servers are analysed in a timely manner to detect cyber security events.",
+      "templateCell": "Essential Eight!99",
+      "evidence": [
+        "privileged",
+        "accessreview",
+        "secrets",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-100",
+      "strategy": "Restrict administrative privileges",
+      "maturityLevel": "Level 2",
+      "statement": "Cyber security events are analysed in a timely manner to identify cyber security incidents.",
+      "templateCell": "Essential Eight!100",
+      "evidence": [
+        "privileged",
+        "accessreview",
+        "secrets",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-101",
+      "strategy": "Restrict administrative privileges",
+      "maturityLevel": "Level 2",
+      "statement": "Cyber security incidents are reported to the Chief Information Security Officer, or one of their delegates, as soon as possible after they occur or are discovered.",
+      "templateCell": "Essential Eight!101",
+      "evidence": [
+        "privileged",
+        "accessreview",
+        "secrets",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-102",
+      "strategy": "Restrict administrative privileges",
+      "maturityLevel": "Level 2",
+      "statement": "Cyber security incidents are reported to ASD as soon as possible after they occur or are discovered.",
+      "templateCell": "Essential Eight!102",
+      "evidence": [
+        "privileged",
+        "accessreview",
+        "secrets",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-103",
+      "strategy": "Restrict administrative privileges",
+      "maturityLevel": "Level 2",
+      "statement": "Following the identification of a cyber security incident, the cyber security incident response plan is enacted.",
+      "templateCell": "Essential Eight!103",
+      "evidence": [
+        "privileged",
+        "accessreview",
+        "secrets",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-104",
+      "strategy": "Restrict administrative privileges",
+      "maturityLevel": "Level 3",
+      "statement": "Privileged access to systems, applications and data repositories is limited to only what is required for users and services to undertake their duties",
+      "templateCell": "Essential Eight!104",
+      "evidence": [
+        "privileged",
+        "accessreview",
+        "secrets",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-105",
+      "strategy": "Restrict administrative privileges",
+      "maturityLevel": "Level 3",
+      "statement": "Secure Admin Workstations are used in the performance of administrative activities.",
+      "templateCell": "Essential Eight!105",
+      "evidence": [
+        "privileged",
+        "accessreview",
+        "secrets",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-106",
+      "strategy": "Restrict administrative privileges",
+      "maturityLevel": "Level 3",
+      "statement": "Just-in-time administration is used for administering systems and applications.",
+      "templateCell": "Essential Eight!106",
+      "evidence": [
+        "privileged",
+        "accessreview",
+        "secrets",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-107",
+      "strategy": "Restrict administrative privileges",
+      "maturityLevel": "Level 3",
+      "statement": "Memory integrity functionality is enabled.",
+      "templateCell": "Essential Eight!107",
+      "evidence": [
+        "privileged",
+        "accessreview",
+        "secrets",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-108",
+      "strategy": "Restrict administrative privileges",
+      "maturityLevel": "Level 3",
+      "statement": "Local Security Authority protection functionality is enabled.",
+      "templateCell": "Essential Eight!108",
+      "evidence": [
+        "privileged",
+        "accessreview",
+        "secrets",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-109",
+      "strategy": "Restrict administrative privileges",
+      "maturityLevel": "Level 3",
+      "statement": "Credential Guard functionality is enabled.",
+      "templateCell": "Essential Eight!109",
+      "evidence": [
+        "privileged",
+        "accessreview",
+        "secrets",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-110",
+      "strategy": "Restrict administrative privileges",
+      "maturityLevel": "Level 3",
+      "statement": "Remote Credential Guard functionality is enabled.",
+      "templateCell": "Essential Eight!110",
+      "evidence": [
+        "privileged",
+        "accessreview",
+        "secrets",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-111",
+      "strategy": "Restrict administrative privileges",
+      "maturityLevel": "Level 3",
+      "statement": "Event logs from non-internet-facing servers are analysed in a timely manner to detect cyber security events.",
+      "templateCell": "Essential Eight!111",
+      "evidence": [
+        "privileged",
+        "accessreview",
+        "secrets",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-112",
+      "strategy": "Restrict administrative privileges",
+      "maturityLevel": "Level 3",
+      "statement": "Event logs from workstations are analysed in a timely manner to detect cyber security events.",
+      "templateCell": "Essential Eight!112",
+      "evidence": [
+        "privileged",
+        "accessreview",
+        "secrets",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-113",
+      "strategy": "Application control",
+      "maturityLevel": "Level 1",
+      "statement": "Application control is implemented on workstations.",
+      "templateCell": "Essential Eight!113",
+      "evidence": [
+        "appcontrol",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-114",
+      "strategy": "Application control",
+      "maturityLevel": "Level 1",
+      "statement": "Application control is applied to user profiles and temporary folders used by operating systems, web browsers and email clients.",
+      "templateCell": "Essential Eight!114",
+      "evidence": [
+        "appcontrol",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-115",
+      "strategy": "Application control",
+      "maturityLevel": "Level 1",
+      "statement": "Application control restricts the execution of executables, software libraries, scripts, installers, compiled HTML, HTML applications and control panel applets to an organisation-approved set.",
+      "templateCell": "Essential Eight!115",
+      "evidence": [
+        "appcontrol",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-116",
+      "strategy": "Application control",
+      "maturityLevel": "Level 2",
+      "statement": "Application control is implemented on internet-facing servers.",
+      "templateCell": "Essential Eight!116",
+      "evidence": [
+        "appcontrol",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-117",
+      "strategy": "Application control",
+      "maturityLevel": "Level 2",
+      "statement": "Application control is applied to all locations other than user profiles and temporary folders used by operating systems, web browsers and email clients.",
+      "templateCell": "Essential Eight!117",
+      "evidence": [
+        "appcontrol",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-118",
+      "strategy": "Application control",
+      "maturityLevel": "Level 2",
+      "statement": "Microsoft’s recommended application blocklist is implemented.",
+      "templateCell": "Essential Eight!118",
+      "evidence": [
+        "appcontrol",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-119",
+      "strategy": "Application control",
+      "maturityLevel": "Level 2",
+      "statement": "Application control rulesets are validated on an annual or more frequent basis.",
+      "templateCell": "Essential Eight!119",
+      "evidence": [
+        "appcontrol",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-120",
+      "strategy": "Application control",
+      "maturityLevel": "Level 2",
+      "statement": "Allowed and blocked application control events are centrally logged.",
+      "templateCell": "Essential Eight!120",
+      "evidence": [
+        "appcontrol",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-121",
+      "strategy": "Application control",
+      "maturityLevel": "Level 2",
+      "statement": "Event logs are protected from unauthorised modification and deletion.",
+      "templateCell": "Essential Eight!121",
+      "evidence": [
+        "appcontrol",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-122",
+      "strategy": "Application control",
+      "maturityLevel": "Level 2",
+      "statement": "Event logs from internet-facing servers are analysed in a timely manner to detect cyber security events.",
+      "templateCell": "Essential Eight!122",
+      "evidence": [
+        "appcontrol",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-123",
+      "strategy": "Application control",
+      "maturityLevel": "Level 2",
+      "statement": "Cyber security events are analysed in a timely manner to identify cyber security incidents.",
+      "templateCell": "Essential Eight!123",
+      "evidence": [
+        "appcontrol",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-124",
+      "strategy": "Application control",
+      "maturityLevel": "Level 2",
+      "statement": "Cyber security incidents are reported to the Chief Information Security Officer, or one of their delegates, as soon as possible after they occur or are discovered.",
+      "templateCell": "Essential Eight!124",
+      "evidence": [
+        "appcontrol",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-125",
+      "strategy": "Application control",
+      "maturityLevel": "Level 2",
+      "statement": "Cyber security incidents are reported to ASD as soon as possible after they occur or are discovered.",
+      "templateCell": "Essential Eight!125",
+      "evidence": [
+        "appcontrol",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-126",
+      "strategy": "Application control",
+      "maturityLevel": "Level 2",
+      "statement": "Following the identification of a cyber security incident, the cyber security incident response plan is enacted.",
+      "templateCell": "Essential Eight!126",
+      "evidence": [
+        "appcontrol",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-127",
+      "strategy": "Application control",
+      "maturityLevel": "Level 3",
+      "statement": "Application control is implemented on non-internet-facing servers.",
+      "templateCell": "Essential Eight!127",
+      "evidence": [
+        "appcontrol",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-128",
+      "strategy": "Application control",
+      "maturityLevel": "Level 3",
+      "statement": "Application control restricts the execution of drivers to an organisation-approved set.",
+      "templateCell": "Essential Eight!128",
+      "evidence": [
+        "appcontrol",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-129",
+      "strategy": "Application control",
+      "maturityLevel": "Level 3",
+      "statement": "Microsoft’s vulnerable driver blocklist is implemented.",
+      "templateCell": "Essential Eight!129",
+      "evidence": [
+        "appcontrol",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-130",
+      "strategy": "Application control",
+      "maturityLevel": "Level 3",
+      "statement": "Event logs from non-internet-facing servers are analysed in a timely manner to detect cyber security events.",
+      "templateCell": "Essential Eight!130",
+      "evidence": [
+        "appcontrol",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-131",
+      "strategy": "Application control",
+      "maturityLevel": "Level 3",
+      "statement": "Event logs from workstations are analysed in a timely manner to detect cyber security events.",
+      "templateCell": "Essential Eight!131",
+      "evidence": [
+        "appcontrol",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-132",
+      "strategy": "Restrict Microsoft Office macros",
+      "maturityLevel": "Level 1",
+      "statement": "Microsoft Office macros are disabled for users that do not have a demonstrated business requirement.",
+      "templateCell": "Essential Eight!132",
+      "evidence": [
+        "office"
+      ]
+    },
+    {
+      "id": "E8-133",
+      "strategy": "Restrict Microsoft Office macros",
+      "maturityLevel": "Level 1",
+      "statement": "Microsoft Office macros in files originating from the internet are blocked.",
+      "templateCell": "Essential Eight!133",
+      "evidence": [
+        "office"
+      ]
+    },
+    {
+      "id": "E8-134",
+      "strategy": "Restrict Microsoft Office macros",
+      "maturityLevel": "Level 1",
+      "statement": "Microsoft Office macro antivirus scanning is enabled.",
+      "templateCell": "Essential Eight!134",
+      "evidence": [
+        "office"
+      ]
+    },
+    {
+      "id": "E8-135",
+      "strategy": "Restrict Microsoft Office macros",
+      "maturityLevel": "Level 1",
+      "statement": "Microsoft Office macro security settings cannot be changed by users.",
+      "templateCell": "Essential Eight!135",
+      "evidence": [
+        "office"
+      ]
+    },
+    {
+      "id": "E8-136",
+      "strategy": "Restrict Microsoft Office macros",
+      "maturityLevel": "Level 2",
+      "statement": "Microsoft Office macros are blocked from making Win32 API calls.",
+      "templateCell": "Essential Eight!136",
+      "evidence": [
+        "office"
+      ]
+    },
+    {
+      "id": "E8-137",
+      "strategy": "Restrict Microsoft Office macros",
+      "maturityLevel": "Level 3",
+      "statement": "Only Microsoft Office macros running from within a sandboxed environment, a Trusted Location or that are digitally signed by a trusted publisher are allowed to execute.",
+      "templateCell": "Essential Eight!137",
+      "evidence": [
+        "office"
+      ]
+    },
+    {
+      "id": "E8-138",
+      "strategy": "Restrict Microsoft Office macros",
+      "maturityLevel": "Level 3",
+      "statement": "Microsoft Office macros are checked to ensure they are free of malicious code before being digitally signed or placed within Trusted Locations.",
+      "templateCell": "Essential Eight!138",
+      "evidence": [
+        "office"
+      ]
+    },
+    {
+      "id": "E8-139",
+      "strategy": "Restrict Microsoft Office macros",
+      "maturityLevel": "Level 3",
+      "statement": "Only privileged users responsible for checking that Microsoft Office macros are free of malicious code can write to and modify content within Trusted Locations.",
+      "templateCell": "Essential Eight!139",
+      "evidence": [
+        "office"
+      ]
+    },
+    {
+      "id": "E8-140",
+      "strategy": "Restrict Microsoft Office macros",
+      "maturityLevel": "Level 3",
+      "statement": "Microsoft Office macros digitally signed by an untrusted publisher cannot be enabled via the Message Bar or Backstage View.",
+      "templateCell": "Essential Eight!140",
+      "evidence": [
+        "office"
+      ]
+    },
+    {
+      "id": "E8-141",
+      "strategy": "Restrict Microsoft Office macros",
+      "maturityLevel": "Level 3",
+      "statement": "Microsoft Office macros digitally signed by signatures other than V3 signatures cannot be enabled via the Message Bar or Backstage View.",
+      "templateCell": "Essential Eight!141",
+      "evidence": [
+        "office"
+      ]
+    },
+    {
+      "id": "E8-142",
+      "strategy": "Restrict Microsoft Office macros",
+      "maturityLevel": "Level 3",
+      "statement": "Microsoft Office’s list of trusted publishers is validated on an annual or more frequent basis.",
+      "templateCell": "Essential Eight!142",
+      "evidence": [
+        "office"
+      ]
+    },
+    {
+      "id": "E8-143",
+      "strategy": "User application hardening",
+      "maturityLevel": "Level 1",
+      "statement": "Internet Explorer 11 is disabled or removed.",
+      "templateCell": "Essential Eight!143",
+      "evidence": [
+        "office",
+        "baseline",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-144",
+      "strategy": "User application hardening",
+      "maturityLevel": "Level 1",
+      "statement": "Web browsers do not process Java from the internet.",
+      "templateCell": "Essential Eight!144",
+      "evidence": [
+        "office",
+        "baseline",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-145",
+      "strategy": "User application hardening",
+      "maturityLevel": "Level 1",
+      "statement": "Web browsers do not process web advertisements from the internet.",
+      "templateCell": "Essential Eight!145",
+      "evidence": [
+        "office",
+        "baseline",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-146",
+      "strategy": "User application hardening",
+      "maturityLevel": "Level 1",
+      "statement": "Web browser security settings cannot be changed by users.",
+      "templateCell": "Essential Eight!146",
+      "evidence": [
+        "office",
+        "baseline",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-147",
+      "strategy": "User application hardening",
+      "maturityLevel": "Level 2",
+      "statement": "Web browsers are hardened using ASD and vendor hardening guidance, with the most restrictive guidance taking precedence when conflicts occur.",
+      "templateCell": "Essential Eight!147",
+      "evidence": [
+        "office",
+        "baseline",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-148",
+      "strategy": "User application hardening",
+      "maturityLevel": "Level 2",
+      "statement": "Microsoft Office is blocked from creating child processes.",
+      "templateCell": "Essential Eight!148",
+      "evidence": [
+        "office",
+        "baseline",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-149",
+      "strategy": "User application hardening",
+      "maturityLevel": "Level 2",
+      "statement": "Microsoft Office is blocked from creating executable content.",
+      "templateCell": "Essential Eight!149",
+      "evidence": [
+        "office",
+        "baseline",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-150",
+      "strategy": "User application hardening",
+      "maturityLevel": "Level 2",
+      "statement": "Microsoft Office is blocked from creating executable content.",
+      "templateCell": "Essential Eight!150",
+      "evidence": [
+        "office",
+        "baseline",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-151",
+      "strategy": "User application hardening",
+      "maturityLevel": "Level 2",
+      "statement": "Microsoft Office is configured to prevent activation of Object Linking and Embedding packages.",
+      "templateCell": "Essential Eight!151",
+      "evidence": [
+        "office",
+        "baseline",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-152",
+      "strategy": "User application hardening",
+      "maturityLevel": "Level 2",
+      "statement": "Office productivity suites are hardened using ASD and vendor hardening guidance, with the most restrictive guidance taking precedence when conflicts occur.",
+      "templateCell": "Essential Eight!152",
+      "evidence": [
+        "office",
+        "baseline",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-153",
+      "strategy": "User application hardening",
+      "maturityLevel": "Level 2",
+      "statement": "Office productivity suite security settings cannot be changed by users.",
+      "templateCell": "Essential Eight!153",
+      "evidence": [
+        "office",
+        "baseline",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-154",
+      "strategy": "User application hardening",
+      "maturityLevel": "Level 2",
+      "statement": "PDF software is blocked from creating child processes.",
+      "templateCell": "Essential Eight!154",
+      "evidence": [
+        "office",
+        "baseline",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-155",
+      "strategy": "User application hardening",
+      "maturityLevel": "Level 2",
+      "statement": "PDF software is hardened using ASD and vendor hardening guidance, with the most restrictive guidance taking precedence when conflicts occur.",
+      "templateCell": "Essential Eight!155",
+      "evidence": [
+        "office",
+        "baseline",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-156",
+      "strategy": "User application hardening",
+      "maturityLevel": "Level 2",
+      "statement": "PDF software security settings cannot be changed by users.",
+      "templateCell": "Essential Eight!156",
+      "evidence": [
+        "office",
+        "baseline",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-157",
+      "strategy": "User application hardening",
+      "maturityLevel": "Level 2",
+      "statement": "PowerShell module logging, script block logging and transcription events are centrally logged.",
+      "templateCell": "Essential Eight!157",
+      "evidence": [
+        "office",
+        "baseline",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-158",
+      "strategy": "User application hardening",
+      "maturityLevel": "Level 2",
+      "statement": "Command line process creation events are centrally logged.",
+      "templateCell": "Essential Eight!158",
+      "evidence": [
+        "office",
+        "baseline",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-159",
+      "strategy": "User application hardening",
+      "maturityLevel": "Level 2",
+      "statement": "Event logs are protected from unauthorised modification and deletion.",
+      "templateCell": "Essential Eight!159",
+      "evidence": [
+        "office",
+        "baseline",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-160",
+      "strategy": "User application hardening",
+      "maturityLevel": "Level 2",
+      "statement": "Event logs from internet-facing servers are analysed in a timely manner to detect cyber security events",
+      "templateCell": "Essential Eight!160",
+      "evidence": [
+        "office",
+        "baseline",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-161",
+      "strategy": "User application hardening",
+      "maturityLevel": "Level 2",
+      "statement": "Cyber security events are analysed in a timely manner to identify cyber security incidents.",
+      "templateCell": "Essential Eight!161",
+      "evidence": [
+        "office",
+        "baseline",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-162",
+      "strategy": "User application hardening",
+      "maturityLevel": "Level 2",
+      "statement": "Cyber security incidents are reported to the Chief Information Security Officer, or one of their delegates, as soon as possible after they occur or are discovered.",
+      "templateCell": "Essential Eight!162",
+      "evidence": [
+        "office",
+        "baseline",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-163",
+      "strategy": "User application hardening",
+      "maturityLevel": "Level 2",
+      "statement": "Cyber security incidents are reported to ASD as soon as possible after they occur or are discovered.",
+      "templateCell": "Essential Eight!163",
+      "evidence": [
+        "office",
+        "baseline",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-164",
+      "strategy": "User application hardening",
+      "maturityLevel": "Level 2",
+      "statement": "Following the identification of a cyber security incident, the cyber security incident response plan is enacted.",
+      "templateCell": "Essential Eight!164",
+      "evidence": [
+        "office",
+        "baseline",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-165",
+      "strategy": "User application hardening",
+      "maturityLevel": "Level 3",
+      "statement": ".NET Framework 3.5 (includes .NET 2.0 and 3.0) is disabled or removed.",
+      "templateCell": "Essential Eight!165",
+      "evidence": [
+        "office",
+        "baseline",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-166",
+      "strategy": "User application hardening",
+      "maturityLevel": "Level 3",
+      "statement": "Windows PowerShell 2.0 is disabled or removed.",
+      "templateCell": "Essential Eight!166",
+      "evidence": [
+        "office",
+        "baseline",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-167",
+      "strategy": "User application hardening",
+      "maturityLevel": "Level 3",
+      "statement": "PowerShell is configured to use Constrained Language Mode.",
+      "templateCell": "Essential Eight!167",
+      "evidence": [
+        "office",
+        "baseline",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-168",
+      "strategy": "User application hardening",
+      "maturityLevel": "Level 3",
+      "statement": "Event logs from non-internet-facing servers are analysed in a timely manner to detect cyber security events.",
+      "templateCell": "Essential Eight!168",
+      "evidence": [
+        "office",
+        "baseline",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-169",
+      "strategy": "User application hardening",
+      "maturityLevel": "Level 3",
+      "statement": "Event logs from workstations are analysed in a timely manner to detect cyber security events.",
+      "templateCell": "Essential Eight!169",
+      "evidence": [
+        "office",
+        "baseline",
+        "logging"
+      ]
+    },
+    {
+      "id": "E8-170",
+      "strategy": "Regular backups",
+      "maturityLevel": "Level 1",
+      "statement": "Backups of data, applications and settings are performed and retained in accordance with business criticality and business continuity requirements.",
+      "templateCell": "Essential Eight!170",
+      "evidence": [
+        "backup",
+        "restore"
+      ]
+    },
+    {
+      "id": "E8-171",
+      "strategy": "Regular backups",
+      "maturityLevel": "Level 1",
+      "statement": "Backups of data, applications and settings are synchronised to enable restoration to a common point in time.",
+      "templateCell": "Essential Eight!171",
+      "evidence": [
+        "backup",
+        "restore"
+      ]
+    },
+    {
+      "id": "E8-172",
+      "strategy": "Regular backups",
+      "maturityLevel": "Level 1",
+      "statement": "Backups of data, applications and settings are retained in a secure and resilient manner.",
+      "templateCell": "Essential Eight!172",
+      "evidence": [
+        "backup",
+        "restore"
+      ]
+    },
+    {
+      "id": "E8-173",
+      "strategy": "Regular backups",
+      "maturityLevel": "Level 1",
+      "statement": "Restoration of data, applications and settings from backups to a common point in time is tested as part of disaster recovery exercises.",
+      "templateCell": "Essential Eight!173",
+      "evidence": [
+        "backup",
+        "restore"
+      ]
+    },
+    {
+      "id": "E8-174",
+      "strategy": "Regular backups",
+      "maturityLevel": "Level 1",
+      "statement": "Unprivileged user accounts cannot access backups belonging to other user accounts.",
+      "templateCell": "Essential Eight!174",
+      "evidence": [
+        "backup",
+        "restore"
+      ]
+    },
+    {
+      "id": "E8-175",
+      "strategy": "Regular backups",
+      "maturityLevel": "Level 1",
+      "statement": "Unprivileged user accounts are prevented from modifying and deleting backups.",
+      "templateCell": "Essential Eight!175",
+      "evidence": [
+        "backup",
+        "restore"
+      ]
+    },
+    {
+      "id": "E8-176",
+      "strategy": "Regular backups",
+      "maturityLevel": "Level 2",
+      "statement": "Privileged user accounts (excluding backup administrator accounts) cannot access backups belonging to other user accounts.",
+      "templateCell": "Essential Eight!176",
+      "evidence": [
+        "backup",
+        "restore"
+      ]
+    },
+    {
+      "id": "E8-177",
+      "strategy": "Regular backups",
+      "maturityLevel": "Level 2",
+      "statement": "Privileged user accounts (excluding backup administrator accounts) are prevented from modifying and deleting backups.",
+      "templateCell": "Essential Eight!177",
+      "evidence": [
+        "backup",
+        "restore"
+      ]
+    },
+    {
+      "id": "E8-178",
+      "strategy": "Regular backups",
+      "maturityLevel": "Level 3",
+      "statement": "Unprivileged user accounts cannot access their own backups.",
+      "templateCell": "Essential Eight!178",
+      "evidence": [
+        "backup",
+        "restore"
+      ]
+    },
+    {
+      "id": "E8-179",
+      "strategy": "Regular backups",
+      "maturityLevel": "Level 3",
+      "statement": "Privileged user accounts (excluding backup administrator accounts) cannot access their own backups.",
+      "templateCell": "Essential Eight!179",
+      "evidence": [
+        "backup",
+        "restore"
+      ]
+    },
+    {
+      "id": "E8-180",
+      "strategy": "Regular backups",
+      "maturityLevel": "Level 3",
+      "statement": "Backup administrator accounts are prevented from modifying and deleting backups during their retention period.",
+      "templateCell": "Essential Eight!180",
+      "evidence": [
+        "backup",
+        "restore"
+      ]
+    }
+  ]
+}

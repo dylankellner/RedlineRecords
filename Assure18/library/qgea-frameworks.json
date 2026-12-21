@@ -1,0 +1,1314 @@
+{
+  "libraryVersion": "0.1-draft",
+  "source": "Data submission template 2026 v4.0.1 (State of Queensland, CC BY 4.0)",
+  "criteria": [
+    {
+      "id": "QGEA-26",
+      "framework": "Queensland Government Information Security Classification Framework (QGISCF)",
+      "obligation": "Must",
+      "question": "Does your organisation formally maintain an asset register which records information classification decisions?",
+      "options": [
+        {
+          "text": "a. No, we do not maintain an asset register.",
+          "score": "0"
+        },
+        {
+          "text": "b. We maintain an informal or incomplete asset register, but it is not comprehensive or regularly updated.",
+          "score": "1"
+        },
+        {
+          "text": "c. We have a formal asset register, that includes custodian information and meta data but it is only partially maintained or updated inconsistently.",
+          "score": "2"
+        },
+        {
+          "text": "d. Yes, we have a formal, comprehensive asset register that that includes custodian information and meta data which is regularly updated and includes all relevant information assets.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E26"
+    },
+    {
+      "id": "QGEA-27",
+      "framework": "Queensland Government Information Security Classification Framework (QGISCF)",
+      "obligation": "Must",
+      "question": "Does your organisation identify information assets as required by the QGEA Information Asset Custodianship Policy?",
+      "options": [
+        {
+          "text": "a. No, we do not identify information assets as required by the policy.",
+          "score": "0"
+        },
+        {
+          "text": "b. We are aware of the requirement to identify information assets but have not yet implemented a formal process.",
+          "score": "1"
+        },
+        {
+          "text": "c. We have a process to identify information assets, but it is not consistently applied across the organisation.",
+          "score": "2"
+        },
+        {
+          "text": "d. Yes, we have a formal, documented process to identify information assets, and it is consistently applied across the organisation in alignment with the QGEA Information Asset Custodianship Policy.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E27"
+    },
+    {
+      "id": "QGEA-28",
+      "framework": "Queensland Government Information Security Classification Framework (QGISCF)",
+      "obligation": "Must",
+      "question": "Do your organisational policies support the implementation of the QGISCF?",
+      "options": [
+        {
+          "text": "a. No, our organisational policies do not reference or support the QGISCF.",
+          "score": "0"
+        },
+        {
+          "text": "b. Our policies mention the QGISCF, but they do not provide clear guidance or alignment with its requirements.",
+          "score": "1"
+        },
+        {
+          "text": "c. Our policies are partially aligned with the QGISCF, but there are gaps in coverage or implementation.",
+          "score": "2"
+        },
+        {
+          "text": "d. Yes, our organisational policies are fully aligned with the QGISCF, and they provide clear, actionable guidance to support its implementation.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E28"
+    },
+    {
+      "id": "QGEA-29",
+      "framework": "Queensland Government Information Security Classification Framework (QGISCF)",
+      "obligation": "Must",
+      "question": "Does your organisation assess the information security classification of information assets and holdings according to business impact to confidentiality (C), integrity (I), and availability (A)?",
+      "options": [
+        {
+          "text": "a. No, we do not assess the information security classification of information assets based on business impact to confidentiality, integrity, or availability.",
+          "score": "0"
+        },
+        {
+          "text": "b. We are aware of the need to assess information security classification based on business impact, but we have not yet implemented a formal process.",
+          "score": "1"
+        },
+        {
+          "text": "c. We assess the information security classification of some information assets based on business impact to confidentiality, integrity, and availability, but the process is not consistently applied across the organisation.",
+          "score": "2"
+        },
+        {
+          "text": "d. Yes, we have a formal, documented process to assess the information security classification of all information assets and holdings based on business impact to confidentiality, integrity, and availability, and it is consistently applied across the organisation.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E29"
+    },
+    {
+      "id": "QGEA-30",
+      "framework": "Queensland Government Information Security Classification Framework (QGISCF)",
+      "obligation": "Must",
+      "question": "Does your organisation label medium and high confidentiality information according to impact, using the confidentiality classification labels OFFICIAL (low or negligible confidentiality impact), SENSITIVE (medium confidentiality impact), and PROTECTED (high confidentiality impact)?",
+      "options": [
+        {
+          "text": "a. No, we do not label information based on confidentiality impact or use the specified classification labels.",
+          "score": "0"
+        },
+        {
+          "text": "b. We are aware of the need to label information based on confidentiality impact, but we have not yet implemented a formal labelling process.",
+          "score": "1"
+        },
+        {
+          "text": "c. We label some information based on confidentiality impact using the specified classification labels, but the process is not consistently applied across the organisation.",
+          "score": "2"
+        },
+        {
+          "text": "d. Yes, we have a formal, documented process to label all medium and high confidentiality information according to impact, using the specified classification labels (OFFICIAL, SENSITIVE, and PROTECTED), and it is consistently applied across the organisation.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E30"
+    },
+    {
+      "id": "QGEA-31",
+      "framework": "Queensland Government Information Security Classification Framework (QGISCF)",
+      "obligation": "Must",
+      "question": "Does your organisation apply the ACSC Information Security Manual (ISM) at the PROTECTED level for high confidentiality information?",
+      "options": [
+        {
+          "text": "a. No, we do not apply the ACSC Information Security Manual (ISM) at the PROTECTED level for high confidentiality information.",
+          "score": "0"
+        },
+        {
+          "text": "b. We are aware of the requirement to apply the ISM at the PROTECTED level for high confidentiality information, but we have not yet implemented this.",
+          "score": "1"
+        },
+        {
+          "text": "c. We apply some controls from the ISM at the PROTECTED level for high confidentiality information, but the implementation is incomplete or inconsistent across the organisation.",
+          "score": "2"
+        },
+        {
+          "text": "d. Yes, we fully apply the ACSC Information Security Manual (ISM) at the PROTECTED level for all high confidentiality information, and this is consistently implemented and monitored across the organisation.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E31"
+    },
+    {
+      "id": "QGEA-32",
+      "framework": "Queensland Government Information Security Classification Framework (QGISCF)",
+      "obligation": "Must",
+      "question": "Does your organisation only store or process high business impact level (BIL) information in Australia, unless offshoring risks are accepted and signed off by the agency accountable officer (DG or equivalent)?",
+      "options": [
+        {
+          "text": "a. No, we do not have controls in place to ensure that high BIL information is stored or processed only in Australia, nor do we seek approval for offshoring risks.",
+          "score": "0"
+        },
+        {
+          "text": "b. We are aware of the requirement to store or process high BIL information in Australia, but we have not fully implemented controls or processes to ensure compliance.",
+          "score": "1"
+        },
+        {
+          "text": "c. We store or process most high BIL information in Australia, and offshoring risks are sometimes assessed and approved by the agency accountable officer, but the process is not consistently applied.",
+          "score": "2"
+        },
+        {
+          "text": "d. Yes, we have a formal, documented process to ensure that all high BIL information is stored or processed in Australia, and any offshoring risks are thoroughly assessed and formally signed off by the agency accountable officer (DG or equivalent).",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E32"
+    },
+    {
+      "id": "QGEA-33",
+      "framework": "Queensland Government Information Security Classification Framework (QGISCF)",
+      "obligation": "Must",
+      "question": "How many PROTECTED systems do you have?",
+      "options": [
+        {
+          "text": "a. None / NA (zero)",
+          "score": "0"
+        },
+        {
+          "text": "b. One (Single system)",
+          "score": "1"
+        },
+        {
+          "text": "c. More than one (Multiple systems)",
+          "score": "2"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E33"
+    },
+    {
+      "id": "QGEA-34",
+      "framework": "Queensland Government Information Security Classification Framework (QGISCF)",
+      "obligation": "Must",
+      "question": "If you hold PROTECTED information, please indicate organisational alignment with ISM controls.",
+      "options": [
+        {
+          "text": "a. 0% Not Applicable",
+          "score": "0"
+        },
+        {
+          "text": "b. 1% - 25%",
+          "score": "1"
+        },
+        {
+          "text": "c. 26% - 50%",
+          "score": "2"
+        },
+        {
+          "text": "d. 51% - 75%",
+          "score": "3"
+        },
+        {
+          "text": "e. 76% -100%",
+          "score": "4"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E34"
+    },
+    {
+      "id": "QGEA-35",
+      "framework": "Queensland Government Information Security Classification Framework (QGISCF)",
+      "obligation": "Must",
+      "question": "For PROTECTED - does your organisation have a documented \" 'System Authority to operate' based on the acceptance of the security risks associated with its operation\" signed off by senior executive?",
+      "options": [
+        {
+          "text": "a. No, we do not have a documented \"System Authority to Operate\" for systems handling PROTECTED information, nor do we have a process for obtaining senior executive sign-off.",
+          "score": "0"
+        },
+        {
+          "text": "b. We are aware of the need for a documented \"System Authority to Operate\" for systems handling PROTECTED information, but we have not yet implemented this process.",
+          "score": "1"
+        },
+        {
+          "text": "c. We have a documented \"System Authority to Operate\" for some systems handling PROTECTED information, and some are signed off by a senior executive, but the process is not consistently applied across the organisation.",
+          "score": "2"
+        },
+        {
+          "text": "d. Yes, we have a formal, documented \"System Authority to Operate\" for all systems handling PROTECTED information, and it is consistently signed off by a senior executive after a thorough assessment of the associated security risks.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E35"
+    },
+    {
+      "id": "QGEA-36",
+      "framework": "Queensland Government Information Security Classification Framework (QGISCF)",
+      "obligation": "Must",
+      "question": "If you receive classified information from other organisations, please indicate whether you have an agreed policy & procedure?",
+      "options": [
+        {
+          "text": "a. No, we do not have an agreed policy or procedure for managing classified information received from other organisations.",
+          "score": "0"
+        },
+        {
+          "text": "b. We are aware of the need for an agreed policy and procedure, but we have not yet developed or implemented one.",
+          "score": "1"
+        },
+        {
+          "text": "c. We have a policy and procedure for managing classified information received from other organisations, but it is not consistently applied or formally agreed upon with all relevant parties.",
+          "score": "2"
+        },
+        {
+          "text": "d. Yes, we have a formal, documented, and agreed policy and procedure for managing classified information received from other organisations, and it is consistently applied and regularly reviewed.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E36"
+    },
+    {
+      "id": "QGEA-37",
+      "framework": "Queensland Government Information Security Classification Framework (QGISCF)",
+      "obligation": "Should",
+      "question": "Does your organisation apply classification labels to all information to signify confidentiality levels?",
+      "options": [
+        {
+          "text": "a. No, we do not apply classification labels to all information to signify confidentiality levels.",
+          "score": "0"
+        },
+        {
+          "text": "b. We are aware of the need to apply classification labels to all information to signify confidentiality levels, but we have not yet implemented this practice.",
+          "score": "1"
+        },
+        {
+          "text": "c. We apply classification labels to some information, including BIL low information, to signify confidentiality levels, but the process is not consistently applied across the organisation.",
+          "score": "2"
+        },
+        {
+          "text": "d. Yes, we apply classification labels to all information to signify confidentiality levels, and this process is formalised, documented, and consistently implemented across the organisation.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E37"
+    },
+    {
+      "id": "QGEA-38",
+      "framework": "Queensland Government Information Security Classification Framework (QGISCF)",
+      "obligation": "Should",
+      "question": "How often does your organisation review and update the security classifications of information assets?",
+      "options": [
+        {
+          "text": "a. We do not review or update security classifications.",
+          "score": "0"
+        },
+        {
+          "text": "b. We review security classifications on an ad hoc basis.",
+          "score": "1"
+        },
+        {
+          "text": "c. We review security classifications periodically, but not consistently.",
+          "score": "2"
+        },
+        {
+          "text": "d. We have a formal schedule for regular reviews and updates of security classifications.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E38"
+    },
+    {
+      "id": "QGEA-39",
+      "framework": "Queensland Government Information Security Classification Framework (QGISCF)",
+      "obligation": "Should",
+      "question": "Are staff members trained and aware of their responsibilities under the QGISCF?",
+      "options": [
+        {
+          "text": "a. No, staff members are not aware of the QGISCF or their responsibilities.",
+          "score": "0"
+        },
+        {
+          "text": "b. Some staff members are aware, but there is no formal training.",
+          "score": "1"
+        },
+        {
+          "text": "c. We provide training to staff, but it is not mandatory or consistent.",
+          "score": "2"
+        },
+        {
+          "text": "d. All relevant staff members are trained and fully understand their responsibilities under the QGISCF.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E39"
+    },
+    {
+      "id": "QGEA-40",
+      "framework": "Queensland Government Information Security Classification Framework (QGISCF)",
+      "obligation": "Should",
+      "question": "Does your organisation document the highest business impact levels (BILs) and other usage restrictions for its information assets?",
+      "options": [
+        {
+          "text": "a. No, we do not document the highest business impact levels or usage restrictions for our information assets.",
+          "score": "0"
+        },
+        {
+          "text": "b. We are aware of the need to document BILs and usage restrictions, but we have not yet implemented a formal process.",
+          "score": "1"
+        },
+        {
+          "text": "c. We document BILs and usage restrictions for some information assets, but the process is incomplete or inconsistently applied across the organisation.",
+          "score": "2"
+        },
+        {
+          "text": "d. Yes, we have a formal, documented process to record the highest business impact levels and all relevant usage restrictions for our information assets, and this process is consistently implemented and reviewed.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E40"
+    },
+    {
+      "id": "QGEA-41",
+      "framework": "Queensland Government Information Security Classification Framework (QGISCF)",
+      "obligation": "Should",
+      "question": "How does your organisation ensure it meets the requirements of the QGISCF?",
+      "options": [
+        {
+          "text": "a. We do not have any mechanisms to ensure compliance.",
+          "score": "0"
+        },
+        {
+          "text": "b. We rely on individual staff members to comply with the framework.",
+          "score": "1"
+        },
+        {
+          "text": "c. We conduct periodic audits or reviews to ensure compliance.",
+          "score": "2"
+        },
+        {
+          "text": "d. We have a robust compliance program, including regular audits, monitoring, and corrective actions.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E41"
+    },
+    {
+      "id": "QGEA-42",
+      "framework": "Queensland Government Information Security Classification Framework (QGISCF)",
+      "obligation": "Should",
+      "question": "Does your organisation integrate security classification into its information lifecycle management processes?",
+      "options": [
+        {
+          "text": "a. No, security classification is not considered in lifecycle management.",
+          "score": "0"
+        },
+        {
+          "text": "b. Security classification is considered during the creation of information but not throughout its lifecycle.",
+          "score": "1"
+        },
+        {
+          "text": "c. Security classification is partially integrated into lifecycle management processes.",
+          "score": "2"
+        },
+        {
+          "text": "d. Security classification is fully integrated into all stages of the information lifecycle, including creation, storage, sharing, and disposal.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E42"
+    },
+    {
+      "id": "QGEA-43",
+      "framework": "Queensland Government Information Security Classification Framework (QGISCF)",
+      "obligation": "Should",
+      "question": "How does your organisation handle information assets that require reclassification due to changes in sensitivity or risk?",
+      "options": [
+        {
+          "text": "a. We do not have a process for reclassification.",
+          "score": "0"
+        },
+        {
+          "text": "b. Reclassification is done on an ad hoc basis when issues arise.",
+          "score": "1"
+        },
+        {
+          "text": "c. We have a process for reclassification, but it is not consistently applied.",
+          "score": "2"
+        },
+        {
+          "text": "d. We have a formal, documented process for reclassification that is consistently applied and reviewed.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E43"
+    },
+    {
+      "id": "QGEA-44",
+      "framework": "Queensland Government Information Security Classification Framework (QGISCF)",
+      "obligation": "Should",
+      "question": "Are other entities, third-party vendors and contractors required to comply with your organisation’s security classification policies?",
+      "options": [
+        {
+          "text": "a. No, we do not require other entities third parties to comply with our security classification policies.",
+          "score": "0"
+        },
+        {
+          "text": "b. We inform third parties of our policies but do not enforce compliance.",
+          "score": "1"
+        },
+        {
+          "text": "c. We include compliance requirements in contracts with third parties, but enforcement is inconsistent.",
+          "score": "2"
+        },
+        {
+          "text": "d. We have strict compliance requirements for third parties, including contractual obligations, regular audits, and monitoring.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E44"
+    },
+    {
+      "id": "QGEA-45",
+      "framework": "Queensland Government Information Security Classification Framework (QGISCF)",
+      "obligation": "Should",
+      "question": "How does your organisation manage and monitor access to classified information?",
+      "options": [
+        {
+          "text": "a. We do not have specific access controls for classified information.",
+          "score": "0"
+        },
+        {
+          "text": "b. Access controls are in place but are not consistently applied or monitored.",
+          "score": "1"
+        },
+        {
+          "text": "c. We have access controls and perform periodic monitoring, but there are gaps in enforcement.",
+          "score": "2"
+        },
+        {
+          "text": "d. We have robust access controls, continuous monitoring, and regular audits to ensure compliance with access policies.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E45"
+    },
+    {
+      "id": "QGEA-46",
+      "framework": "Queensland Government Information Security Classification Framework (QGISCF)",
+      "obligation": "Other requirements",
+      "question": "Are managers in your organisation trained and aware of their responsibilities under the QGISCF for managing staff with access to sensitive/classified information?",
+      "options": [
+        {
+          "text": "a. No, managers in our organisation are not trained or aware of their responsibilities under the QGISCF for managing staff with access to sensitive/classified information.",
+          "score": "0"
+        },
+        {
+          "text": "b. Some managers in our organisation are aware of their responsibilities under the QGISCF, but there is no formal training or consistent awareness program in place.",
+          "score": "1"
+        },
+        {
+          "text": "c. Most managers in our organisation are trained and aware of their responsibilities under the QGISCF, but the training is not regularly updated or consistently applied across all departments.",
+          "score": "2"
+        },
+        {
+          "text": "d. Yes, all managers in our organisation are formally trained and fully aware of their responsibilities under the QGISCF for managing staff with access to sensitive/classified information, and this training is regularly updated and monitored.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E46"
+    },
+    {
+      "id": "QGEA-47",
+      "framework": "Queensland Government Information Security Classification Framework (QGISCF)",
+      "obligation": "Other requirements",
+      "question": "For PROTECTED assets, does your organisation undertake enhanced screening of all personnel with access to them?",
+      "options": [
+        {
+          "text": "a. This question is not applicable to our organisation, as we do not manage or handle PROTECTED assets.",
+          "score": "0"
+        },
+        {
+          "text": "b. No, our organisation does not undertake enhanced screening of personnel with access to PROTECTED assets, and there are no plans to implement such measures.",
+          "score": "1"
+        },
+        {
+          "text": "c. Our organisation is aware of the need for enhanced screening of personnel with access to PROTECTED assets, but we have not yet implemented this process.",
+          "score": "2"
+        },
+        {
+          "text": "d. Yes, our organisation undertakes enhanced screening for some personnel with access to PROTECTED assets, but the process is not consistently applied or formalised.",
+          "score": "3"
+        },
+        {
+          "text": "e. Yes, our organisation has a formal, documented process for enhanced screening of all personnel with access to PROTECTED assets. This process is consistently applied and regularly reviewed to ensure compliance with the QGISCF.",
+          "score": "4"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E47"
+    },
+    {
+      "id": "QGEA-48",
+      "framework": "Queensland Government Information Security Classification Framework (QGISCF)",
+      "obligation": "Other requirements",
+      "question": "For PROTECTED assets, does your organisation have additional physical security requirements for their protection.",
+      "options": [
+        {
+          "text": "a. This question is not applicable to our organisation, as we do not manage or handle PROTECTED assets.",
+          "score": "0"
+        },
+        {
+          "text": "b. No, our organisation does not have additional physical security requirements for PROTECTED assets, and we have not yet considered implementing such measures.",
+          "score": "1"
+        },
+        {
+          "text": "c. Our organisation is aware of the need for additional physical security requirements for PROTECTED assets, but we have not yet implemented any measures.",
+          "score": "2"
+        },
+        {
+          "text": "d. Our organisation has implemented some additional physical security measures for PROTECTED assets, but these measures are not consistently applied or fully documented.",
+          "score": "3"
+        },
+        {
+          "text": "e. Yes, our organisation has formal, documented, and consistently applied additional physical security requirements for all PROTECTED assets, and these measures are regularly reviewed and updated to ensure compliance with the QGISCF.",
+          "score": "4"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E48"
+    },
+    {
+      "id": "QGEA-49",
+      "framework": "Data Encryption Standard (DES)",
+      "obligation": "Must",
+      "question": "Does your organisation implement policy, processes, and procedures on the use of encryption, cryptographic controls, and key management, using the implementation section of the Data Encryption Standard as a starting point [ISM-0507]?",
+      "options": [
+        {
+          "text": "a. No, we do not have policies, processes, or procedures for encryption, cryptographic controls, or key management.",
+          "score": "0"
+        },
+        {
+          "text": "b. We are aware of the need for policies, processes, and procedures for encryption, cryptographic controls, and key management, but we have not yet developed or implemented them.",
+          "score": "1"
+        },
+        {
+          "text": "c. We have some policies, processes, and procedures for encryption, cryptographic controls, and key management, but they are not fully aligned with the implementation section of the Data Encryption Standard or are inconsistently applied.",
+          "score": "2"
+        },
+        {
+          "text": "d. Yes, we have comprehensive policies, processes, and procedures for encryption, cryptographic controls, and key management that are fully aligned with the implementation section of the Data Encryption Standard, and they are consistently implemented and regularly reviewed.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E49"
+    },
+    {
+      "id": "QGEA-50",
+      "framework": "Data Encryption Standard (DES)",
+      "obligation": "Must",
+      "question": "Does your organisation have a documented encryption policy aligned with the Data Encryption Standard?",
+      "options": [
+        {
+          "text": "a. No, we do not have an encryption policy.",
+          "score": "0"
+        },
+        {
+          "text": "b. We have an informal encryption policy, but it is not documented.",
+          "score": "1"
+        },
+        {
+          "text": "c. We have a documented encryption policy, but it is not fully aligned with the Data Encryption Standard.",
+          "score": "2"
+        },
+        {
+          "text": "d. Yes, we have a documented encryption policy that is fully aligned with the Data Encryption Standard.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E50"
+    },
+    {
+      "id": "QGEA-51",
+      "framework": "Data Encryption Standard (DES)",
+      "obligation": "Must",
+      "question": "How does your organisation determine the appropriate encryption methods for protecting sensitive data?",
+      "options": [
+        {
+          "text": "a. We do not have a defined process for determining encryption methods.",
+          "score": "0"
+        },
+        {
+          "text": "b. We rely on ad hoc decisions to determine encryption methods.",
+          "score": "1"
+        },
+        {
+          "text": "c. We have a defined process for selecting encryption methods, but it is not consistently applied.",
+          "score": "2"
+        },
+        {
+          "text": "d. We have a formal, documented process for selecting encryption methods, fully aligned with the Data Encryption Standard.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E51"
+    },
+    {
+      "id": "QGEA-52",
+      "framework": "Data Encryption Standard (DES)",
+      "obligation": "Must",
+      "question": "Does your organisation compare the mandatory requirements of the Data Encryption Standard (DES) against its currently implemented control sets to identify any control gaps in existing systems?",
+      "options": [
+        {
+          "text": "a. No, we do not compare the mandatory requirements of the DES against our implemented control sets.",
+          "score": "0"
+        },
+        {
+          "text": "b. We are aware of the need to compare the mandatory requirements of the DES against our control sets, but we have not yet conducted such an assessment.",
+          "score": "1"
+        },
+        {
+          "text": "c. We have conducted a comparison of the DES mandatory requirements against our control sets for some systems, but the process is not comprehensive or regularly performed.",
+          "score": "2"
+        },
+        {
+          "text": "d. Yes, we regularly compare the mandatory requirements of the DES against our implemented control sets to identify and address any control gaps, and this process is formalised and consistently applied across the organisation.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E52"
+    },
+    {
+      "id": "QGEA-53",
+      "framework": "Data Encryption Standard (DES)",
+      "obligation": "Must",
+      "question": "Do you have any gaps in your policies and DES Section 4?",
+      "options": [
+        {
+          "text": "a. Yes, we have significant gaps in our policies compared to the requirements outlined in DES Section 4, and we have not yet assessed or addressed them.",
+          "score": "0"
+        },
+        {
+          "text": "b. We are aware of some gaps in our policies compared to DES Section 4, but we have not yet fully assessed or developed a plan to address them.",
+          "score": "1"
+        },
+        {
+          "text": "c. We have identified and documented gaps in our policies compared to DES Section 4, and we are in the process of addressing them, but some gaps remain unresolved.",
+          "score": "2"
+        },
+        {
+          "text": "d. No, we have no gaps in our policies compared to DES Section 4. Our policies are fully aligned with the implementation requirements, and we regularly review and update them to ensure compliance.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E53"
+    },
+    {
+      "id": "QGEA-54",
+      "framework": "Data Encryption Standard (DES)",
+      "obligation": "Must",
+      "question": "How well do your systems adhere to your policy?",
+      "options": [
+        {
+          "text": "a. Our systems do not adhere to our policy, and we have not yet assessed or implemented measures to ensure compliance with the DES.",
+          "score": "0"
+        },
+        {
+          "text": "b. Some of our systems adhere to our policy, but there are inconsistencies, and we lack a formal process to ensure full compliance with the DES.",
+          "score": "1"
+        },
+        {
+          "text": "c. Most of our systems adhere to our policy, but there are occasional gaps or deviations, and we are working to address these issues to improve compliance with the DES.",
+          "score": "2"
+        },
+        {
+          "text": "d. All of our systems fully adhere to our policy, which is aligned with the DES. We have a formal process to monitor, review, and ensure ongoing compliance across all systems.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E54"
+    },
+    {
+      "id": "QGEA-55",
+      "framework": "Data Encryption Standard (DES)",
+      "obligation": "Must",
+      "question": "Are encryption keys managed securely in your organisation?",
+      "options": [
+        {
+          "text": "a. No, we do not have a formal process for managing encryption keys.",
+          "score": "0"
+        },
+        {
+          "text": "b. We have a basic process for managing encryption keys, but it is not secure or consistent.",
+          "score": "1"
+        },
+        {
+          "text": "c. We have a secure key management process, but it is not fully aligned with the Data Encryption Standard.",
+          "score": "2"
+        },
+        {
+          "text": "d. Yes, we have a robust and secure key management process that is fully aligned with the Data Encryption Standard.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E55"
+    },
+    {
+      "id": "QGEA-56",
+      "framework": "Data Encryption Standard (DES)",
+      "obligation": "Other requirements",
+      "question": "Does your organisation use encryption to protect data at rest in line with your policy requirements?",
+      "options": [
+        {
+          "text": "a. No, we do not encrypt data at rest.",
+          "score": "0"
+        },
+        {
+          "text": "b. We encrypt some data at rest, but it is not consistently applied across all systems.",
+          "score": "1"
+        },
+        {
+          "text": "c. We encrypt data at rest for most systems, but there are gaps in implementation.",
+          "score": "2"
+        },
+        {
+          "text": "d. Yes, we encrypt all sensitive data at rest, in full compliance with the Data Encryption Standard.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E56"
+    },
+    {
+      "id": "QGEA-57",
+      "framework": "Data Encryption Standard (DES)",
+      "obligation": "Other requirements",
+      "question": "Does your organisation use encryption to protect data in transit?",
+      "options": [
+        {
+          "text": "a. No, we do not encrypt data in transit.",
+          "score": "0"
+        },
+        {
+          "text": "b. We encrypt some data in transit, but it is not consistently applied across all communication channels.",
+          "score": "1"
+        },
+        {
+          "text": "c. We encrypt data in transit for most communication channels, but there are gaps in implementation.",
+          "score": "2"
+        },
+        {
+          "text": "d. Yes, we encrypt all sensitive data in transit, in full compliance with the Data Encryption Standard.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E57"
+    },
+    {
+      "id": "QGEA-58",
+      "framework": "Data Encryption Standard (DES)",
+      "obligation": "Other requirements",
+      "question": "How does your organisation ensure compliance with the Data Encryption Standard?",
+      "options": [
+        {
+          "text": "a. We do not have any mechanisms to ensure compliance with the Data Encryption Standard.",
+          "score": "0"
+        },
+        {
+          "text": "b. We rely on individual staff members to comply with the standard.",
+          "score": "1"
+        },
+        {
+          "text": "c. We conduct periodic audits or reviews to ensure compliance with the standard.",
+          "score": "2"
+        },
+        {
+          "text": "d. We have a robust compliance program, including regular audits, monitoring, and corrective actions to ensure adherence to the Data Encryption Standard.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E58"
+    },
+    {
+      "id": "QGEA-59",
+      "framework": "Data Encryption Standard (DES)",
+      "obligation": "Other requirements",
+      "question": "Are staff members trained and aware of their responsibilities regarding data encryption?",
+      "options": [
+        {
+          "text": "a. No, staff members are not aware of their responsibilities regarding data encryption.",
+          "score": "0"
+        },
+        {
+          "text": "b. Some staff members are aware, but there is no formal training program.",
+          "score": "1"
+        },
+        {
+          "text": "c. We provide training to staff, but it is not mandatory or consistent.",
+          "score": "2"
+        },
+        {
+          "text": "d. All relevant staff members are trained and fully understand their responsibilities regarding data encryption.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E59"
+    },
+    {
+      "id": "QGEA-60",
+      "framework": "Data Encryption Standard (DES)",
+      "obligation": "Other requirements",
+      "question": "Does your organisation use approved encryption algorithms and protocols as specified in the Data Encryption Standard?",
+      "options": [
+        {
+          "text": "a. No, we do not use approved encryption algorithms or protocols.",
+          "score": "0"
+        },
+        {
+          "text": "b. We use some approved encryption algorithms and protocols, but not consistently.",
+          "score": "1"
+        },
+        {
+          "text": "c. We use approved encryption algorithms and protocols for most systems, but there are gaps in implementation.",
+          "score": "2"
+        },
+        {
+          "text": "d. Yes, we use only approved encryption algorithms and protocols, in full compliance with the Data Encryption Standard.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E60"
+    },
+    {
+      "id": "QGEA-61",
+      "framework": "Data Encryption Standard (DES)",
+      "obligation": "Other requirements",
+      "question": "How does your organisation handle encryption-related incidents, such as key compromise or algorithm vulnerabilities?",
+      "options": [
+        {
+          "text": "a. We do not have a process for handling encryption-related incidents.",
+          "score": "0"
+        },
+        {
+          "text": "b. We handle encryption-related incidents on an ad hoc basis.",
+          "score": "1"
+        },
+        {
+          "text": "c. We have a defined process for handling encryption-related incidents, but it is not consistently applied.",
+          "score": "2"
+        },
+        {
+          "text": "d. We have a formal, documented process for handling encryption-related incidents, including key compromise and algorithm vulnerabilities, in full compliance with the Data Encryption Standard.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E61"
+    },
+    {
+      "id": "QGEA-62",
+      "framework": "Queensland Government Authentication Framework (QGAF)",
+      "obligation": "Must",
+      "question": "Has your organisation formally adopted the Queensland Government Authentication Framework (QGAF)?",
+      "options": [
+        {
+          "text": "a. No, we have not adopted the QGAF.",
+          "score": "0"
+        },
+        {
+          "text": "b. We are aware of the QGAF but have not yet implemented it.",
+          "score": "1"
+        },
+        {
+          "text": "c. We have partially adopted the QGAF for some systems or services.",
+          "score": "2"
+        },
+        {
+          "text": "d. Yes, we have fully adopted the QGAF and applied it consistently across all systems and services.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E62"
+    },
+    {
+      "id": "QGEA-63",
+      "framework": "Queensland Government Authentication Framework (QGAF)",
+      "obligation": "Must",
+      "question": "Does your organisation have a documented authentication policy aligned with the QGAF?",
+      "options": [
+        {
+          "text": "a. No, we do not have an authentication policy.",
+          "score": "0"
+        },
+        {
+          "text": "b. We have an informal authentication policy, but it is not documented.",
+          "score": "1"
+        },
+        {
+          "text": "c. We have a documented authentication policy, but it is not fully aligned with the QGAF.",
+          "score": "2"
+        },
+        {
+          "text": "d. Yes, we have a documented authentication policy that is fully aligned with the QGAF and regularly reviewed.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E63"
+    },
+    {
+      "id": "QGEA-64",
+      "framework": "Queensland Government Authentication Framework (QGAF)",
+      "obligation": "Must",
+      "question": "Does your organisation assess the authentication assurance levels (AALs) required for its systems and services?",
+      "options": [
+        {
+          "text": "a. No, we do not assess the authentication assurance levels for our systems and services.",
+          "score": "0"
+        },
+        {
+          "text": "b. We are aware of the need to assess AALs but have not yet implemented a formal process.",
+          "score": "1"
+        },
+        {
+          "text": "c. We assess AALs for some systems and services, but the process is not consistently applied across the organisation.",
+          "score": "2"
+        },
+        {
+          "text": "d. Yes, we have a formal, documented process to assess and assign authentication assurance levels for all systems and services, and this process is consistently applied.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E64"
+    },
+    {
+      "id": "QGEA-65",
+      "framework": "Queensland Government Authentication Framework (QGAF)",
+      "obligation": "Must",
+      "question": "How effectively does your organisation implement and manage Identity Assurance Levels (IALs) as required by the Data Encryption Standard (DES)?",
+      "options": [
+        {
+          "text": "a. We do not implement or manage Identity Assurance Levels (IALs), and we have not assessed their relevance to our systems and processes.",
+          "score": "0"
+        },
+        {
+          "text": "b. We are aware of the need to implement and manage IALs, but we have not yet developed a formal process or framework for doing so.",
+          "score": "1"
+        },
+        {
+          "text": "c. We implement and manage IALs for some systems and processes, but the approach is inconsistent, and gaps remain in ensuring compliance with the DES.",
+          "score": "2"
+        },
+        {
+          "text": "d. We have a formal, documented process to implement and manage IALs across all relevant systems and processes. This process is fully aligned with the DES, consistently applied, and regularly reviewed to ensure compliance.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E65"
+    },
+    {
+      "id": "QGEA-66",
+      "framework": "Queensland Government Authentication Framework (QGAF)",
+      "obligation": "Must",
+      "question": "Has your organisation developed and implemented policies and procedures for credential reissuance, revocation, and expiry?",
+      "options": [
+        {
+          "text": "a. No, we have not developed or implemented policies and procedures for credential reissuance, revocation, and expiry.",
+          "score": "0"
+        },
+        {
+          "text": "b. We are aware of the need to develop policies and procedures for credential reissuance, revocation, and expiry, but we have not yet implemented them.",
+          "score": "1"
+        },
+        {
+          "text": "c. We have developed policies and procedures for credential reissuance, revocation, and expiry, but they are not consistently applied across the organisation.",
+          "score": "2"
+        },
+        {
+          "text": "d. Yes, we have formal, documented policies and procedures for credential reissuance, revocation, and expiry, and they are consistently implemented and regularly reviewed.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E66"
+    },
+    {
+      "id": "QGEA-67",
+      "framework": "Queensland Government Authentication Framework (QGAF)",
+      "obligation": "Must",
+      "question": "How does your organisation ensure that authentication mechanisms meet the required AALs?",
+      "options": [
+        {
+          "text": "a. We do not have a process to ensure that authentication mechanisms meet the required AALs.",
+          "score": "0"
+        },
+        {
+          "text": "b. We rely on ad hoc decisions to determine if authentication mechanisms meet the required AALs.",
+          "score": "1"
+        },
+        {
+          "text": "c. We have a process to ensure that authentication mechanisms meet the required AALs, but it is not consistently applied.",
+          "score": "2"
+        },
+        {
+          "text": "d. Yes, we have a formal, documented process to ensure that authentication mechanisms meet the required AALs, and this process is consistently implemented and reviewed.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E67"
+    },
+    {
+      "id": "QGEA-68",
+      "framework": "Queensland Government Authentication Framework (QGAF)",
+      "obligation": "Must",
+      "question": "Does your organisation provide multi-factor authentication (MFA) for systems and services that require high authentication assurance levels?",
+      "options": [
+        {
+          "text": "a. No, we do not provide multi-factor authentication for systems and services.",
+          "score": "0"
+        },
+        {
+          "text": "b. We provide multi-factor authentication for some systems and services, but it is not consistently applied.",
+          "score": "1"
+        },
+        {
+          "text": "c. We provide multi-factor authentication for most systems and services that require high authentication assurance levels, but there are gaps in implementation.",
+          "score": "2"
+        },
+        {
+          "text": "d. Yes, we provide multi-factor authentication for all systems and services that require high authentication assurance levels, in full compliance with the QGAF.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E68"
+    },
+    {
+      "id": "QGEA-69",
+      "framework": "Queensland Government Authentication Framework (QGAF)",
+      "obligation": "Must",
+      "question": "Has the agency conducted a QGAF assessment for all relevant (external facing) services? This includes determining assurance levels, privacy assessments, information security classifications, and identity fraud risk assessments.",
+      "options": [
+        {
+          "text": "a. No, the agency has not conducted any QGAF assessments for its external-facing services, nor has it initiated the process of determining assurance levels, privacy assessments, information security classifications, or identity fraud risk assessments.",
+          "score": "0"
+        },
+        {
+          "text": "b. The agency has conducted QGAF assessments for some external-facing services, but the process is not comprehensive, and not all required components (e.g., assurance levels, privacy assessments, information security classifications, and identity fraud risk assessments) have been completed.",
+          "score": "1"
+        },
+        {
+          "text": "c. The agency has conducted QGAF assessments for most external-facing services, including determining assurance levels, privacy assessments, information security classifications, and identity fraud risk assessments, but there are still some gaps or inconsistencies in the process.",
+          "score": "2"
+        },
+        {
+          "text": "d. Yes, the agency has conducted QGAF assessments for all relevant external-facing services, including determining assurance levels, privacy assessments, information security classifications, and identity fraud risk assessments. The process is formalised, consistently applied, and regularly reviewed.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E69"
+    },
+    {
+      "id": "QGEA-70",
+      "framework": "Queensland Government Authentication Framework (QGAF)",
+      "obligation": "Must",
+      "question": "Are identity proofing and registration processes compliant with the National Identity Proofing Guidelines (NIPG) and the Queensland Government Digital Identity and Verifiable Credential Policy?",
+      "options": [
+        {
+          "text": "a. No, our identity proofing and registration processes are not compliant with the NIPG or the Queensland Government Digital Identity and Verifiable Credential Policy, and we have not yet taken steps to address this.",
+          "score": "0"
+        },
+        {
+          "text": "b. We are aware of the need to comply with the NIPG and the Queensland Government Digital Identity and Verifiable Credential Policy, but we have not yet fully implemented compliant identity proofing and registration processes.",
+          "score": "1"
+        },
+        {
+          "text": "c. Our identity proofing and registration processes are partially compliant with the NIPG and the Queensland Government Digital Identity and Verifiable Credential Policy, but there are gaps or inconsistencies in implementation.",
+          "score": "2"
+        },
+        {
+          "text": "d. Yes, our identity proofing and registration processes are fully compliant with the NIPG and the Queensland Government Digital Identity and Verifiable Credential Policy. We have formalised, documented processes that are consistently applied and regularly reviewed.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E70"
+    },
+    {
+      "id": "QGEA-71",
+      "framework": "Queensland Government Authentication Framework (QGAF)",
+      "obligation": "Must",
+      "question": "Have QGAF privacy, information security, and identity fraud risks been assessed and are they managed as part of the agency’s standard risk management processes, as mandated by QGAF?",
+      "options": [
+        {
+          "text": "a. No, the agency has not assessed QGAF privacy, information security, or identity fraud risks, and these risks are not managed as part of the agency’s standard risk management processes.",
+          "score": "0"
+        },
+        {
+          "text": "b. The agency has assessed some QGAF privacy, information security, and identity fraud risks, but these assessments are not consistently conducted or integrated into the agency’s standard risk management processes.",
+          "score": "1"
+        },
+        {
+          "text": "c. The agency has assessed and documented most QGAF privacy, information security, and identity fraud risks, and they are partially managed as part of the agency’s standard risk management processes, but there are gaps in consistency or coverage.",
+          "score": "2"
+        },
+        {
+          "text": "d. Yes, the agency has comprehensively assessed QGAF privacy, information security, and identity fraud risks, and these risks are fully managed as part of the agency’s standard risk management processes. The process is formalised, consistently applied, and regularly reviewed.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E71"
+    },
+    {
+      "id": "QGEA-72",
+      "framework": "Queensland Government Authentication Framework (QGAF)",
+      "obligation": "Should",
+      "question": "Does your organisation have a process to review and update authentication mechanisms to address emerging threats?",
+      "options": [
+        {
+          "text": "a. No, we do not review or update authentication mechanisms to address emerging threats.",
+          "score": "0"
+        },
+        {
+          "text": "b. We review authentication mechanisms on an ad hoc basis, but there is no formal process.",
+          "score": "1"
+        },
+        {
+          "text": "c. We have a process to review and update authentication mechanisms, but it is not consistently applied or does not fully address emerging threats.",
+          "score": "2"
+        },
+        {
+          "text": "d. Yes, we have a formal, documented process to regularly review and update authentication mechanisms to address emerging threats, and this process is consistently implemented.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E72"
+    },
+    {
+      "id": "QGEA-73",
+      "framework": "Queensland Government Authentication Framework (QGAF)",
+      "obligation": "Should",
+      "question": "How does your organisation manage and secure authentication credentials?",
+      "options": [
+        {
+          "text": "a. We do not have a formal process for managing or securing authentication credentials.",
+          "score": "0"
+        },
+        {
+          "text": "b. We have a basic process for managing and securing authentication credentials, but it is not consistently applied.",
+          "score": "1"
+        },
+        {
+          "text": "c. We have a process for managing and securing authentication credentials, but it is not fully aligned with the QGAF or is inconsistently applied.",
+          "score": "2"
+        },
+        {
+          "text": "d. Yes, we have a robust, formal process for managing and securing authentication credentials, fully aligned with the QGAF, and it is consistently implemented and reviewed.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E73"
+    },
+    {
+      "id": "QGEA-74",
+      "framework": "Queensland Government Authentication Framework (QGAF)",
+      "obligation": "Should",
+      "question": "Does your organisation ensure that authentication mechanisms are user-friendly (cost-effective, accessible, and convenient ) while maintaining security?",
+      "options": [
+        {
+          "text": "a. No, we do not consider user experience when implementing authentication mechanisms.",
+          "score": "0"
+        },
+        {
+          "text": "b. We consider user experience in some cases, but it is not a priority in our authentication mechanisms.",
+          "score": "1"
+        },
+        {
+          "text": "c. We strive to balance security and user experience in our authentication mechanisms, but there is room for improvement.",
+          "score": "2"
+        },
+        {
+          "text": "d. Yes, we consistently ensure that authentication mechanisms are both secure and user-friendly, in alignment with the QGAF.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E74"
+    },
+    {
+      "id": "QGEA-75",
+      "framework": "Queensland Government Authentication Framework (QGAF)",
+      "obligation": "Should",
+      "question": "Does your organisation monitor and log authentication events to detect and respond to potential security incidents?",
+      "options": [
+        {
+          "text": "a. No, we do not monitor or log authentication events.",
+          "score": "0"
+        },
+        {
+          "text": "b. We monitor and log some authentication events, but the process is not comprehensive or consistent.",
+          "score": "1"
+        },
+        {
+          "text": "c. We monitor and log authentication events for most systems, but there are gaps in coverage or incident response.",
+          "score": "2"
+        },
+        {
+          "text": "d. Yes, we comprehensively monitor and log authentication events across all systems, and we have a formal process to detect and respond to potential security incidents.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E75"
+    },
+    {
+      "id": "QGEA-76",
+      "framework": "Queensland Government Authentication Framework (QGAF)",
+      "obligation": "Should",
+      "question": "Does your organisation ensure that third-party systems and services comply with the QGAF when handling authentication for your users?",
+      "options": [
+        {
+          "text": "a. No, we do not ensure that third-party systems and services comply with the QGAF.",
+          "score": "0"
+        },
+        {
+          "text": "b. We inform third parties of the QGAF requirements, but we do not enforce compliance.",
+          "score": "1"
+        },
+        {
+          "text": "c. We include QGAF compliance requirements in contracts with third parties, but enforcement is inconsistent.",
+          "score": "2"
+        },
+        {
+          "text": "d. Yes, we ensure that all third-party systems and services comply with the QGAF, including contractual obligations, regular audits, and monitoring.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E76"
+    },
+    {
+      "id": "QGEA-77",
+      "framework": "Queensland Government Authentication Framework (QGAF)",
+      "obligation": "Should",
+      "question": "Has the agency implemented single sign-on (SSO) for internal systems to reduce the need for multiple credentials and minimise authentication risks?",
+      "options": [
+        {
+          "text": "a. No, the agency has not implemented single sign-on authentication for internal systems, and there are no plans to do so.",
+          "score": "0"
+        },
+        {
+          "text": "b. The agency is aware of the benefits of single sign-on authentication and has started exploring its implementation, but it has not yet been deployed.",
+          "score": "1"
+        },
+        {
+          "text": "c. The agency has implemented single sign-on authentication for some internal systems, but the implementation is not consistent across all systems or departments.",
+          "score": "2"
+        },
+        {
+          "text": "d. Yes, the agency has fully implemented single sign-on authentication for all internal systems. The process is formalised, consistently applied, and regularly reviewed to ensure it minimises authentication-related risks.",
+          "score": "3"
+        }
+      ],
+      "templateCell": "QGEA mandatory frameworks!E77"
+    }
+  ]
+}

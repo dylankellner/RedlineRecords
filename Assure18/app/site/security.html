@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Security at Assure18 | Two-factor, encryption and integrity</title>
+<meta name="description" content="How Assure18 protects IS18 audit evidence: two-factor sign-in, AES-256 encrypted packs between auditors and departments, separate workspaces, SHA-256 fingerprints and no third-party code.">
+<link rel="canonical" href="%ORIGIN%/security">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0e2340">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Assure18">
+<meta property="og:locale" content="en_AU">
+<meta property="og:url" content="%ORIGIN%/security">
+<meta property="og:title" content="Security at Assure18 | Two-factor, isolation and integrity">
+<meta property="og:description" content="How Assure18 protects IS18 audit evidence: two-factor sign-in, AES-256 encrypted packs between auditors and departments, separate workspaces, SHA-256 fingerprints and no third-party code.">
+<meta property="og:image" content="%ORIGIN%/site/img/og-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/site/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/site/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/site/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"%ORIGIN%/"},{"@type":"ListItem","position":2,"name":"Security","item":"%ORIGIN%/security"}]}</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><path d="M6 11h12v10H6zM8 11V7a4 4 0 0 1 8 0v4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></symbol>
+    <symbol id="i-key" viewBox="0 0 24 24"><path d="M14 10a4 4 0 1 0-1.2 2.8L21 21M17 17l2-2M19 19l1.5-1.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M7 2h10v20H7zM11 18h2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-stop" viewBox="0 0 24 24"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM5.6 5.6l12.8 12.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></symbol>
+    <symbol id="i-boxes" viewBox="0 0 24 24"><path d="M3 4h8v7H3zM13 4h8v7h-8zM3 13h8v7H3zM13 13h8v7h-8z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></symbol>
+    <symbol id="i-hash" viewBox="0 0 24 24"><path d="M5 9h15M4 15h15M10 3L8 21M16 3l-2 18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></symbol>
+    <symbol id="i-browser" viewBox="0 0 24 24"><path d="M3 4h18v16H3zM3 9h18M7 6.5h.01M10 6.5h.01" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-package" viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9zM12 12l8-4.5M12 12L4 7.5M12 12v9" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 6h6l2 2h10v11H3z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></symbol>
+    <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h11l-2 4 2 4H5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6zM14 3v5h5M9 13h7M9 17h7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M4 12l16-8-6 16-2-7z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></symbol>
+    <symbol id="i-inbox" viewBox="0 0 24 24"><path d="M3 13l3-8h12l3 8v6H3zM3 13h5l1 3h6l1-3h5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="announce" role="note"><div class="wrap"><span class="announce-tag">Testing phase</span><span class="announce-long">Assure18 is now open source under Apache 2.0.</span><span class="announce-short">Open source</span><a href="https://github.com/RedlineRecords/assure18-community">View on GitHub</a></div></div>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Assure18 home"><span class="brand-mark" aria-hidden="true">A18</span>Assure18</a>
+    <nav class="site-nav" aria-label="Sections">
+      <a href="/features">Features</a>
+      <a href="/auditors">For auditors</a>
+      <a href="/self-hosted">Self-hosted</a>
+      <a href="/security">Trust centre</a>
+      <a href="/faq">FAQ</a>
+    </nav>
+    <div class="head-actions">
+      <a class="btn ghost" href="/signin">Sign in</a>
+      <a class="btn primary" href="/demo">Try the demo</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Security</span></nav>
+      <h1>Trust centre</h1>
+      <p class="lede">Assure18 is in testing. Review how evidence moves, who can access it and which safeguards your organisation needs to provide. Use sample data until your organisation approves the deployment.</p>
+      <nav class="jump" aria-label="On this page"><a href="#glance">At a glance</a><a href="#signing-in">Signing in</a><a href="#workspaces">Workspaces and files</a><a href="#exchange">Departments and auditors</a><a href="#browser">In the browser</a><a href="#controls">Control mapping</a><a href="#hosting">Hosting</a><a href="#limits">Known limits</a></nav>
+    </div>
+  </section>
+  <section class="soft glance" id="glance" aria-labelledby="glance-title">
+    <div class="wrap">
+      <h2 class="section-title" id="glance-title">At a glance</h2>
+      <div class="cards">
+        <div class="card"><span class="icon teal"><svg width="22" height="22" aria-hidden="true"><use href="#i-phone"/></svg></span><h3>Two-factor on every account</h3><p>A password alone never gets in. Every person uses an authenticator app, with no way to turn it off.</p></div>
+        <div class="card"><span class="icon"><svg width="22" height="22" aria-hidden="true"><use href="#i-lock"/></svg></span><h3>Encrypted in transit and between organisations</h3><p>HTTPS for every connection. Packs sent between auditor and department are encrypted with AES-256-GCM before they leave the browser.</p></div>
+        <div class="card"><span class="icon amber"><svg width="22" height="22" aria-hidden="true"><use href="#i-boxes"/></svg></span><h3>Separate workspaces</h3><p>Each organisation has its own database and file store. No one can reach another workspace's records or files.</p></div>
+        <div class="card"><span class="icon"><svg width="22" height="22" aria-hidden="true"><use href="#i-hash"/></svg></span><h3>Tamper-evident evidence</h3><p>Every file gets a SHA-256 fingerprint, checked again whenever it moves. An altered file is refused, not quietly accepted.</p></div>
+        <div class="card"><span class="icon teal"><svg width="22" height="22" aria-hidden="true"><use href="#i-history"/></svg></span><h3>Full activity history</h3><p>Sign-ins, changes, exports, links and deliveries are recorded with the person's verified name, ready for your own audit trail.</p></div>
+        <div class="card"><span class="icon amber"><svg width="22" height="22" aria-hidden="true"><use href="#i-package"/></svg></span><h3>No third-party code</h3><p>Only the Python standard library on the server and plain JavaScript in the browser. No trackers, analytics or CDNs.</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="prose-section">
+    <div class="wrap prose">
+
+      <h2 id="signing-in">Signing in</h2>
+      <ul>
+        <li><strong>Two-factor authentication on every account.</strong> People sign in with a password and a code from an authenticator app (time-based codes, RFC 6238). A code can only be used once. The QR code for setting up is generated on the server, so the secret never passes through another service.</li>
+        <li><strong>No access on a password alone.</strong> A correct password only opens the step that asks for the code, and that step expires after 10 minutes.</li>
+        <li><strong>Recovery codes.</strong> Ten single-use codes are issued at setup and stored only as SHA-256 hashes.</li>
+        <li><strong>Password storage.</strong> Passwords are hashed with scrypt, a deliberately slow, memory-hard function, with a unique random salt. Passwords shorter than 12 characters, common passwords and passwords containing the person's name or email address are refused.</li>
+        <li><strong>Lockout and rate limits.</strong> Five failed attempts lock an account for 15 minutes, and each address is limited to 30 attempts in 15 minutes. Messages never reveal whether an account exists.</li>
+        <li><strong>Forgotten passwords.</strong> A reset needs both a single-use emailed link, valid for 30 minutes, and the person's authenticator code or a recovery code. Access to an inbox alone is not enough. Every other session is signed out and the person is emailed to confirm the change.</li>
+      </ul>
+      <h2>Sessions</h2>
+      <ul>
+        <li>Session tokens are 256-bit random values. The server stores only their hash, so a copy of the database can't be used to sign in.</li>
+        <li>The cookie is HttpOnly and SameSite=Strict, and Secure with the <code>__Host-</code> prefix over HTTPS, so scripts can't read it and other sites can't send it.</li>
+        <li>A new token is issued when sign-in completes. Sessions end after 30 minutes idle or 12 hours in total, and people can sign out on every device at once.</li>
+      </ul>
+
+      <h2 id="workspaces">Workspaces and files</h2>
+      <ul>
+        <li><strong>Separate by design.</strong> Each workspace has its own database and file store, in a folder named by a random 128-bit identifier. The server only ever opens the folder of the signed-in person's workspace.</li>
+        <li><strong>Roles.</strong> Owners invite, reset and remove people, link workspaces and download backups. Members do the audit work. Invitations are single-use links valid for 7 days.</li>
+        <li><strong>Delete when you're done.</strong> Owners can export a finished review and then permanently delete it, confirmed with a current authenticator code. Deleted records are overwritten in the database and the files removed from disk.</li>
+        <li><strong>Integrity.</strong> Every file gets a SHA-256 fingerprint, listed in the evidence register and checked again whenever files move between auditor and department.</li>
+        <li><strong>Classification.</strong> Every file records its security classification, and Assure18 warns before PROTECTED material is uploaded.</li>
+        <li><strong>Safe storage.</strong> Files are stored under generated names, never the name they were uploaded with, and are sent back as downloads that browsers won't run. Only the account the app runs as can read them on the server.</li>
+        <li><strong>Limits that protect the service.</strong> Each workspace has a storage limit, large uploads are taken a few at a time, and packs are unpacked with a hard size limit, so one account or one crafted file can't fill the disk or the server's memory.</li>
+        <li><strong>Safe previews.</strong> PDFs, images, Word, Excel, PowerPoint and text files can be read without downloading them. The browser reads the file and shows it as text or a picture. Nothing in a file can run, and an HTML file is shown as plain text.</li>
+        <li><strong>Activity history.</strong> Changes, sign-ins, password resets, invitations, exports, links and deliveries are recorded with the person's verified name, and can be exported.</li>
+      </ul>
+
+      <h2 id="exchange">Moving evidence between departments and auditors</h2>
+      <p>Assure18 gives two ways to exchange requests, responses and feedback. Either way, the department decides what goes to the auditor: only the items it marks ready are sent, and the auditor never sees anything else in the department's workspace.</p>
+      <h3>Encrypted packs</h3>
+      <ul>
+        <li>Each pack is compressed and then encrypted in the browser, before it is saved, with <strong>AES-256-GCM</strong>.</li>
+        <li>The key comes from the engagement passphrase through <strong>PBKDF2-SHA-256 with 600,000 rounds</strong>, with a new random salt and nonce for every pack.</li>
+        <li>The passphrase is 24 characters from an alphabet of 32 easily told apart (about 120 bits). It is created by the auditor's copy and given to the department once, by phone or text message, never with a pack.</li>
+        <li>The file's header is authenticated along with its contents, so any change on the way, or the wrong passphrase, is detected and the pack is refused.</li>
+        <li>Inside, each pack names its engagement, so a pack from another audit is refused, and each file is checked against its fingerprint.</li>
+      </ul>
+      <h3>Linked workspaces</h3>
+      <ul>
+        <li>When both sides use Assure18 on the same site, the auditor can create a single-use link code (valid for 7 days, stored only as a hash). The department's owner enters it to link the two workspaces.</li>
+        <li>Once linked, pressing Send delivers straight to the other workspace, through the same checks as an imported pack. Nothing is saved as a file, so nothing can be left in a downloads folder or sent to the wrong person.</li>
+        <li>A link lets each side send what it chooses. It never lets either side open or search the other's workspace.</li>
+        <li>Only owners can link or unlink, guessing codes is rate limited, and every link, unlink and delivery is recorded in both workspaces' histories.</li>
+      </ul>
+
+      <h2 id="browser">In the browser</h2>
+      <ul>
+        <li>A strict content security policy with a new script token for every page. Framing, plug-ins and form posts to other sites are blocked.</li>
+        <li>Requests that change data need a custom header and a matching origin, and requests for unknown host names are refused.</li>
+        <li>No third-party scripts, fonts, analytics, advertising trackers or content delivery networks, on this site or in the app.</li>
+      </ul>
+      <div class="table-scroll">
+        <table>
+          <caption>Security headers sent with every page</caption>
+          <thead><tr><th scope="col">Header</th><th scope="col">What it does</th></tr></thead>
+          <tbody>
+            <tr><td><code>Content-Security-Policy</code></td><td>Only Assure18's own scripts can run, each page with its own token. No framing, plug-ins or outside form targets.</td></tr>
+            <tr><td><code>Strict-Transport-Security</code></td><td>Browsers use HTTPS only, for a year, including subdomains.</td></tr>
+            <tr><td><code>X-Frame-Options: DENY</code></td><td>No other site can show Assure18 in a frame, which stops click-jacking.</td></tr>
+            <tr><td><code>X-Content-Type-Options: nosniff</code></td><td>Browsers never guess a file's type, so an upload can't pass itself off as a script.</td></tr>
+            <tr><td><code>Referrer-Policy: no-referrer</code></td><td>Addresses inside Assure18 are never passed to other sites.</td></tr>
+            <tr><td><code>Cross-Origin-Opener-Policy</code>, <code>Cross-Origin-Resource-Policy</code></td><td>Other sites can't reach into Assure18's windows or load its responses.</td></tr>
+            <tr><td><code>Permissions-Policy</code></td><td>Camera, microphone, location, payment and USB access are turned off.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Demo workspaces</h2>
+      <ul>
+        <li>The demo creates a separate workspace of invented data, kept apart from every other workspace in the same way as a real one.</li>
+        <li>It is deleted when the visitor ends it, and after 2 hours in any case. Uploads are limited to 2 MB, account features are turned off, and a demo can only be linked to another demo.</li>
+      </ul>
+
+      <h2>A small supply chain</h2>
+      <p>The server uses only the Python standard library, with no third-party packages or frameworks, and the browser code is plain JavaScript with no libraries. Even file previews and encryption use what browsers already provide. There is far less code to patch, review and trust, and nothing that can be quietly changed upstream.</p>
+
+      <h2 id="controls">How it supports your controls</h2>
+      <p>Assure18 isn't certified, and using it doesn't make you compliant. These are the ISO/IEC 27001:2022 Annex A controls its features help you meet for the information it holds.</p>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th scope="col">Control</th><th scope="col">How Assure18 helps</th></tr></thead>
+          <tbody>
+            <tr><td>A.5.12, A.5.13 Classification and labelling</td><td>Every file carries its classification, shown wherever it's listed and on reports.</td></tr>
+            <tr><td>A.5.14 Information transfer</td><td>Encrypted packs or linked workspaces, with fingerprints and engagement checks.</td></tr>
+            <tr><td>A.5.15, A.8.3 Access control and restriction</td><td>Separate workspaces, owner and member roles, and single-use invitations.</td></tr>
+            <tr><td>A.5.17, A.8.5 Authentication</td><td>Two-factor sign-in on every account, scrypt password hashing, lockout and rate limits.</td></tr>
+            <tr><td>A.8.15 Logging</td><td>An activity history in every workspace, exportable as CSV.</td></tr>
+            <tr><td>A.8.24 Use of cryptography</td><td>AES-256-GCM for packs, SHA-256 for fingerprints and tokens, scrypt for passwords, HTTPS for connections.</td></tr>
+            <tr><td>A.8.13 Information backup</td><td>Owners can download a full backup of their workspace, records and files together.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="hosting">Shared responsibility</h2>
+      <div class="split">
+        <div class="panel"><h3>What Assure18 provides</h3><ul><li>Authentication, sessions and access control</li><li>Separation between workspaces</li><li>Encrypted packs and linked delivery</li><li>File fingerprints and activity history</li><li>Security headers and request checks</li></ul></div>
+        <div class="panel"><h3>What your hosting provides</h3><ul><li>HTTPS through a reverse proxy</li><li>Encrypted disks and backups</li><li>Patching, monitoring and a firewall</li><li>Hosting in Australia, assessed for the highest classification you store</li></ul></div>
+      </div>
+      <p>Prefer to keep everything inside your own network? <a href="/self-hosted">Run Assure18 on your own servers</a>, with the same protections.</p>
+
+      <h2 id="limits">Known limits</h2>
+      <ul>
+        <li>Stored files and authenticator secrets aren't encrypted by Assure18 itself. Protect the data folder with disk encryption and file permissions.</li>
+        <li>Saved passphrases are available to the workspace and included in full database backups. Keep backups separate from exchange packs. Review ZIP exports exclude the saved passphrase records.</li>
+        <li>Anyone with an engagement passphrase can open that engagement's packs. Share it only with the people who need it, by a different channel from the packs, and create a new one if it may have been exposed.</li>
+        <li>Linked workspaces need both sides on the same Assure18 site. Between different sites, use encrypted packs.</li>
+        <li>There is no single sign-on with your organisation's identity provider yet.</li>
+        <li>Assure18 has been tested with automated security checks, not yet by an independent penetration test. Arrange one before storing PROTECTED information.</li>
+      </ul>
+      <p class="aside">Found a security problem? Contact the organisation that runs your Assure18 service, and include enough detail to reproduce it.</p>
+    </div>
+  </section>
+  <section class="closing" aria-labelledby="closing-title">
+    <div class="wrap">
+      <h2 id="closing-title">Start this year's audit prepared</h2>
+      <p>Create a workspace, invite your team and see exactly what the audit needs, in one secure place.</p>
+      <div class="ctas">
+        <a class="btn light" href="/signup">Create your workspace</a>
+        <a class="btn outline-light" href="/signin">Sign in</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-brand">
+      <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">A18</span>Assure18</a>
+      <p>IS18 audit readiness for Queensland Government departments and their auditors.</p>
+      <p class="foot-badges"><span>Two-factor sign-in</span><span>No trackers</span><span>Standard library only</span></p>
+    </div>
+    <nav aria-label="Product">
+      <h2>Product</h2>
+      <ul><li><a href="/features">Features</a></li><li><a href="/auditors">For auditors</a></li><li><a href="/self-hosted">Self-hosted</a></li><li><a href="/demo">Live demo</a></li><li><a href="/faq">FAQ</a></li></ul>
+    </nav>
+    <nav aria-label="Trust">
+      <h2>Trust</h2>
+      <ul><li><a href="/security">Trust centre</a></li><li><a href="/privacy">Privacy</a></li></ul>
+    </nav>
+    <nav aria-label="Account">
+      <h2>Account</h2>
+      <ul><li><a href="/signin">Sign in</a></li><li><a href="/signup">Create a workspace</a></li><li><a href="/forgot">Reset your password</a></li></ul>
+    </nav>
+    <div class="legal">
+      <p>&copy; 2026 Assure18. Free to use, developed in Australia. Screenshots show invented demonstration data.</p>
+      <p class="disclaimer"><strong>Assure18 is an independent project, not a government product.</strong> It is not associated with, run by or endorsed by any government department or agency, including the Queensland Government and the Australian Signals Directorate, or by ISO. IS18, ISO/IEC 27001 and the Essential Eight are referenced for compatibility only.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

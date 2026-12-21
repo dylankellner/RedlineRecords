@@ -1,0 +1,33 @@
+name: Suggest a library correction
+description: Something about IS18, the evidence list, audit questions or tips is wrong, unclear or out of date.
+labels: ["library"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping make Assure18 more accurate. You don't need to write code.
+        **Everything here is public.** Don't include real findings, evidence or anything confidential from your organisation.
+  - type: input
+    id: where
+    attributes:
+      label: Where is it?
+      description: The page and item, for example "Gather evidence, Information security policy" or "Audit questions, A.5.15".
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: What it says now
+    validations:
+      required: true
+  - type: textarea
+    id: suggested
+    attributes:
+      label: What it should say
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: The IS18 version, template, standard or public guidance that supports the change, with a link if there is one.

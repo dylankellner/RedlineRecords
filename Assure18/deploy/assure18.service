@@ -1,0 +1,33 @@
+# systemd service for Assure18. Install to /etc/systemd/system/assure18.service
+# Settings live in /etc/assure18/assure18.env (copy assure18.env.example, chmod 600).
+[Unit]
+Description=Assure18
+After=network.target
+
+[Service]
+User=assure18
+Group=assure18
+WorkingDirectory=/srv/assure18/app
+EnvironmentFile=/etc/assure18/assure18.env
+Environment=ASSURE18_DATA=/srv/assure18/data
+Environment=PORT=8018
+ExecStart=/usr/bin/python3 /srv/assure18/app/app/server.py
+Restart=on-failure
+UMask=0077
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+RestrictNamespaces=true
+LockPersonality=true
+MemoryDenyWriteExecute=true
+CapabilityBoundingSet=
+ReadWritePaths=/srv/assure18/data
+
+[Install]
+WantedBy=multi-user.target
