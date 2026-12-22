@@ -49,7 +49,7 @@ SIGNUP = os.environ.get("ASSURE18_SIGNUP", "open")
 LANDING = os.environ.get("ASSURE18_LANDING", "on") != "off"
 DEMO = os.environ.get("ASSURE18_DEMO", "on") != "off"
 DEMO_UPLOAD = 2 * 1024 * 1024  # demo visitors can try uploading, but the demo is not file storage
-VERSION = "1.1.1"
+VERSION = "1.1.2"
 RELEASE = ROOT / "releases" / "assure18-selfhosted.zip"  # made by tools/build_release.py, offered at /download
 TRUST_PROXY = os.environ.get("ASSURE18_TRUST_PROXY") == "1"
 SECURE = PUBLIC_URL.startswith("https://")

@@ -1,6 +1,6 @@
 # Assure18
 
-[Open source on GitHub](https://github.com/RedlineRecords/assure18-community) · [Apache 2.0](LICENSE) · In testing
+[Open source on GitHub](https://github.com/dylankellner/RedlineRecords/tree/main/Assure18) · [Apache 2.0](LICENSE) · In testing
 
 Use synthetic data for evaluation. See [Contributing](CONTRIBUTING.md) and [Security](SECURITY.md) before submitting changes or reporting issues.
 
