@@ -55,7 +55,7 @@ Prepare for a Queensland IS18 audit, collect evidence and brief the board. [Try 
 |---|---|
 | [**CyberWatchDock**](apps/cyberwatchdock.md)<br><sub>macOS menu bar, Windows system tray</sub> | A menu bar and system tray app that watches trusted sources and flags major breaches, hacks and zero-days with a traffic light. Free, no accounts. <br>[Website](https://cyberwatchdock.com) |
 | [**NAScure**](apps/nascure.md)<br><sub>Home NAS (ZimaOS, CasaOS)</sub> | Home network security that runs on your NAS: every device, its weak spots, leaked family passwords and signs of intrusion, with phone alerts. Free and open source. <br>[Download](https://github.com/dylankellner/Claude/releases/tag/nascure-v1.0.0) |
-| [**NASbudget**](apps/nasbudget.md)<br><sub>Home NAS (ZimaOS, CasaOS), any phone or computer</sub> | A household budget on your own NAS: pay, bills, savings, home loan and super, synced live between your phones. Free and open source. <br>[Download](https://github.com/dylankellner/Claude/releases/tag/nasbudget-v1.0.0) |
+| [**NASbudget**](apps/nasbudget.md)<br><sub>Home NAS (ZimaOS, CasaOS), or offline on Windows, Mac and Linux</sub> | A private household budget: pay, bills, savings, loans, credit cards, investments and super. Run it on your NAS and it syncs live between your phones. Free and open source. <br>[Download for a NAS](https://github.com/dylankellner/RedlineRecords/releases/tag/nasbudget-v1.1.0) · [Windows, Mac, Linux](https://github.com/dylankellner/RedlineRecords/releases/tag/nasbudget-desktop-v1.1.0) |
 
 ## In development
 
