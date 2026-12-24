@@ -59,8 +59,11 @@ Prepare for a Queensland IS18 audit, collect evidence and brief the board. [Try 
 
 ## In development
 
+[![The star ring in Thistlecrown](screenshots/thistlecrown/17-star-ring-open.jpg)](apps/thistlecrown.md)
+
 | Project | What it does |
 |---|---|
+| [**Thistlecrown**](apps/thistlecrown.md)<br><sub>Mac and Windows</sub> | A fairy-tale action adventure for one to three players, in a world that is new every time. See the pictures; not released yet. |
 | [**FareWatch**](apps/farewatch.md)<br><sub>macOS menu bar (runs locally)</sub> | A Mac menu bar app that checks your holiday flights daily and flags the good deals. |
 | [**Emotional Foothold**](apps/foothold.md)<br><sub>iPhone (iOS 26 or later)</sub> | Name what you feel and find the next small step. Private, free and in development. |
 | [**Advena Interstellar**](apps/advena-interstellar.md)<br><sub>iPhone</sub> | Space, sky maps, a universe simulator and UAP case files, offline and free. |

@@ -88,4 +88,4 @@ Screenshots use a made-up household.
 
 ---
 
-[All projects](../README.md) · Next project: [FareWatch](farewatch.md)
+[All projects](../README.md) · Next project: [Thistlecrown](thistlecrown.md)
