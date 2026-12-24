@@ -2,13 +2,13 @@
 
 # NASbudget
 
-**Your household budget, on your own NAS or computer.**
+**See what’s left after bills, loans and savings.**
 
-Available now · Home NAS running ZimaOS or CasaOS (amd64 and arm64), or offline on Windows, Mac and Linux · Free and open source (MIT)
+Available now · Web, desktop and home NAS · Free · Open-source downloads (MIT)
 
-[Download nasbudget-1.2.0.zip](https://github.com/dylankellner/RedlineRecords/releases/download/nasbudget-v1.2.0/nasbudget-1.2.0.zip) · [Release notes and checksum](https://github.com/dylankellner/RedlineRecords/releases/tag/nasbudget-v1.2.0) · [Offline app for Windows, Mac and Linux](https://github.com/dylankellner/RedlineRecords/releases/tag/nasbudget-desktop-v1.2.0)
+[**Open NASbudget**](https://nasbudget.com/) · [Try the demo](https://nasbudget.com/demo) · [NAS download](https://github.com/dylankellner/RedlineRecords/releases/download/nasbudget-v1.2.0/nasbudget-1.2.0.zip) · [Release notes and checksum](https://github.com/dylankellner/RedlineRecords/releases/tag/nasbudget-v1.2.0) · [Desktop download](https://github.com/dylankellner/RedlineRecords/releases/tag/nasbudget-desktop-v1.2.0)
 
-A household budget that lives on your NAS instead of someone else's cloud. Put in your pay, bills, savings goals, loans, credit cards, investments and super, and NASbudget shows what's left over each week, fortnight, month or year, and where you're heading. Everyone in the house opens the same budget on their phone, and a change on one phone appears on the others within seconds.
+Bring pay, bills, savings, loans, credit cards, investments and super together in one household budget. See what’s left each week, fortnight, month or year. Choose [how to run it](https://nasbudget.com/#start) and move between versions with a backup file.
 
 > Take-home pay is worked out with Australian tax rates. Elsewhere, enter take-home pay from your payslip and the rest works the same. It's a planning tool, not financial advice.
 
@@ -32,10 +32,10 @@ A household budget that lives on your NAS instead of someone else's cloud. Put i
 - **Investments:** units and price, or a total value, with gains, the split by type and a projection. You enter the prices; nothing is looked up online
 - **Super:** projected to retirement, with the before-tax contribution cap
 - Week, fortnight, month and year views of every figure
-- Live sync between every phone and computer, and add-to-home-screen like an app
-- Daily backups kept for 30 days, plus Download backup
-- A made-up example household to try it with
-- No account, no subscription, no cloud. Your figures never leave your NAS
+- **Web** · Create an account at [nasbudget.com](https://nasbudget.com/) to keep a hosted budget in sync across your devices.
+- **Offline desktop** · Keep your budget in a file on one Windows, Mac or Linux computer. The app keeps backups for the last 30 days of use and works without an account or internet access.
+- **Home NAS** · Run NASbudget on ZimaOS or CasaOS (amd64 or arm64). Devices on your home network share the budget stored on your NAS.
+- [Explore a sample household](https://nasbudget.com/demo) before entering your own figures.
 
 ## Install on a NAS
 
@@ -68,16 +68,16 @@ Screenshots use a made-up household.
 <details>
 <summary>Media kit and social copy</summary>
 
-**Tagline:** Your household budget, on your own NAS.
+**Tagline:** See what’s left after bills, loans and savings.
 
-**Short description:** A free, self-hosted budget for couples and families. Pay, bills, savings, loans, credit cards, investments and super in one place, synced live between your phones, and stored only on your NAS.
+**Short description:** NASbudget is a free household budget planner for pay, bills, savings, loans, credit cards, investments and super. Use it at [nasbudget.com](https://nasbudget.com/), offline on your computer or on your own NAS.
 
-**Who it's for:** Couples and families who want one shared budget without handing their finances to a cloud app, especially Australians with a home loan and super.
+**Who it's for:** Individuals, couples and families who want to plan their household spending, especially Australians managing a home loan and super.
 
 **Social posts:**
 
-1. Our budget lives on our NAS now. Both phones, live sync, no subscription, no cloud.
-2. Slide the extra-repayments bar and watch the loan payoff date move. Free and self-hosted.
+1. NASbudget is live at https://nasbudget.com/. Try the example household, then choose the web app, an offline download or your own NAS.
+2. What would an extra $50 a fortnight do to your loan payoff date? Move the slider in the NASbudget demo to find out.
 3. Loans, cards, shares and crypto next to the weekly bills, so you can see what you own and owe in one place.
 4. Drop in a bank statement and it finds the subscriptions you forgot. The file never leaves your device.
 5. It works out how much to move into each account every Friday so the bills are always covered.
