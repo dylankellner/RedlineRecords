@@ -6,7 +6,7 @@
 
 Available now · Home NAS running ZimaOS or CasaOS (amd64 and arm64) · Free and open source (MIT)
 
-[Download nascure-1.0.0.zip](https://github.com/dylankellner/Claude/releases/download/nascure-v1.0.0/nascure-1.0.0.zip) · [Release notes and checksum](https://github.com/dylankellner/Claude/releases/tag/nascure-v1.0.0)
+[Download nascure-1.0.0.zip](https://github.com/dylankellner/RedlineRecords/releases/download/nascure-v1.0.0/nascure-1.0.0.zip) · [Release notes and checksum](https://github.com/dylankellner/RedlineRecords/releases/tag/nascure-v1.0.0)
 
 NAScure keeps watch over your home network from your NAS. It finds every device that joins, checks each one for weak spots, watches for leaked family passwords and for attacks on the companies you use, looks for signs of intrusion, and sends alerts to your phone. **Simple** mode says what to do next in plain words, for people without an IT background. **Expert** mode shows every port, software version and known flaw.
 
@@ -32,7 +32,7 @@ On a computer at home, open Terminal (Mac) or PowerShell (Windows), sign in to y
 
 ```
 ssh your-user@your-nas-address
-curl -fLO https://github.com/dylankellner/Claude/releases/download/nascure-v1.0.0/nascure-1.0.0.zip
+curl -fLO https://github.com/dylankellner/RedlineRecords/releases/download/nascure-v1.0.0/nascure-1.0.0.zip
 unzip nascure-1.0.0.zip
 cd nascure-1.0.0
 sudo bash install.sh
