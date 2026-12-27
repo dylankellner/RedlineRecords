@@ -52,8 +52,8 @@ I spent more than two years gathering and checking vehicle data for **[Redline R
 | :--- | :--- |
 | **[Assure18](apps/assure18.md)**<br><sub>Web · Self-hosted</sub> | **In testing.** Prepare for a Queensland IS18 audit, assign evidence requests and track findings through to the board report.<br>[Demo](https://assure18.com/demo) · [Source](Assure18/) · [Self-host](https://assure18.com/self-hosted) |
 | **[CyberWatchDock](apps/cyberwatchdock.md)**<br><sub>macOS · Windows</sub> | Check the traffic light in your menu bar or system tray for major breaches and zero-day alerts.<br>[Website](https://cyberwatchdock.com/) |
-| **[NAScure](apps/nascure.md)**<br><sub>ZimaOS · CasaOS</sub> | See what’s connected to your home network and get phone alerts about device risks or signs of intrusion.<br>[NAS download](https://github.com/dylankellner/RedlineRecords/releases/tag/nascure-v1.0.0) |
-| **[NASbudget](apps/nasbudget.md)**<br><sub>Web · NAS · Desktop</sub> | Check spending against a bank statement and see what a rate rise or extra loan repayment would mean for your household.<br>[Website](https://nasbudget.com/) · [Demo](https://nasbudget.com/demo) · [NAS download](https://github.com/dylankellner/RedlineRecords/releases/tag/nasbudget-v1.2.0) · [Windows, macOS and Linux](https://github.com/dylankellner/RedlineRecords/releases/tag/nasbudget-desktop-v1.2.0) |
+| **[NAScure](apps/nascure.md)**<br><sub>ZimaOS · CasaOS · Windows</sub> | See what’s connected to your home network and get phone alerts about device risks or signs of intrusion.<br>[NAS and Windows download](https://github.com/dylankellner/RedlineRecords/releases/tag/nascure-v1.1.0) |
+| **[NASbudget](apps/nasbudget.md)**<br><sub>Web · NAS · Desktop</sub> | Start from a bank statement, see what a rate rise would mean, and work out how long super and the Age Pension will last.<br>[Website](https://nasbudget.com/) · [Demo](https://nasbudget.com/demo) · [NAS download](https://github.com/dylankellner/RedlineRecords/releases/tag/nasbudget-v1.3.0) · [Windows, macOS and Linux](https://github.com/dylankellner/RedlineRecords/releases/tag/nasbudget-desktop-v1.3.0) |
 
 ## In development
 

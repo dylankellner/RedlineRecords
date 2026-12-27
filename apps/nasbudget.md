@@ -6,18 +6,19 @@
 
 Available now · Web, desktop and home NAS · Free · Open-source downloads (MIT)
 
-[**Open NASbudget**](https://nasbudget.com/) · [Try the demo](https://nasbudget.com/demo) · [NAS download](https://github.com/dylankellner/RedlineRecords/releases/download/nasbudget-v1.2.0/nasbudget-1.2.0.zip) · [Release notes and checksum](https://github.com/dylankellner/RedlineRecords/releases/tag/nasbudget-v1.2.0) · [Desktop download](https://github.com/dylankellner/RedlineRecords/releases/tag/nasbudget-desktop-v1.2.0)
+[**Open NASbudget**](https://nasbudget.com/) · [Try the demo](https://nasbudget.com/demo) · [NAS download](https://github.com/dylankellner/RedlineRecords/releases/download/nasbudget-v1.3.0/nasbudget-1.3.0.zip) · [Release notes and checksum](https://github.com/dylankellner/RedlineRecords/releases/tag/nasbudget-v1.3.0) · [Desktop download](https://github.com/dylankellner/RedlineRecords/releases/tag/nasbudget-desktop-v1.3.0)
 
 Bring pay, bills, savings, loans, credit cards, investments and super together in one household budget. See what’s left each week, fortnight, month or year. Choose [how to run it](https://nasbudget.com/#start) and move between versions with a backup file.
 
-> Take-home pay is worked out with Australian tax rates. Elsewhere, enter take-home pay from your payslip and the rest works the same. It's a planning tool, not financial advice.
+> Take-home pay and pensions are worked out with Australian rates. Elsewhere, enter take-home pay from your payslip and the rest works the same. It's a planning tool, not financial advice.
 
-## New in 1.2
+## New in 1.3
 
-- **Check a bank statement** to see where the money went, what's gone up, and which bills your budget is missing. The file is read on your device, and its transactions are never saved or sent
-- **Try a what-if:** a pay cut, a rate rise, a new cost or extra off the loan, without touching your real budget
-- **Where it goes** pictures your pay flowing into each account
-- **Worth knowing** points out things like an account that will run short
+- **Pension and super as income:** estimate the Age Pension, Disability Support Pension or Carer Payment with both Centrelink tests, or enter what you get
+- **Super drawdown** with returns and fees, and a warning if you're under the minimum for your age
+- **Retirement outlook:** how long super, savings and the Age Pension last together, year by year in today's dollars
+- **Quick set-up from a bank statement:** a new budget finds your pay, pensions, bills and everyday spending, adds what you tick, and suggests what to do first
+- **Security fix:** in earlier versions, a backup file someone had tampered with could run code when restored. Please update, and only load backups you made yourself
 
 ## Features
 
@@ -31,6 +32,7 @@ Bring pay, bills, savings, loans, credit cards, investments and super together i
 - **Credit cards:** when the balance will be gone and what the interest costs, paying in full, a set amount or the minimum. Intro rates, yearly fees and due dates too. No card numbers
 - **Investments:** units and price, or a total value, with gains, the split by type and a projection. You enter the prices; nothing is looked up online
 - **Super:** projected to retirement, with the before-tax contribution cap
+- **Retirement:** pensions, super drawdown and how long the money lasts. Pension rates apply from 20 September 2026
 - Week, fortnight, month and year views of every figure
 - **Web** · Create an account at [nasbudget.com](https://nasbudget.com/) to keep a hosted budget in sync across your devices.
 - **Offline desktop** · Keep your budget in a file on one Windows, Mac or Linux computer. The app keeps backups for the last 30 days of use and works without an account or internet access.
@@ -43,15 +45,17 @@ On a computer at home, open Terminal (Mac) or PowerShell (Windows), sign in to y
 
 ```
 ssh your-user@your-nas-address
-curl -fLO https://github.com/dylankellner/RedlineRecords/releases/download/nasbudget-v1.2.0/nasbudget-1.2.0.zip
-unzip nasbudget-1.2.0.zip
-cd nasbudget-1.2.0
+curl -fLO https://github.com/dylankellner/RedlineRecords/releases/download/nasbudget-v1.3.0/nasbudget-1.3.0.zip
+unzip nasbudget-1.3.0.zip
+cd nasbudget-1.3.0
 sudo bash install.sh
 ```
 
 Open the address it prints, enter the setup code it shows, and choose a passcode for the household. Already have it? Run the same lines: your budget and passcode are kept. The zip includes a step-by-step **TUTORIAL.md**, the README (backups, updating, removing, using it away from home) and SECURITY.md.
 
 ## Screenshots
+
+<p align="center"><a href="../screenshots/nasbudget/15-retire.jpg"><img src="../screenshots/nasbudget/15-retire.jpg" width="31%" alt="NASbudget: How long the money lasts"></a> <a href="../screenshots/nasbudget/16-pension.jpg"><img src="../screenshots/nasbudget/16-pension.jpg" width="31%" alt="NASbudget: Pension and super as income"></a> <a href="../screenshots/nasbudget/17-setup.jpg"><img src="../screenshots/nasbudget/17-setup.jpg" width="31%" alt="NASbudget: Set up from a bank statement"></a></p>
 
 <p align="center"><a href="../screenshots/nasbudget/13-statement.jpg"><img src="../screenshots/nasbudget/13-statement.jpg" width="31%" alt="NASbudget: Bank statement check"></a> <a href="../screenshots/nasbudget/11-whatif.jpg"><img src="../screenshots/nasbudget/11-whatif.jpg" width="31%" alt="NASbudget: What if"></a> <a href="../screenshots/nasbudget/12-flow.jpg"><img src="../screenshots/nasbudget/12-flow.jpg" width="31%" alt="NASbudget: Where it goes"></a></p>
 
@@ -72,7 +76,7 @@ Screenshots use a made-up household.
 
 **Short description:** NASbudget is a free household budget planner for pay, bills, savings, loans, credit cards, investments and super. Use it at [nasbudget.com](https://nasbudget.com/), offline on your computer or on your own NAS.
 
-**Who it's for:** Individuals, couples and families who want to plan their household spending, especially Australians managing a home loan and super.
+**Who it's for:** Individuals, couples and families who want to plan their household spending, especially Australians managing a home loan and super, and people living on a pension or super.
 
 **Social posts:**
 
