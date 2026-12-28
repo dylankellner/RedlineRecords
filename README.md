@@ -65,6 +65,7 @@ I spent more than two years gathering and checking vehicle data for **[Redline R
 | Project | What it does |
 | :--- | :--- |
 | **[Thistlecrown](apps/thistlecrown.md)**<br><sub>macOS · Windows</sub> | Find five keys and face five guardians in a fairy-tale adventure for one to three players. The world changes with every new game. |
+| **[Loopy McLoophole](apps/loopy-mcloophole.md)**<br><sub>Web</sub> | Check the fine print in Australian contracts, from gym cancellations to flight refunds. See who benefits, what the catch is and where the rule comes from.<br>[Explore the guide](https://loopymcloophole.com/) |
 | **[FareWatch](apps/farewatch.md)**<br><sub>macOS</sub> | Track fares from Australia to Asia for your travel dates in the Mac menu bar. |
 | **[Pocket Procrastinator](apps/pocket-procrastinator.md)**<br><sub>iPhone</sub> | Pick up where you left off in 16 offline word, number and quiz games. |
 | **[Emotional Foothold](apps/foothold.md)**<br><sub>iPhone</sub> | Name a feeling, explore the thought behind it and choose a small next step in private. |
