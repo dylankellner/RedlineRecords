@@ -30,6 +30,10 @@ I spent more than two years gathering and checking vehicle data for **[Redline R
 
 ## Web and desktop
 
+<a href="apps/trellyo.md"><img src="screenshots/trellyo/guide.jpg" width="100%" alt="Trellyo Android TV preview showing the live guide and the next two films on each channel"></a>
+
+**[Trellyo · Take the TV tour](apps/trellyo.md)** · See how a personal library becomes a 24-hour channel guide.
+
 <p align="center">
   <a href="apps/floopler.md"><img src="screenshots/floopler/sample-house.jpg" width="48%" alt="Floopler • floor plan and 3D house"></a>
   <a href="apps/feastyboi.md"><img src="screenshots/feastyboi/website.jpg" width="48%" alt="FeastyBoi • meal comparison website"></a>
@@ -37,6 +41,7 @@ I spent more than two years gathering and checking vehicle data for **[Redline R
 
 | Project | What it does |
 | :--- | :--- |
+| **[Trellyo](apps/trellyo.md)**<br><sub>Android TV · Web · Private beta</sub> | Build channels from your own sources, tune in mid-episode or save a series for later.<br>[Website](https://trellyo.com/) · [Android TV](https://trellyo.com/tv.html) |
 | **[Floopler](apps/floopler.md)**<br><sub>Web · macOS</sub> | Draw a floor plan, furnish the rooms and walk through the design in 3D.<br>[Website](https://floopler.com/) |
 | **[Do I Panic Yet?](apps/doipanicyet.md)**<br><sub>Web</sub> | See local headlines and official alerts on a six-step gauge, then check the signals behind the reading.<br>[Website](https://doipanicyet.com/) |
 | **[FeastyBoi](apps/feastyboi.md)**<br><sub>Chrome · Edge · Brave</sub> | Compare nearby Uber Eats meals by price, including delivery fees.<br>[Website](https://feastyboi.com/) |
