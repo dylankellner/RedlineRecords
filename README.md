@@ -30,13 +30,10 @@ I spent more than two years gathering and checking vehicle data for **[Redline R
 
 ## Web and desktop
 
-<a href="apps/trellyo.md"><img src="screenshots/trellyo/guide.jpg" width="100%" alt="Trellyo Android TV preview showing the live guide and the next two films on each channel"></a>
-
-**[Trellyo · Take the TV tour](apps/trellyo.md)** · See how a personal library becomes a 24-hour channel guide.
-
 <p align="center">
-  <a href="apps/floopler.md"><img src="screenshots/floopler/sample-house.jpg" width="48%" alt="Floopler • floor plan and 3D house"></a>
-  <a href="apps/feastyboi.md"><img src="screenshots/feastyboi/website.jpg" width="48%" alt="FeastyBoi • meal comparison website"></a>
+  <a href="apps/trellyo.md"><img src="screenshots/trellyo/guide.jpg" width="32%" alt="Trellyo Android TV preview showing the live guide and the next two films on each channel"></a>
+  <a href="apps/floopler.md"><img src="screenshots/floopler/sample-house.jpg" width="32%" alt="Floopler • floor plan and 3D house"></a>
+  <a href="apps/feastyboi.md"><img src="screenshots/feastyboi/website.jpg" width="32%" alt="FeastyBoi • meal comparison website"></a>
 </p>
 
 | Project | What it does |
